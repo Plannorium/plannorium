@@ -13,8 +13,7 @@ const inter = Inter({
 
 export const metadata = {
   title: {
-    default:
-      "Plannorium | Software Development & Creative Design in Saudi Arabia",
+    default: "Plannorium | Your Vision, Engineered.",
     template: `%s | Plannorium`,
   },
   description:
@@ -50,15 +49,14 @@ export const metadata = {
     },
   },
   openGraph: {
-    title:
-      "Plannorium | Software Development & Creative Design in Saudi Arabia",
+    title: "Plannorium | Your Vision, Engineered.",
     description:
       "Top-tier software development, web design, and branding services in Riyadh, Saudi Arabia, and the GCC. We build innovative digital solutions for businesses.",
     url: "https://plannorium.com",
     siteName: "Plannorium",
     images: [
       {
-        url: "https://res.cloudinary.com/dnkynww4m/image/upload/v1755970105/plannorium_logo_png_lpc0p5.png",
+        url: "https://www.plannorium.com/logo.png",
         width: 1200,
         height: 630,
         alt: "Plannorium - Software Development & Creative Design",
@@ -69,13 +67,10 @@ export const metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title:
-      "Plannorium | Software Development & Creative Design in Saudi Arabia",
+    title: "Plannorium | Your Vision, Engineered.",
     description:
       "Top-tier software development, web design, and branding services in Riyadh, Saudi Arabia, and the GCC. We build innovative digital solutions for businesses.",
-    images: [
-      "https://res.cloudinary.com/dnkynww4m/image/upload/v1755970105/plannorium_logo_png_lpc0p5.png",
-    ],
+    images: ["https://www.plannorium.com/logo.png"],
     creator: "@plannorium",
   },
   verification: {
@@ -109,8 +104,13 @@ export default function RootLayout({ children }) {
               "@type": "Organization",
               name: "Plannorium",
               url: "https://plannorium.com",
-              logo: "https://res.cloudinary.com/dnkynww4m/image/upload/v1755970105/plannorium_logo_png_lpc0p5.png",
-              sameAs: ["https://twitter.com/plannorium"],
+              logo: "https://www.plannorium.com/logo.png",
+              sameAs: [
+                "https://linkedin.com/company/plannorium",
+                "https://www.instagram.com/plannorium?igsh=YW10NTU2cWU4c24z",
+                "https://x.com/plannorium?t=U4112cvWrn8YznM9wZZ8sg&s=09",
+                "https://www.facebook.com/61579475379975",
+              ],
             }),
           }}
         />
