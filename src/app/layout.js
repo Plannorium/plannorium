@@ -109,6 +109,7 @@ export default function RootLayout({ children }) {
                 "https://linkedin.com/company/plannorium",
                 "https://www.instagram.com/plannorium?igsh=YW10NTU2cWU4c24z",
                 "https://x.com/plannorium?t=U4112cvWrn8YznM9wZZ8sg&s=09",
+                "https://www.facebook.com/61579475379975",
               ],
             }),
           }}
