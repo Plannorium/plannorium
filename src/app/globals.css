@@ -46,7 +46,7 @@ html {
 }
 
 .text {
-  @apply tracking-[-5%];
+  @apply font-normal tracking-[-5%];
 }
 
 .button {
