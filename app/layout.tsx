@@ -1,0 +1,112 @@
+import type { Metadata } from 'next';
+import '@fontsource/inter/300.css';
+import '@fontsource/inter/400.css';
+import '@fontsource/inter/500.css';
+import '@fontsource/inter/600.css';
+import '@fontsource/inter/700.css';
+import '@fontsource/sora';
+import './globals.css';
+import { LanguageProvider } from '@/contexts/LanguageContext';
+
+export const metadata: Metadata = {
+  title: {
+    default: "Plannorium",
+    template: `%s | Plannorium`,
+  },
+  description:
+    "Plannorium is a technology company focused on building high quality software and SaaS products that improve how people work, communicate, and experience digital systems.",
+  applicationName: "Plannorium",
+  authors: [{ name: "Plannorium", url: "https://plannorium.com" }],
+  generator: "Next.js",
+  keywords: [
+    "software development company riyadh",
+    "custom software development saudi arabia",
+    "mobile app development riyadh",
+    "web development company riyadh",
+    "e-commerce website development riyadh",
+    "saas app development company saudi",
+    "branding agency riyadh",
+    "ui ux design riyadh",
+    "شركة تطوير برمجيات الرياض",
+    "تصميم مواقع الرياض",
+    "وكالة براندنج الرياض",
+  ],
+  referrer: "origin-when-cross-origin",
+  creator: "Plannorium",
+  publisher: "Plannorium",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  openGraph: {
+    title: "Plannorium | Your Vision, Engineered.",
+    description:
+      "Plannorium is a technology company focused on building high quality software and SaaS products that improve how people work, communicate, and experience digital systems.",
+    url: "https://plannorium.com",
+    siteName: "Plannorium",
+    images: [
+      {
+        url: "https://www.plannorium.com/logo.png",
+        width: 1200,
+        height: 630,
+        alt: "Plannorium - Software Development & Creative Design",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Plannorium | Your Vision, Engineered.",
+    description:
+      "Plannorium is a technology company focused on building high quality software and SaaS products that improve how people work, communicate, and experience digital systems.",
+    images: ["https://www.plannorium.com/logo.png"],
+    creator: "@plannorium",
+  },
+  verification: {
+    google: "your-google-verification-code",
+  },
+  alternates: {
+    canonical: "https://plannorium.com",
+    languages: {
+      "en-US": "https://plannorium.com",
+      "ar-SA": "https://plannorium.com/ar",
+    },
+  },
+};
+
+export const viewport = {
+  themeColor: "#000000",
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 1,
+};
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <html>
+      <head>
+        <link rel="icon" href="/plannorium logo.png" />
+        <link rel="apple-touch-icon" href="/plannorium logo.png" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/plannorium logo.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/Plannorium-dark.png" />
+      </head>
+      <body className="font-primary bg-porcelain-white-light dark:bg-ink-black-dark text-ink-black-light dark:text-porcelain-white-dark">
+        <LanguageProvider>
+          {children}
+        </LanguageProvider>
+      </body>
+    </html>
+  );
+}
