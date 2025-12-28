@@ -98,7 +98,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html>
+    <html lang="en" suppressHydrationWarning>
       <head>
         <link rel="icon" href="/plannorium logo.png" />
         <link rel="apple-touch-icon" href="/plannorium logo.png" />

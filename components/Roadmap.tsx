@@ -79,7 +79,7 @@ export default function Roadmap() {
                   rounded-full
                   bg-white/80 dark:bg-neutral-900/70 
                   flex items-center justify-center
-                  text-white text-xl font-bold
+                  text-neutral-900 dark:text-white text-xl font-bold
                   shadow-lg
                   border border-gray-700
                 "

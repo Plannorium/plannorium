@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { Moon, Sun } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
+import { generateAnchor } from '@/utils/anchors';
 
 interface NavigationProps {
   theme: string;
@@ -40,7 +41,7 @@ export default function Navigation({ theme, setTheme }: NavigationProps) {
               {t('navigation.links').map((link: string, index: number) => (
                 <Link
                   key={index}
-                  href={`#${link.toLowerCase().replace(/\s/g, '')}`}
+                  href={`#${generateAnchor(link)}`}
                   className="
                     text-sm
                     text-neutral-600 dark:text-neutral-300

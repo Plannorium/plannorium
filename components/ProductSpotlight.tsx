@@ -73,7 +73,7 @@ export default function ProductSpotlight() {
                 <div>
                   <div className="flex items-center gap-4 mb-4">
                     <img
-                      src={product.title === 'Fabrin' ? '/fabrin.svg' : '/curemium-d.svg'}
+                      src={index === 0 ? '/fabrin.svg' : '/curemium-d.svg'}
                       alt={`${product.title} logo`}
                       className="w-12 h-12"
                     />
@@ -86,7 +86,7 @@ export default function ProductSpotlight() {
                   </p>
 
                   <a
-                    href={product.title === 'Fabrin' ? 'https://fabrin.plannorium.com' : 'https://curenium.plannorium.com'}
+                    href={index === 0 ? 'https://fabrin.plannorium.com' : 'https://curenium.plannorium.com'}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="

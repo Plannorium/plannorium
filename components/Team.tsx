@@ -21,7 +21,7 @@ export default function Team() {
         flex flex-col justify-center
         bg-gradient-to-br from-slate-50 via-white to-slate-100
         dark:from-slate-900 dark:via-slate-800 dark:to-slate-900
-        relative overflow-hidden
+        relative overflow-hidden pt-6
       "
     >
       {/* Ambient light */}
@@ -71,7 +71,7 @@ export default function Team() {
             ">
               {/* Image */}
               <img
-                src="/planner.jpeg"
+                src={imageMap[0]}
                 alt={t('team.members')[0].name}
                 className="w-full aspect-square object-cover"
               />

@@ -1,12 +1,13 @@
 // components/HeroSection.tsx
-import { motion } from 'framer-motion';
+import { motion, useReducedMotion } from 'framer-motion';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 export default function HeroSection() {
   const { t } = useLanguage();
+  const shouldReduceMotion = useReducedMotion();
 
   const variants = {
-    hidden: { y: 50, opacity: 0 },
+    hidden: { y: shouldReduceMotion ? 0 : 50, opacity: 0 },
     visible: { y: 0, opacity: 1 },
   };
 
