@@ -1,6 +1,9 @@
 export const generateAnchor = (text: string): string => {
   return text
+    .trim()
     .toLowerCase()
-    .replace(/\s+/g, '')
-    .replace(/[^\w-]/g, '');
+    .replace(/\s+/g, '-')
+    .replace(/[^a-z0-9-]/g, '')
+    .replace(/-+/g, '-')
+    .replace(/^-+|-+$/g, '');
 };

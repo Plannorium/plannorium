@@ -100,10 +100,10 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
-        <link rel="icon" href="/plannorium logo.png" />
-        <link rel="apple-touch-icon" href="/plannorium logo.png" />
-        <link rel="icon" type="image/png" sizes="32x32" href="/plannorium logo.png" />
-        <link rel="icon" type="image/png" sizes="16x16" href="/Plannorium.png" />
+        <link rel="icon" href="/logo.png" />
+        <link rel="apple-touch-icon" href="/logo.png" />
+        <link rel="icon" type="image/png" sizes="32x32" href="/logo.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/logo.png" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

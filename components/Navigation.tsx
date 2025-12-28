@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Moon, Sun } from 'lucide-react';
+// import { Moon, Sun } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { generateAnchor } from '@/utils/anchors';
 

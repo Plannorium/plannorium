@@ -9,7 +9,7 @@ export default function Team() {
     '/planner.jpeg', // CEO
     '/samer.jpeg', // Samer
     '/Mulouk.png', // Mulouk
-    '/Mohamed Shata Pic.jpg', // Mohamed Shata
+    '/shata.jpg', // Mohamed Shata
     '/kazeem.png' // Kazeem
   ];
 
@@ -67,7 +67,7 @@ export default function Team() {
               bg-white/90 dark:bg-slate-800/90
               backdrop-blur-xl
               border border-white/30 dark:border-slate-700/60
-              shadow-3xl hover:cursor-pointer hover:scale-105
+              shadow-3xl hover:scale-105
             ">
               {/* Image */}
               <img
@@ -94,14 +94,14 @@ export default function Team() {
             {t('team.members').slice(1).map(
               (member: { name: string; role: string }, index: number) => (
                 <motion.div
-                  key={index}
+                  key={member.name}
                   className="
                     relative overflow-hidden
                     rounded-2xl
                     bg-white/80 dark:bg-slate-800/80
                     backdrop-blur-xl
                     border border-white/20 dark:border-slate-700/50
-                    shadow-2xl hover:cursor-pointer hover:scale-105
+                    shadow-2xl hover:scale-105
                   "
                   initial={{ opacity: 0, y: 40 }}
                   whileInView={{ opacity: 1, y: 0 }}
