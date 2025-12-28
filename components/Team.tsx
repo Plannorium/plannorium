@@ -19,9 +19,9 @@ export default function Team() {
       className="
         min-h-screen
         flex flex-col justify-center
-        bg-gradient-to-br from-slate-50 via-white to-slate-100
-        dark:from-slate-900 dark:via-slate-800 dark:to-slate-900
-        relative overflow-hidden pt-6
+        bg-gradient-to-br
+        from-slate-900 via-green-800 to-emerald-900
+        relative overflow-hidden py-[3.5rem] lg:py-[1rem]
       "
     >
       {/* Ambient light */}
@@ -39,13 +39,12 @@ export default function Team() {
         >
           <h2 className="
             text-4xl md:text-5xl lg:text-6xl font-bold mb-4
-            bg-gradient-to-r from-slate-900 via-indigo-800 to-slate-900
-            dark:from-white dark:via-indigo-200 dark:to-white
+            bg-gradient-to-r from-white dark:via-indigo-200 dark:to-white
             bg-clip-text text-transparent
           ">
             {t('team.title')}
           </h2>
-          <p className="text-lg md:text-xl text-slate-600 dark:text-slate-300 leading-relaxed">
+          <p className="text-lg md:text-xl text-slate-300 leading-relaxed">
             {t('team.supporting')}
           </p>
         </motion.div>
@@ -64,9 +63,9 @@ export default function Team() {
             <div className="
               relative overflow-hidden
               rounded-3xl
-              bg-white/90 dark:bg-slate-800/90
+              bg-slate-800/90
               backdrop-blur-xl
-              border border-white/30 dark:border-slate-700/60
+              border border-slate-700/60
               shadow-3xl hover:scale-105
             ">
               {/* Image */}
@@ -98,9 +97,9 @@ export default function Team() {
                   className="
                     relative overflow-hidden
                     rounded-2xl
-                    bg-white/80 dark:bg-slate-800/80
+                    bg-slate-800/80
                     backdrop-blur-xl
-                    border border-white/20 dark:border-slate-700/50
+                    border border-slate-700/50
                     shadow-2xl hover:scale-105
                   "
                   initial={{ opacity: 0, y: 40 }}
@@ -117,10 +116,10 @@ export default function Team() {
 
                   {/* Meta */}
                   <div className="p-6">
-                    <h4 className="text-xl font-semibold text-slate-900 dark:text-white">
+                    <h4 className="text-xl font-semibold text-white">
                       {member.name}
                     </h4>
-                    <p className="text-slate-600 dark:text-slate-400 mt-1">
+                    <p className="text-slate-400 mt-1">
                       {member.role}
                     </p>
                   </div>

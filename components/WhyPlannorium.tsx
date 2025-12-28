@@ -8,7 +8,7 @@ export default function WhyPlannorium() {
   const icons = [Zap, Shield, Cpu];
 
   return (
-    <section className="min-h-screen flex items-center bg-gradient-to-br from-slate-50 via-slate-100 to-slate-50 dark:from-slate-900 dark:via-slate-800 dark:to-slate-900 text-slate-900 dark:text-white relative overflow-hidden">
+    <section className="min-h-screen flex items-center bg-gradient-to-br  from-slate-900 via-slate-800 to-slate-900 text-slate-900 dark:text-white relative overflow-hidden py-[3.5rem] lg:py-[1rem]">
       
       {/* Ambient radial glow */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_70%,rgba(255,255,255,0.04),transparent_55%)] pointer-events-none" />
@@ -75,7 +75,7 @@ export default function WhyPlannorium() {
                 </div>
 
                 {/* Title */}
-                <h3 className="text-2xl md:text-3xl font-semibold tracking-tight mb-4">
+                <h3 className="text-2xl md:text-3xl font-semibold tracking-tight mb-4 text-white">
                   {pillar}
                 </h3>
 

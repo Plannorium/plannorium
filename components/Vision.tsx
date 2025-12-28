@@ -11,9 +11,8 @@ export default function Vision() {
       className="
         min-h-screen flex flex-col justify-center
         bg-gradient-to-br
-        from-indigo-50 via-purple-50 to-pink-50
-        dark:from-slate-900 dark:via-indigo-900/20 dark:to-purple-900/30
-        relative overflow-hidden
+        from-slate-900 via-green-800 to-emerald-900
+        relative overflow-hidden py-[3.5rem] lg:py-[1rem]
       "
     >
       {/* Ambient glows */}
@@ -29,10 +28,10 @@ export default function Vision() {
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight text-neutral-900 dark:text-white mb-6">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight text-white mb-6">
             {t("vision.title")}
           </h2>
-          <p className="text-lg md:text-xl text-neutral-600 dark:text-neutral-400 leading-relaxed max-w-3xl mx-auto">
+          <p className="text-lg md:text-xl text-neutral-400 leading-relaxed max-w-3xl mx-auto">
             {t("vision.subtitle")}
           </p>
         </motion.div>
@@ -47,20 +46,20 @@ export default function Vision() {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <div className="bg-white/90 dark:bg-slate-800/90 backdrop-blur-xl rounded-3xl p-8 border border-white/40 dark:border-slate-700/60 shadow-xl">
-              <h3 className="text-2xl font-semibold text-neutral-900 dark:text-white mb-4">
+            <div className="bg-slate-800/90 backdrop-blur-xl rounded-3xl p-8 border border-slate-700/60 shadow-xl">
+              <h3 className="text-2xl font-semibold text-white mb-4">
                 {t("vision.industryTitle")}
               </h3>
-              <p className="text-neutral-600 dark:text-neutral-400 leading-relaxed">
+              <p className="text-neutral-400 leading-relaxed">
                 {t("vision.industryText")}
               </p>
             </div>
 
-            <div className="bg-white/90 dark:bg-slate-800/90 backdrop-blur-xl rounded-3xl p-8 border border-white/40 dark:border-slate-700/60 shadow-xl">
-              <h3 className="text-2xl font-semibold text-neutral-900 dark:text-white mb-4">
+            <div className="bg-slate-800/90 backdrop-blur-xl rounded-3xl p-8 border border-slate-700/60 shadow-xl">
+              <h3 className="text-2xl font-semibold text-white mb-4">
                 {t("vision.futureTitle")}
               </h3>
-              <p className="text-neutral-600 dark:text-neutral-400 leading-relaxed">
+              <p className="text-neutral-400 leading-relaxed">
                 {t("vision.futureText")}
               </p>
             </div>
@@ -78,9 +77,9 @@ export default function Vision() {
             <div className="absolute -inset-6 rounded-full bg-gradient-to-br from-blue-400/25 via-sky-400/20 to-indigo-400/20 blur-3xl" />
 
             {/* Main Glass Card */}
-            <div className="relative bg-white/80 dark:bg-slate-800/80 backdrop-blur-2xl rounded-3xl p-10 border border-white/40 dark:border-slate-700/60 shadow-2xl w-full max-w-md">
+            <div className="relative bg-slate-800/80 backdrop-blur-2xl rounded-3xl p-10 border border-slate-700/60 shadow-2xl w-full max-w-md">
               {/* Holographic Frame */}
-              <div className="relative aspect-square rounded-2xl bg-gradient-to-br from-blue-100/70 via-sky-100/60 to-indigo-100/60 dark:from-blue-900/30 dark:via-sky-900/20 dark:to-indigo-900/20 flex items-center justify-center overflow-hidden">
+              <div className="relative aspect-square rounded-2xl bg-gradient-to-br from-blue-900/30 dark:via-sky-900/20 dark:to-indigo-900/20 flex items-center justify-center overflow-hidden">
                 {/* Orbital Rings */}
                 <motion.div
                   className="absolute inset-0 rounded-full border border-blue-400/30"
@@ -131,11 +130,11 @@ export default function Vision() {
                     </svg>
                   </div>
 
-                  <h4 className="text-xl font-semibold text-neutral-900 dark:text-white mb-2">
+                  <h4 className="text-xl font-semibold text-white mb-2">
                     {t("vision.innovationTitle")}
                   </h4>
 
-                  <p className="text-sm md:text-base text-neutral-600 dark:text-neutral-400 leading-relaxed">
+                  <p className="text-sm md:text-base text-neutral-400 leading-relaxed">
                     {t("vision.innovationText")}
                   </p>
                 </div>

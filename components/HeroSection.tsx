@@ -12,7 +12,7 @@ export default function HeroSection() {
   };
 
   return (
-    <section className="min-h-screen flex flex-col justify-center items-center text-center bg-gradient-to-br from-blue-50 via-white to-blue-50 dark:from-gray-900 dark:via-black dark:to-gray-900 text-gray-900 dark:text-white relative overflow-hidden px-6 md:px-10">
+    <section className="min-h-screen flex flex-col justify-center items-center text-center bg-gradient-to-br from-gray-900 via-black to-gray-900 text-white relative overflow-hidden px-6 md:px-10">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_40%,rgba(120,119,198,0.1),transparent_50%)] pointer-events-none"></div>
       <div className="relative z-10 max-w-6xl mx-auto">
         <motion.h1

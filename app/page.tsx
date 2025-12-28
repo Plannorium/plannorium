@@ -18,17 +18,12 @@ export default function Home() {
   const { language } = useLanguage();
   const [theme, setTheme] = useState('dark');
 
+  // Enforce dark theme
   useEffect(() => {
-    const savedTheme = localStorage.getItem('plannorium-theme');
-    if (savedTheme) {
-      setTheme(savedTheme);
-    }
+    setTheme('dark');
   }, []);
 
-  useEffect(() => {
-    document.documentElement.classList.toggle('dark', theme === 'dark');
-    localStorage.setItem('plannorium-theme', theme);
-  }, [theme]);
+  // Dark class is already set on html in layout
 
   return (
     <div className="min-h-screen">

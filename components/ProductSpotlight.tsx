@@ -10,9 +10,7 @@ export default function ProductSpotlight() {
       className="
         min-h-screen flex flex-col justify-center
         bg-gradient-to-br
-        from-blue-50 via-indigo-50 to-purple-50
-        dark:from-slate-900 dark:via-blue-900/20 dark:to-indigo-900/30
-        relative overflow-hidden
+from-slate-900 via-green-800 to-emerald-900 relative overflow-hidden py-[3.5rem] lg:py-[1rem]
       "
     >
       {/* Enhanced ambient glows */}
@@ -41,10 +39,10 @@ export default function ProductSpotlight() {
           transition={{ duration: 0.7 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight text-neutral-900 dark:text-white mb-6">
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight text-white mb-6">
             {t('products.title')}
           </h2>
-          <p className="text-lg md:text-xl text-neutral-600 dark:text-neutral-400 leading-relaxed">
+          <p className="text-lg md:text-xl text-neutral-400 leading-relaxed">
             {t('products.subtitle')}
           </p>
         </motion.div>
@@ -57,9 +55,9 @@ export default function ProductSpotlight() {
               className="
                 relative
                 rounded-3xl
-                bg-white/80 dark:bg-neutral-900/70
+                bg-neutral-900/70
                 backdrop-blur-xl
-                border border-neutral-200/60 dark:border-neutral-800
+                border border-neutral-800
                 p-8 md:p-10
               "
               initial={{ opacity: 0, y: 40 }}
@@ -77,11 +75,11 @@ export default function ProductSpotlight() {
                       alt={`${product.title} logo`}
                       className="w-12 h-12"
                     />
-                    <h3 className="text-2xl md:text-3xl font-semibold text-neutral-900 dark:text-white">
+                    <h3 className="text-2xl md:text-3xl font-semibold text-white">
                       {product.title}
                     </h3>
                   </div>
-                  <p className="text-base md:text-lg text-neutral-600 dark:text-neutral-400 leading-relaxed mb-8">
+                  <p className="text-base md:text-lg text-neutral-400 leading-relaxed mb-8">
                     {product.subtitle}
                   </p>
 

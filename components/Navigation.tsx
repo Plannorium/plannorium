@@ -15,9 +15,8 @@ export default function Navigation({ theme, setTheme }: NavigationProps) {
     <nav
       className="
         fixed top-0 left-0 right-0 z-50
-        backdrop-blur-xl
-        bg-white/70 dark:bg-black/60
-        border-b border-black/5 dark:border-white/10
+        backdrop-blur-xl bg-black/60
+        border-b border-black/5 border-white/10
         transition-colors duration-300
       "
     >
@@ -43,9 +42,8 @@ export default function Navigation({ theme, setTheme }: NavigationProps) {
                   key={index}
                   href={`#${generateAnchor(link)}`}
                   className="
-                    text-sm
-                    text-neutral-600 dark:text-neutral-300
-                    hover:text-neutral-900 dark:hover:text-white
+                    text-sm text-neutral-300
+                    hover:text-neutral-900 hover:text-white
                     transition-colors
                   "
                 >
@@ -61,10 +59,7 @@ export default function Navigation({ theme, setTheme }: NavigationProps) {
                 text-xs
                 px-3 py-1.5
                 rounded-full
-                border
-                border-neutral-300 dark:border-neutral-700
-                text-neutral-700 dark:text-neutral-300
-                hover:bg-neutral-100 dark:hover:bg-neutral-800
+                border border-white/10 text-neutral-300 hover:bg-neutral-800
                 transition-all hover:scale-105 hover:cursor-pointer
               "
             >
