@@ -27,7 +27,7 @@ export default function Footer() {
             </div>
           </div>
           <div>
-            <h2 className="text-xl font-semibold mb-6 text-white">Links</h2>
+            <h2 className="text-xl font-semibold mb-6 text-white">{t('footer.linksTitle')}</h2>
             <div className="flex flex-col space-y-3">
               {t('footer.links').map((link: string, index: number) => (
                 <Link key={index} href={`#${link.toLowerCase().replace(/\s/g, '')}`} className="text-slate-300 hover:text-white hover:translate-x-2 transition-all duration-300">
