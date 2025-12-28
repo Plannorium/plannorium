@@ -50,12 +50,12 @@ export default function HeroSection() {
           animate="visible"
           transition={{ delay: 0.6, duration: 0.8, ease: "easeOut" }}
         >
-          <button className="px-8 py-4 bg-gradient-to-r from-blue-600 to-blue-500 text-white rounded-full hover:from-blue-500 hover:to-blue-400 transition-all duration-300 font-medium text-lg shadow-lg hover:shadow-xl transform hover:scale-105 cursor-pointer">
+          <a href="#products" className="px-8 py-4 bg-gradient-to-r from-blue-600 to-blue-500 text-white rounded-full hover:from-blue-500 hover:to-blue-400 transition-all duration-300 font-medium text-lg shadow-lg hover:shadow-xl transform hover:scale-105 cursor-pointer">
             {t('hero.ctaExplore')}
-          </button>
-          <button className="px-8 py-4 bg-transparent border-2 border-white/30 text-white rounded-full hover:bg-white/10 hover:border-white/50 transition-all duration-300 font-medium text-lg backdrop-blur-sm cursor-pointer">
+          </a>
+          <a href="#vision" className="px-8 py-4 bg-transparent border-2 border-white/30 text-white rounded-full hover:bg-white/10 hover:border-white/50 transition-all duration-300 font-medium text-lg backdrop-blur-sm cursor-pointer">
             {t('hero.ctaVision')}
-          </button>
+          </a>
         </motion.div>
       </div>
       {/* Elegant background elements */}

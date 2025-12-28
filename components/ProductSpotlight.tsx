@@ -49,73 +49,87 @@ export default function ProductSpotlight() {
           </p>
         </motion.div>
 
-        {/* Product System Card */}
-        <motion.div
-          className="
-            relative
-            max-w-6xl mx-auto
-            rounded-3xl
-            bg-white/80 dark:bg-neutral-900/70
-            backdrop-blur-xl
-            border border-neutral-200/60 dark:border-neutral-800
-            p-12 md:p-16
-          "
-          initial={{ opacity: 0, y: 40 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
-        >
-          <div className="grid md:grid-cols-2 gap-16 items-center">
+        {/* Product Cards */}
+        <div className="grid md:grid-cols-2 gap-12">
+          {t('products.items').map((product: { title: string; subtitle: string; cta: string }, index: number) => (
+            <motion.div
+              key={index}
+              className="
+                relative
+                rounded-3xl
+                bg-white/80 dark:bg-neutral-900/70
+                backdrop-blur-xl
+                border border-neutral-200/60 dark:border-neutral-800
+                p-8 md:p-10
+              "
+              initial={{ opacity: 0, y: 40 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: index * 0.2 }}
+              viewport={{ once: true }}
+            >
+              <div className="grid md:grid-cols-2 gap-8 items-center">
 
-            {/* Left: Product Description */}
-            <div>
-              <h3 className="text-2xl md:text-3xl font-semibold text-neutral-900 dark:text-white mb-4">
-                {t('products.curenium.title')}
-              </h3>
-              <p className="text-base md:text-lg text-neutral-600 dark:text-neutral-400 leading-relaxed mb-8">
-                {t('products.curenium.subtitle')}
-              </p>
+                {/* Left: Product Description */}
+                <div>
+                  <div className="flex items-center gap-4 mb-4">
+                    <img
+                      src={product.title === 'Fabrin' ? '/fabrin.svg' : '/curemium-d.svg'}
+                      alt={`${product.title} logo`}
+                      className="w-12 h-12"
+                    />
+                    <h3 className="text-2xl md:text-3xl font-semibold text-neutral-900 dark:text-white">
+                      {product.title}
+                    </h3>
+                  </div>
+                  <p className="text-base md:text-lg text-neutral-600 dark:text-neutral-400 leading-relaxed mb-8">
+                    {product.subtitle}
+                  </p>
 
-              <button
-                className="
-                  inline-flex items-center
-                  px-6 py-3
-                  rounded-full
-                  text-sm font-medium
-                  text-white
-                  bg-blue-600
-                  hover:bg-blue-500
-                  transition-colors cursor-pointer
-                "
-              >
-                {t('products.curenium.cta')}
-              </button>
-            </div>
+                  <a
+                    href={product.title === 'Fabrin' ? 'https://fabrin.plannorium.com' : 'https://curenium.plannorium.com'}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="
+                      inline-flex items-center
+                      px-6 py-3
+                      rounded-full
+                      text-sm font-medium
+                      text-white
+                      bg-blue-600
+                      hover:bg-blue-500
+                      transition-colors cursor-pointer
+                    "
+                  >
+                    {product.cta}
+                  </a>
+                </div>
 
-            {/* Right: Abstract SVG Infographic */}
-            <div className="relative h-64 md:h-80 flex items-center justify-center">
-              <svg
-                viewBox="0 0 400 300"
-                className="w-full h-full"
-                fill="none"
-              >
-                {/* Nodes */}
-                <circle cx="200" cy="150" r="36" className="fill-blue-600/90" />
-                <circle cx="80" cy="80" r="20" className="fill-neutral-300 dark:fill-neutral-700" />
-                <circle cx="320" cy="90" r="20" className="fill-neutral-300 dark:fill-neutral-700" />
-                <circle cx="100" cy="230" r="20" className="fill-neutral-300 dark:fill-neutral-700" />
-                <circle cx="300" cy="230" r="20" className="fill-neutral-300 dark:fill-neutral-700" />
+                {/* Right: Abstract SVG Infographic */}
+                <div className="relative h-48 md:h-56 flex items-center justify-center">
+                  <svg
+                    viewBox="0 0 400 300"
+                    className="w-full h-full"
+                    fill="none"
+                  >
+                    {/* Nodes */}
+                    <circle cx="200" cy="150" r="36" className="fill-blue-600/90" />
+                    <circle cx="80" cy="80" r="20" className="fill-neutral-300 dark:fill-neutral-700" />
+                    <circle cx="320" cy="90" r="20" className="fill-neutral-300 dark:fill-neutral-700" />
+                    <circle cx="100" cy="230" r="20" className="fill-neutral-300 dark:fill-neutral-700" />
+                    <circle cx="300" cy="230" r="20" className="fill-neutral-300 dark:fill-neutral-700" />
 
-                {/* Connections */}
-                <line x1="200" y1="150" x2="80" y2="80" className="stroke-neutral-300 dark:stroke-neutral-700" strokeWidth="2" />
-                <line x1="200" y1="150" x2="320" y2="90" className="stroke-neutral-300 dark:stroke-neutral-700" strokeWidth="2" />
-                <line x1="200" y1="150" x2="100" y2="230" className="stroke-neutral-300 dark:stroke-neutral-700" strokeWidth="2" />
-                <line x1="200" y1="150" x2="300" y2="230" className="stroke-neutral-300 dark:stroke-neutral-700" strokeWidth="2" />
-              </svg>
-            </div>
+                    {/* Connections */}
+                    <line x1="200" y1="150" x2="80" y2="80" className="stroke-neutral-300 dark:stroke-neutral-700" strokeWidth="2" />
+                    <line x1="200" y1="150" x2="320" y2="90" className="stroke-neutral-300 dark:stroke-neutral-700" strokeWidth="2" />
+                    <line x1="200" y1="150" x2="100" y2="230" className="stroke-neutral-300 dark:stroke-neutral-700" strokeWidth="2" />
+                    <line x1="200" y1="150" x2="300" y2="230" className="stroke-neutral-300 dark:stroke-neutral-700" strokeWidth="2" />
+                  </svg>
+                </div>
 
-          </div>
-        </motion.div>
+              </div>
+            </motion.div>
+          ))}
+        </div>
 
       </div>
     </section>

@@ -7,7 +7,7 @@ export default function Roadmap() {
 
   return (
     <section
-      id="vision"
+      id="journey"
       className="
         min-h-screen flex flex-col justify-center
         bg-gradient-to-br

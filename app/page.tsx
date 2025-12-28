@@ -7,6 +7,8 @@ import { useLanguage } from '@/contexts/LanguageContext';
 import HeroSection from '../components/HeroSection';
 import ProductSpotlight from '../components/ProductSpotlight';
 import WhyPlannorium from '../components/WhyPlannorium';
+import Vision from '../components/Vision';
+import Testimonials from '../components/Testimonials';
 import Roadmap from '../components/Roadmap';
 import Team from '../components/Team';
 import Footer from '../components/Footer';
@@ -39,6 +41,7 @@ export default function Home() {
         <HeroSection />
         <ProductSpotlight />
         <WhyPlannorium />
+        <Vision />
         <Roadmap />
         <Team />
       </motion.main>

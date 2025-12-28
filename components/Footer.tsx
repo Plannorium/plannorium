@@ -12,24 +12,25 @@ export default function Footer() {
         <div className="grid md:grid-cols-3 gap-12 mb-12">
           <div>
             <img
-              src="/Plannorium-dark.png"
+              src="/Plannorium.png"
               alt="Plannorium"
-              className="h-20 mb-6"
+              className="h-20 mb-2"
             />
+            <h2 className="sr-only">Plannorium</h2>
             <p className="text-lg text-slate-300 leading-relaxed">{t('footer.tagline')}</p>
           </div>
           <div>
-            <h4 className="text-xl font-semibold mb-6 text-white">{t('footer.contact')}</h4>
+            <h2 className="text-xl font-semibold mb-6 text-white">{t('footer.contact')}</h2>
             <div className="space-y-3">
               <p className="text-slate-300 hover:text-white transition-colors">{t('footer.email')}</p>
               <p className="text-slate-300">{t('footer.location')}</p>
             </div>
           </div>
           <div>
-            <h4 className="text-xl font-semibold mb-6 text-white">Links</h4>
-            <div className="flex flex-col space-y-4">
+            <h2 className="text-xl font-semibold mb-6 text-white">Links</h2>
+            <div className="flex flex-col space-y-3">
               {t('footer.links').map((link: string, index: number) => (
-                <Link key={index} href={`#${link.toLowerCase().replace(/\s/g, '')}`} className="text-lg text-slate-300 hover:text-white hover:translate-x-2 transition-all duration-300">
+                <Link key={index} href={`#${link.toLowerCase().replace(/\s/g, '')}`} className="text-slate-300 hover:text-white hover:translate-x-2 transition-all duration-300">
                   {link}
                 </Link>
               ))}
@@ -42,7 +43,7 @@ export default function Footer() {
             <div className="flex flex-wrap gap-6">
               <Link href="https://www.instagram.com/plannorium/" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-white text-sm transition-colors">Instagram</Link>
               <Link href="https://www.linkedin.com/company/plannorium/" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-white text-sm transition-colors">LinkedIn</Link>
-              <Link href="https://x.com/plannorium?t=U4112cvWrn8YznM9wZZ8sg&s=09" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-white text-sm transition-colors">X</Link>
+              <Link href="https://x.com/plannorium" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-white text-sm transition-colors">X</Link>
             </div>
           </div>
         </div>

@@ -26,7 +26,7 @@ export default function Navigation({ theme, setTheme }: NavigationProps) {
           {/* Brand */}
           <Link href="/" className="flex items-center">
             <img
-              src={theme === 'dark' ? '/Plannorium-dark.png' : '/plannorium logo.png'}
+              src={"/Plannorium.png"}
               alt="Plannorium"
               className="h-10 md:h-12 w-auto"
             />
@@ -64,14 +64,14 @@ export default function Navigation({ theme, setTheme }: NavigationProps) {
                 border-neutral-300 dark:border-neutral-700
                 text-neutral-700 dark:text-neutral-300
                 hover:bg-neutral-100 dark:hover:bg-neutral-800
-                transition-all
+                transition-all hover:scale-105 hover:cursor-pointer
               "
             >
               {language === 'en' ? 'العربية' : 'English'}
             </button>
 
             {/* Theme Toggle */}
-            <button
+            {/* <button
               onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')}
               className="
                 h-9 w-9
@@ -86,7 +86,7 @@ export default function Navigation({ theme, setTheme }: NavigationProps) {
               aria-label="Toggle theme"
             >
               {theme === 'dark' ? <Sun size={16} /> : <Moon size={16} />}
-            </button>
+            </button> */}
 
             {/* Primary CTA */}
             <Link

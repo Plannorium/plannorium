@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import Script from 'next/script';
+import { Suspense } from 'react';
 import '@fontsource/inter/300.css';
 import '@fontsource/inter/400.css';
 import '@fontsource/inter/500.css';
@@ -7,6 +9,7 @@ import '@fontsource/inter/700.css';
 import '@fontsource/sora';
 import './globals.css';
 import { LanguageProvider } from '@/contexts/LanguageContext';
+import { PHProvider, PostHogPageview } from './providers';
 
 export const metadata: Metadata = {
   title: {
@@ -100,12 +103,46 @@ export default function RootLayout({
         <link rel="icon" href="/plannorium logo.png" />
         <link rel="apple-touch-icon" href="/plannorium logo.png" />
         <link rel="icon" type="image/png" sizes="32x32" href="/plannorium logo.png" />
-        <link rel="icon" type="image/png" sizes="16x16" href="/Plannorium-dark.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="/Plannorium.png" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              name: "Plannorium",
+              url: "https://plannorium.com",
+              logo: "https://www.plannorium.com/logo.png",
+              sameAs: [
+                "https://linkedin.com/company/plannorium",
+                "https://www.instagram.com/plannorium?igsh=YW10NTU2cWU4c24z",
+                "https://x.com/plannorium",
+                "https://www.facebook.com/61579475379975",
+              ],
+            }),
+          }}
+        />
+        <Script strategy="afterInteractive" src={`https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID`} />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'GA_MEASUREMENT_ID');
+          `}
+        </Script>
       </head>
       <body className="font-primary bg-porcelain-white-light dark:bg-ink-black-dark text-ink-black-light dark:text-porcelain-white-dark">
-        <LanguageProvider>
-          {children}
-        </LanguageProvider>
+        <PHProvider>
+          <Suspense>
+            <PostHogPageview />
+          </Suspense>
+          <LanguageProvider>
+            {children}
+          </LanguageProvider>
+        </PHProvider>
+        <Script src="https://cdn.botpress.cloud/webchat/v3.5/inject.js" defer />
+        <Script src="https://files.bpcontent.cloud/2025/12/28/10/20251228103649-54N2J17W.js" defer />
       </body>
     </html>
   );

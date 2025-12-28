@@ -5,6 +5,14 @@ import { useLanguage } from '@/contexts/LanguageContext';
 export default function Team() {
   const { t } = useLanguage();
 
+  const imageMap = [
+    '/planner.jpeg', // CEO
+    '/samer.jpeg', // Samer
+    '/Mulouk.png', // Mulouk
+    '/Mohamed Shata Pic.jpg', // Mohamed Shata
+    '/kazeem.png' // Kazeem
+  ];
+
   return (
     <section
       id="team"
@@ -102,11 +110,7 @@ export default function Team() {
                 >
                   {/* Image */}
                   <img
-                    src={
-                      member.name === 'Samer' ? '/samer.jpeg' :
-                      member.name === 'Mulouk' ? '/mulouk.jpeg' :
-                      '/shata.jpeg'
-                    }
+                    src={imageMap[index + 1]}
                     alt={member.name}
                     className="w-full aspect-[3/2] object-cover"
                   />
