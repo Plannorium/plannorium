@@ -13,7 +13,7 @@ export default function Footer() {
         <div className="grid md:grid-cols-3 gap-12 mb-12">
           <div>
             <img
-              src="/Plannorium.png"
+              src="/logo.png"
               alt="Plannorium"
               className="h-20 mb-2"
             />

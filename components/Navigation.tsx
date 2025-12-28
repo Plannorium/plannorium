@@ -27,7 +27,7 @@ export default function Navigation({ theme, setTheme }: NavigationProps) {
           {/* Brand */}
           <Link href="/" className="flex items-center">
             <img
-              src={"/Plannorium.png"}
+              src={"/logo.png"}
               alt="Plannorium"
               className="h-10 md:h-12 w-auto"
             />
