@@ -86,7 +86,7 @@ export const translations = {
       contact: "Contact",
       email: "support@plannorium.com",
       location: "Riyadh, Saudi Arabia",
-      copyright: "© 2025 Plannorium All rights reserved."
+      copyright: "Plannorium All rights reserved."
     }
   },
   ar: {
@@ -176,7 +176,7 @@ export const translations = {
       contact: "التواصل",
       email: "support@plannorium.com",
       location: "الرياض، المملكة العربية السعودية",
-      copyright: "© 2025 بلانوريوم جميع الحقوق محفوظة."
+      copyright: "بلانوريوم جميع الحقوق محفوظة."
     }
   }
 };

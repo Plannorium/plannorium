@@ -5,6 +5,8 @@ import { generateAnchor } from '@/utils/anchors';
 
 export default function Footer() {
   const { t } = useLanguage();
+  const currentYear = new Date().getFullYear();
+  const copyrightText = `© ${currentYear} ${t('footer.copyright')}`;
 
   return (
     <footer className="py-20 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 dark:from-black dark:via-slate-900 dark:to-black text-white relative overflow-hidden">
@@ -40,7 +42,7 @@ export default function Footer() {
         </div>
         <div className="border-t border-slate-700 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
-            <p className="text-slate-400 text-sm">{t('footer.copyright')}</p>
+            <p className="text-slate-400 text-sm">{copyrightText}</p>
             <div className="flex flex-wrap gap-6">
               <Link href="https://www.instagram.com/plannorium/" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-white text-sm transition-colors">Instagram</Link>
               <Link href="https://www.linkedin.com/company/plannorium/" target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-white text-sm transition-colors">LinkedIn</Link>
