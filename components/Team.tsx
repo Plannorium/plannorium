@@ -7,10 +7,8 @@ export default function Team() {
 
   const imageMap = [
     '/planner.jpeg', // CEO
-    '/samer.jpeg', // Samer
     '/Mulouk.png', // Mulouk
     '/shata.jpg', // Mohamed Shata
-    '/kazeem.png' // Kazeem
   ];
 
   return (
