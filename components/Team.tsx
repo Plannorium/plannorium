@@ -1,14 +1,13 @@
 // components/Team.tsx
-import { motion } from 'framer-motion';
-import { useLanguage } from '@/contexts/LanguageContext';
+import { motion } from "framer-motion";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 export default function Team() {
   const { t } = useLanguage();
 
   const imageMap = [
-    '/planner.jpeg', // CEO
-    '/Mulouk.png', // Mulouk
-    '/shata.jpg', // Mohamed Shata
+    "/planner.jpeg", // CEO
+    "/Mulouk.png", // Mulouk
   ];
 
   return (
@@ -26,7 +25,6 @@ export default function Team() {
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(99,102,241,0.06),transparent_55%)] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-6 md:px-10 relative z-10">
-
         {/* Header */}
         <motion.div
           className="mb-12 max-w-3xl"
@@ -35,97 +33,61 @@ export default function Team() {
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
         >
-          <h2 className="
+          <h2
+            className="
             text-4xl md:text-5xl lg:text-6xl font-bold mb-4
             bg-gradient-to-r from-white dark:via-indigo-200 dark:to-white
             bg-clip-text text-transparent
-          ">
-            {t('team.title')}
+          "
+          >
+            {t("team.title")}
           </h2>
           <p className="text-lg md:text-xl text-slate-300 leading-relaxed">
-            {t('team.supporting')}
+            {t("team.supporting")}
           </p>
         </motion.div>
 
         {/* Grid Collage */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-
-          {/* CEO — Dominant */}
-          <motion.div
-            className="lg:col-span-5"
-            initial={{ opacity: 0, y: 60 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.9 }}
-            viewport={{ once: true }}
-          >
-            <div className="
-              relative overflow-hidden
-              rounded-3xl
-              bg-slate-800/90
-              backdrop-blur-xl
-              border border-slate-700/60
-              shadow-3xl hover:scale-105
-            ">
-              {/* Image */}
-              <img
-                src={imageMap[0]}
-                alt={t('team.members')[0].name}
-                className="w-full aspect-square object-cover"
-              />
-
-              {/* Overlay */}
-              <div className="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-black/60 to-transparent">
-                <h3 className="text-2xl md:text-3xl font-semibold text-white">
-                  {t('team.members')[0].name}
-                </h3>
-                <p className="text-lg text-white/80 mt-1">
-                  {t('team.members')[0].role}
-                </p>
-              </div>
-            </div>
-          </motion.div>
-
-          {/* Other Founders — Editorial Stack */}
-          <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-8">
-
-            {t('team.members').slice(1).map(
-              (member: { name: string; role: string }, index: number) => (
-                <motion.div
-                  key={member.name}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 items-start max-w-5xl mx-auto">
+          {t("team.members").map(
+            (member: { name: string; role: string }, index: number) => (
+              <motion.div
+                key={member.name}
+                initial={{ opacity: 0, y: 40 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ delay: index * 0.2, duration: 0.8 }}
+                viewport={{ once: true }}
+              >
+                <div
                   className="
-                    relative overflow-hidden
-                    rounded-2xl
-                    bg-slate-800/80
-                    backdrop-blur-xl
-                    border border-slate-700/50
-                    shadow-2xl hover:scale-105
-                  "
-                  initial={{ opacity: 0, y: 40 }}
-                  whileInView={{ opacity: 1, y: 0 }}
-                  transition={{ delay: index * 0.15, duration: 0.8 }}
-                  viewport={{ once: true }}
+                  relative overflow-hidden
+                  rounded-3xl
+                  bg-slate-800/90
+                  backdrop-blur-xl
+                  border border-slate-700/60
+                  shadow-3xl hover:scale-[1.02] transition-transform duration-300
+                "
                 >
                   {/* Image */}
                   <img
-                    src={imageMap[index + 1]}
+                    src={imageMap[index]}
                     alt={member.name}
-                    className="w-full aspect-[3/2] object-cover"
+                    className="w-full aspect-square object-cover"
                   />
 
-                  {/* Meta */}
-                  <div className="p-6">
-                    <h4 className="text-xl font-semibold text-white">
+                  {/* Overlay */}
+                  <div className="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-black/80 via-black/40 to-transparent">
+                    <h3 className="text-2xl md:text-3xl font-semibold text-white">
                       {member.name}
-                    </h4>
-                    <p className="text-slate-400 mt-1">
+                    </h3>
+                    <p className="text-lg text-white/90 mt-1 font-medium">
                       {member.role}
                     </p>
                   </div>
-                </motion.div>
-              )
-            )}
-
-          </div>
+                </div>
+              </motion.div>
+            ),
+          )}
         </div>
       </div>
     </section>

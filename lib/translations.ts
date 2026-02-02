@@ -59,10 +59,6 @@ export const translations = {
       members: [
         { name: "Mustapha Shuaibu", role: "Chief Executive Officer" },
         { name: "Mulouk", role: "Chief Marketing Officer" },
-        {
-          name: "Mohamed Shata",
-          role: "Chief Marketing & Commercial Strategy Officer",
-        },
       ],
       supporting:
         "A focused team of founders and operators shaping Plannorium's product vision and long-term direction.",
@@ -169,7 +165,6 @@ export const translations = {
       members: [
         { name: "مصطفى شعيبو", role: "الرئيس التنفيذي" },
         { name: "ملوك", role: "مدير التسويق التنفيذي" },
-        { name: "محمد شطة", role: "مدير الاستراتيجية السوقية والتجارية" },
       ],
 
       supporting:
