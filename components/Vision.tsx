@@ -1,37 +1,68 @@
-// components/Vision.tsx
-import { motion } from "framer-motion";
+import { motion, useScroll, useTransform } from "framer-motion";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useRef } from "react";
 
 export default function Vision() {
   const { t } = useLanguage();
+  const containerRef = useRef(null);
+  const { scrollYProgress } = useScroll({
+    target: containerRef,
+    offset: ["start end", "end start"]
+  });
+
+  const y1 = useTransform(scrollYProgress, [0, 1], [0, -100]);
+  const y2 = useTransform(scrollYProgress, [0, 1], [0, -200]);
+  const opacity = useTransform(scrollYProgress, [0, 0.2, 0.8, 1], [0, 1, 1, 0]);
 
   return (
     <section
       id="vision"
+      ref={containerRef}
       className="
         min-h-screen flex flex-col justify-center
-        bg-gradient-to-br
-        from-slate-900 via-green-800 to-emerald-900
-        relative overflow-hidden py-[3.5rem] lg:py-[1rem]
+        bg-black
+        relative overflow-hidden py-24 md:py-32
       "
     >
+      {/* Cinematic Deep Background */}
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(15,23,42,1)_0%,rgba(0,0,0,1)_100%)]" />
+      
       {/* Ambient glows */}
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_40%,rgba(99,102,241,0.08),transparent_50%)] pointer-events-none" />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_60%,rgba(168,85,247,0.06),transparent_50%)] pointer-events-none" />
+      <motion.div 
+        style={{ y: y2, opacity }}
+        className="absolute inset-x-0 top-0 h-screen bg-[radial-gradient(circle_at_30%_40%,rgba(99,102,241,0.12),transparent_50%)] pointer-events-none" 
+      />
+      <motion.div 
+        style={{ y: y1, opacity }}
+        className="absolute inset-x-0 bottom-0 h-screen bg-[radial-gradient(circle_at_70%_60%,rgba(168,85,247,0.1),transparent_50%)] pointer-events-none" 
+      />
+      
+      {/* Floating Innovation Graphics (Foreground Parallax) */}
+      <motion.div 
+        style={{ y: y2 }}
+        className="absolute top-1/4 right-0 w-96 h-96 bg-blue-500/5 rounded-full blur-[120px] pointer-events-none"
+      />
+      <motion.div 
+        style={{ y: y1 }}
+        className="absolute bottom-1/4 left-0 w-64 h-64 bg-purple-500/5 rounded-full blur-[100px] pointer-events-none"
+      />
 
       <div className="max-w-6xl mx-auto px-6 md:px-10 relative z-10">
         {/* Header */}
         <motion.div
           className="text-center mb-16"
+          style={{ y: y1, opacity }}
           initial={{ opacity: 0, y: 24 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight text-white mb-6">
-            {t("vision.title")}
+          <h2 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight text-white mb-8">
+            <span className="bg-linear-to-b from-white to-white/60 bg-clip-text text-transparent">
+              {t("vision.title")}
+            </span>
           </h2>
-          <p className="text-lg md:text-xl text-neutral-400 leading-relaxed max-w-3xl mx-auto">
+          <p className="text-xl md:text-2xl text-neutral-400 leading-relaxed max-w-3xl mx-auto font-light">
             {t("vision.subtitle")}
           </p>
         </motion.div>
@@ -74,70 +105,30 @@ export default function Vision() {
             viewport={{ once: true }}
           >
             {/* Ambient Blue Glow */}
-            <div className="absolute -inset-6 rounded-full bg-gradient-to-br from-blue-400/25 via-sky-400/20 to-indigo-400/20 blur-3xl" />
+            <div className="absolute -inset-6 rounded-full bg-linear-to-br from-blue-400/25 via-sky-400/20 to-indigo-400/20 blur-3xl" />
 
             {/* Main Glass Card */}
             <div className="relative bg-slate-800/80 backdrop-blur-2xl rounded-3xl p-10 border border-slate-700/60 shadow-2xl w-full max-w-md">
-              {/* Holographic Frame */}
-              <div className="relative aspect-square rounded-2xl bg-gradient-to-br from-blue-900/30 dark:via-sky-900/20 dark:to-indigo-900/20 flex items-center justify-center overflow-hidden">
-                {/* Orbital Rings */}
-                <motion.div
-                  className="absolute inset-0 rounded-full border border-blue-400/30"
-                  animate={{ rotate: 360 }}
-                  transition={{
-                    duration: 42,
-                    repeat: Infinity,
-                    ease: "linear",
-                  }}
+              
+              {/* Holographic Image Frame */}
+              <div className="relative w-full aspect-square rounded-2xl overflow-hidden shadow-2xl border border-white/10 group mb-8">
+                <img
+                  src="/vision-realistic.png"
+                  alt={t("vision.innovationTitle")}
+                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
-                <motion.div
-                  className="absolute inset-6 rounded-full border border-sky-400/25"
-                  animate={{ rotate: -360 }}
-                  transition={{
-                    duration: 60,
-                    repeat: Infinity,
-                    ease: "linear",
-                  }}
-                />
+                <div className="absolute inset-0 bg-linear-to-t from-black/60 via-transparent to-transparent pointer-events-none" />
+              </div>
 
-                {/* Floating Data Nodes */}
-                <motion.div
-                  className="absolute top-8 left-10 w-3 h-3 rounded-full bg-blue-500"
-                  animate={{ y: [0, -12, 0] }}
-                  transition={{ duration: 4, repeat: Infinity }}
-                />
-                <motion.div
-                  className="absolute bottom-10 right-12 w-2.5 h-2.5 rounded-full bg-sky-500"
-                  animate={{ y: [0, 10, 0] }}
-                  transition={{ duration: 5, repeat: Infinity }}
-                />
+              {/* Intelligence Core Text */}
+              <div className="relative z-10 text-center px-2">
+                <h4 className="text-xl font-semibold text-white mb-2">
+                  {t("vision.innovationTitle")}
+                </h4>
 
-                {/* Intelligence Core */}
-                <div className="relative z-10 text-center px-6">
-                  <div className="w-24 h-24 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-blue-600 to-indigo-600 flex items-center justify-center shadow-xl">
-                    <svg
-                      className="w-12 h-12 text-white"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth={2}
-                        d="M13 10V3L4 14h7v7l9-11h-7z"
-                      />
-                    </svg>
-                  </div>
-
-                  <h4 className="text-xl font-semibold text-white mb-2">
-                    {t("vision.innovationTitle")}
-                  </h4>
-
-                  <p className="text-sm md:text-base text-neutral-400 leading-relaxed">
-                    {t("vision.innovationText")}
-                  </p>
-                </div>
+                <p className="text-sm md:text-base text-neutral-400 leading-relaxed">
+                  {t("vision.innovationText")}
+                </p>
               </div>
             </div>
           </motion.div>

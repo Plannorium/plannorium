@@ -7,7 +7,7 @@ export default function Team() {
 
   const imageMap = [
     "/planner.jpeg", // CEO
-    "/Mulouk.png", // Mulouk
+    "/Mulouk_ups_mn.png", // Mulouk
   ];
 
   return (
@@ -16,13 +16,38 @@ export default function Team() {
       className="
         min-h-screen
         flex flex-col justify-center
-        bg-gradient-to-br
-        from-slate-900 via-green-800 to-emerald-900
-        relative overflow-hidden py-[3.5rem] lg:py-[1rem]
+        bg-black
+        relative overflow-hidden py-24 md:py-32
       "
     >
-      {/* Ambient light */}
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(99,102,241,0.06),transparent_55%)] pointer-events-none" />
+      {/* Cinematic Background Loop (Abstract) */}
+      <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
+        <motion.div
+           animate={{ 
+             scale: [1, 1.2, 1],
+             rotate: [0, 5, 0],
+             opacity: [0.3, 0.5, 0.3]
+           }}
+           transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
+           className="absolute -top-[20%] -left-[20%] w-[140%] h-[140%] bg-[radial-gradient(circle_at_50%_50%,rgba(15,23,42,1)_0%,rgba(0,0,0,1)_100%)]"
+        />
+        <motion.div
+           animate={{ 
+             x: ["-10%", "10%", "-10%"],
+             y: ["-10%", "10%", "-10%"],
+           }}
+           transition={{ duration: 30, repeat: Infinity, ease: "easeInOut" }}
+           className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_30%_30%,rgba(59,130,246,0.05),transparent_50%)] blur-[100px]"
+        />
+        <motion.div
+           animate={{ 
+             x: ["10%", "-10%", "10%"],
+             y: ["10%", "-10%", "10%"],
+           }}
+           transition={{ duration: 25, repeat: Infinity, ease: "easeInOut" }}
+           className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_70%_70%,rgba(147,51,234,0.05),transparent_50%)] blur-[100px]"
+        />
+      </div>
 
       <div className="max-w-7xl mx-auto px-6 md:px-10 relative z-10">
         {/* Header */}
@@ -33,13 +58,11 @@ export default function Team() {
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
         >
-          <h2
-            className="
+          <h2 className="
             text-4xl md:text-5xl lg:text-6xl font-bold mb-4
-            bg-gradient-to-r from-white dark:via-indigo-200 dark:to-white
+            bg-linear-to-r from-white dark:via-indigo-200 dark:to-white
             bg-clip-text text-transparent
-          "
-          >
+          ">
             {t("team.title")}
           </h2>
           <p className="text-lg md:text-xl text-slate-300 leading-relaxed">
@@ -72,11 +95,14 @@ export default function Team() {
                   <img
                     src={imageMap[index]}
                     alt={member.name}
-                    className="w-full aspect-square object-cover"
+                    className={`
+                      w-full aspect-square object-cover
+                      ${index === 1 ? 'scale-125 -translate-y-4' : ''}
+                    `}
                   />
 
                   {/* Overlay */}
-                  <div className="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-black/80 via-black/40 to-transparent">
+              <div className="absolute bottom-0 left-0 right-0 p-8 bg-linear-to-t from-black/60 to-transparent">
                     <h3 className="text-2xl md:text-3xl font-semibold text-white">
                       {member.name}
                     </h3>

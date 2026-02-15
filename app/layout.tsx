@@ -10,6 +10,7 @@ import '@fontsource/sora';
 import './globals.css';
 import { LanguageProvider } from '@/contexts/LanguageContext';
 import { PHProvider, PostHogPageview } from './providers';
+import SmoothScroll from '@/components/SmoothScroll';
 
 export const metadata: Metadata = {
   title: {
@@ -143,7 +144,9 @@ export default function RootLayout({
             <PostHogPageview />
           </Suspense>
           <LanguageProvider>
-            {children}
+            <SmoothScroll>
+              {children}
+            </SmoothScroll>
           </LanguageProvider>
         </PHProvider>
         <Script src="https://cdn.botpress.cloud/webchat/v3.5/inject.js" defer />
