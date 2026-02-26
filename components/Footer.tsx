@@ -9,7 +9,7 @@ export default function Footer() {
   const copyrightText = `© ${currentYear} ${t('footer.copyright')}`;
 
   return (
-    <footer className="py-20 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 dark:from-black dark:via-slate-900 dark:to-black text-white relative overflow-hidden">
+    <footer className="relative bg-linear-to-br from-slate-900 via-slate-800 to-slate-900 border-t border-white/10 py-16">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_20%,rgba(59,130,246,0.05),transparent_50%)] pointer-events-none"></div>
       <div className="max-w-7xl mx-auto px-6 md:px-10 relative z-10">
         <div className="grid md:grid-cols-3 gap-12 mb-12">

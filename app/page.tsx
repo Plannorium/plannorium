@@ -1,46 +1,38 @@
 'use client';
 
-import { motion } from 'framer-motion';
-import { useEffect, useState } from 'react';
-import { useLanguage } from '@/contexts/LanguageContext';
-
-import HeroSection from '../components/HeroSection';
-import ProductSpotlight from '../components/ProductSpotlight';
-import WhyPlannorium from '../components/WhyPlannorium';
-import Vision from '../components/Vision';
-import Testimonials from '../components/Testimonials';
-import Roadmap from '../components/Roadmap';
-import Team from '../components/Team';
-import Footer from '../components/Footer';
-import Navigation from '../components/Navigation';
+import { useEffect } from 'react';
+import PremiumNavbar from '@/components/premium/PremiumNavbar';
+import PremiumHero from '@/components/premium/PremiumHero';
+import ProductCanvases from '@/components/premium/ProductCanvases';
+import PremiumPhilosophy from '@/components/premium/PremiumPhilosophy';
+import EcosystemProtocol from '@/components/premium/EcosystemProtocol';
+import PremiumFooter from '@/components/premium/PremiumFooter';
+import Roadmap from '@/components/Roadmap';
+import Team from '@/components/Team';
 
 export default function Home() {
-  const { language } = useLanguage();
-  const [theme, setTheme] = useState('dark');
-
-  // Enforce dark theme
-  useEffect(() => {
-    setTheme('dark');
-  }, []);
-
-  // Dark class is already set on html in layout
-
   return (
-    <div className="min-h-screen">
-      <Navigation theme={theme} setTheme={setTheme} />
-      <motion.main
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ duration: 0.5, ease: 'easeOut' }}
-      >
-        <HeroSection />
-        <ProductSpotlight />
-        <WhyPlannorium />
-        <Vision />
-        <Roadmap />
+    <div className="relative min-h-screen bg-obsidian selection:bg-brand selection:text-obsidian overflow-x-hidden">
+      {/* Global Noise Overlay */}
+      <div className="noise-overlay" />
+      
+      <PremiumNavbar />
+      
+      <main>
+        <PremiumHero />
+        <PremiumPhilosophy />
+        <ProductCanvases />
+        <EcosystemProtocol />
+        
+        {/* Keeping some existing content if needed, but styled for premium vibe */}
+        <div className="bg-obsidian py-20">
+           <Roadmap />
+        </div>
+        
         <Team />
-      </motion.main>
-      <Footer />
+      </main>
+      
+      <PremiumFooter />
     </div>
   );
 }

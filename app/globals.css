@@ -1,32 +1,68 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink-black-light: #0C0C0C;
-  --color-ink-black-dark: #000000;
-  --color-porcelain-white-light: #FFFFFF;
-  --color-porcelain-white-dark: #F4F4F4;
-  --color-silk-gray-light: #F7F7F8;
-  --color-silk-gray-dark: #1A1A1C;
-  --color-plannorium-gold-light: #C8A86B;
-  --color-plannorium-gold-dark: #D4BB79;
-  --color-royal-blue-light: #2A4FFF;
-  --color-royal-blue-dark: #4F6AFF;
-  --color-soft-teal: #B7E3E4;
-  --color-muted-purple: #A9A3FF;
-  --shadow-soft: 0 5px 20px rgba(0, 0, 0, 0.05);
-  --radius-md: 12px;
-  --font-family-primary: Inter, sans-serif;
-  --font-family-secondary: Sora, sans-serif;
-  --spacing-gutter: 32px;
-  --spacing-mobile-gutter: 16px;
-  --spacing-outer-padding: 120px;
-  --spacing-mobile-padding: 24px;
+  /* Core Palette */
+  --color-obsidian: #0A0A0B;
+  --color-obsidian-light: #141415;
+  
+  /* Brand Palette (Emerald/Teal) */
+  --color-brand: #10B981;
+  --color-brand-light: #34D399;
+  --color-brand-dark: #059669;
+  --color-brand-muted: rgba(16, 185, 129, 0.4);
+  --color-mercury: #E5E7EB;
+  --color-mercury-dark: #9CA3AF;
+  
+  --shadow-premium: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  --shadow-brand: 0 0 20px rgba(16, 185, 129, 0.2);
+  
+  --font-sora: "Sora", sans-serif;
+  --font-inter: "Inter", sans-serif;
 }
 
-html {
-  scroll-behavior: smooth;
+
+@layer base {
+  :root {
+    --background: var(--color-obsidian);
+    --foreground: var(--color-mercury);
+  }
+
+  body {
+    @apply bg-obsidian text-mercury antialiased selection:bg-brand selection:text-obsidian;
+    font-family: var(--font-inter);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-sora);
+    @apply tracking-tight;
+  }
 }
 
-body {
-  @apply antialiased;
+@layer utilities {
+  .noise-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.03;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  }
+
+  .glass-island {
+    @apply backdrop-blur-xl bg-obsidian/60 border border-white/10;
+  }
+
+  .text-gradient-brand {
+    @apply bg-linear-to-br from-brand via-brand-light to-brand-dark bg-clip-text text-transparent;
+  }
+
+  .premium-blur {
+    backdrop-filter: blur(20px) saturate(180%);
+  }
 }
+
+

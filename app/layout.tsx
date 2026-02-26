@@ -138,7 +138,7 @@ export default function RootLayout({
           `}
         </Script>
       </head>
-      <body className="font-primary bg-porcelain-white-light dark:bg-ink-black-dark text-ink-black-light dark:text-porcelain-white-dark">
+      <body className="font-inter bg-obsidian text-mercury">
         <PHProvider>
           <Suspense>
             <PostHogPageview />

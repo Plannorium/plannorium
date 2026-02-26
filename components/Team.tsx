@@ -1,121 +1,214 @@
-// components/Team.tsx
+"use client";
+
+import React, { useEffect, useRef } from 'react';
 import { motion } from "framer-motion";
+import { gsap } from 'gsap';
 import { useLanguage } from "@/contexts/LanguageContext";
+import { Linkedin, Twitter, ExternalLink, Instagram, Facebook } from "lucide-react";
+
 
 export default function Team() {
   const { t } = useLanguage();
+  const containerRef = useRef<HTMLDivElement>(null);
 
   const imageMap = [
     "/planner.jpeg", // CEO
-    "/Mulouk_ups_mn.png", // Mulouk
+    "/Mulouk.png", // Mulouk
+    "/Ahmad.jpeg", // Ahmad
   ];
+
+  useEffect(() => {
+    const ctx = gsap.context(() => {
+      // Card Entrance
+      gsap.from(".member-card", {
+        y: 100,
+        opacity: 0,
+        stagger: 0.2,
+        duration: 1.2,
+        ease: "power4.out",
+        scrollTrigger: {
+          trigger: containerRef.current,
+          start: "top center+=200",
+        }
+      });
+
+      // Individual Card Animation
+      const cards = gsap.utils.toArray(".member-card");
+      cards.forEach((card: any) => {
+        const nameAndRole = card.querySelectorAll(".member-name, .member-role");
+        
+        const tl = gsap.timeline({
+          scrollTrigger: {
+            trigger: card,
+            start: "top 80%",
+            toggleActions: "play none none none"
+          }
+        });
+
+        tl.fromTo(nameAndRole, 
+          { y: "120%", opacity: 0 },
+          { 
+            y: "0%", 
+            opacity: 1, 
+            duration: 0.8, 
+            stagger: 0.1, 
+            ease: "power3.out",
+            delay: 0.3
+          }
+        )
+        .to(nameAndRole, {
+          y: "120%",
+          opacity: 0,
+          stagger: 0.05,
+          duration: 0.6,
+          ease: "power3.in",
+          delay: 2, // Visible for 2s
+          onComplete: () => {
+            gsap.set(nameAndRole, { clearProps: "all" });
+          }
+        });
+      });
+
+
+
+    }, containerRef);
+    return () => ctx.revert();
+  }, []);
 
   return (
     <section
       id="team"
-      className="
-        min-h-screen
-        flex flex-col justify-center
-        bg-black
-        relative overflow-hidden py-24 md:py-32
-      "
+      ref={containerRef}
+      className="min-h-screen flex flex-col justify-center bg-obsidian relative overflow-hidden py-32 md:py-48"
     >
-      {/* Cinematic Background Loop (Abstract) */}
+
+      {/* Advanced Atmospheric Background */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
+        <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_50%_50%,rgba(16,185,129,0.03)_0%,transparent_70%)]" />
+        
         <motion.div
            animate={{ 
              scale: [1, 1.2, 1],
-             rotate: [0, 5, 0],
-             opacity: [0.3, 0.5, 0.3]
+             opacity: [0.1, 0.2, 0.1],
            }}
-           transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-           className="absolute -top-[20%] -left-[20%] w-[140%] h-[140%] bg-[radial-gradient(circle_at_50%_50%,rgba(15,23,42,1)_0%,rgba(0,0,0,1)_100%)]"
+           transition={{ duration: 15, repeat: Infinity, ease: "linear" }}
+           className="absolute -top-[20%] -right-[10%] w-[60%] h-[60%] bg-brand/10 blur-[150px] rounded-full will-change-transform"
         />
+        
         <motion.div
            animate={{ 
              x: ["-10%", "10%", "-10%"],
              y: ["-10%", "10%", "-10%"],
            }}
-           transition={{ duration: 30, repeat: Infinity, ease: "easeInOut" }}
-           className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_30%_30%,rgba(59,130,246,0.05),transparent_50%)] blur-[100px]"
-        />
-        <motion.div
-           animate={{ 
-             x: ["10%", "-10%", "10%"],
-             y: ["10%", "-10%", "10%"],
-           }}
            transition={{ duration: 25, repeat: Infinity, ease: "easeInOut" }}
-           className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_70%_70%,rgba(147,51,234,0.05),transparent_50%)] blur-[100px]"
+           className="absolute bottom-0 left-0 w-full h-full bg-[radial-gradient(circle_at_20%_80%,rgba(16,185,129,0.05),transparent_50%)] blur-[120px] will-change-transform"
         />
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 md:px-10 relative z-10">
-        {/* Header */}
-        <motion.div
-          className="mb-12 max-w-3xl"
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8 }}
-          viewport={{ once: true }}
-        >
-          <h2 className="
-            text-4xl md:text-5xl lg:text-6xl font-bold mb-4
-            bg-linear-to-r from-white dark:via-indigo-200 dark:to-white
-            bg-clip-text text-transparent
-          ">
-            {t("team.title")}
-          </h2>
-          <p className="text-lg md:text-xl text-slate-300 leading-relaxed">
-            {t("team.supporting")}
-          </p>
-        </motion.div>
+      <div className="max-w-7xl mx-auto px-6 md:px-10 relative z-10 w-full">
+        {/* Header Section */}
+        <div className="grid lg:grid-cols-2 gap-12 items-end mb-24">
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8 }}
+            viewport={{ once: true }}
+          >
+            <span className="text-brand font-bold tracking-[0.3em] uppercase text-xs mb-6 block">
+              {t("team.tagline")}
+            </span>
+            <h2 className="text-5xl md:text-7xl font-display font-bold text-white mb-6 leading-tight">
+              {t("team.headline")} <br />
+              <span className="text-gradient-brand">{t("team.titleAccent")}</span>
+            </h2>
+          </motion.div>
+          
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.2 }}
+            viewport={{ once: true }}
+            className="lg:pb-4"
+          >
+            <p className="text-xl text-mercury/40 max-w-lg leading-relaxed">
+              {t("team.supporting")}
+            </p>
+          </motion.div>
+        </div>
 
-        {/* Grid Collage */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 items-start max-w-5xl mx-auto">
-          {t("team.members").map(
-            (member: { name: string; role: string }, index: number) => (
-              <motion.div
-                key={member.name}
-                initial={{ opacity: 0, y: 40 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                transition={{ delay: index * 0.2, duration: 0.8 }}
-                viewport={{ once: true }}
-              >
-                <div
-                  className="
-                  relative overflow-hidden
-                  rounded-3xl
-                  bg-slate-800/90
-                  backdrop-blur-xl
-                  border border-slate-700/60
-                  shadow-3xl hover:scale-[1.02] transition-transform duration-300
-                "
-                >
-                  {/* Image */}
-                  <img
+
+        {/* Team Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20">
+          {t("team.members").map((member: { name: string; role: string; social: any }, index: number) => (
+            <div 
+              key={member.name}
+              className="member-card group relative will-change-transform"
+            >
+              <div className="relative aspect-4/5 overflow-hidden rounded-[3rem] bg-zinc-900 border border-white/5 transition-all duration-700 group-hover:border-brand/50 group-hover:shadow-[0_40px_100px_rgba(0,0,0,0.8)] transform-gpu">
+                
+                {/* Image Wrap */}
+                <div className="absolute inset-0 bg-zinc-950">
+                  <motion.img
                     src={imageMap[index]}
                     alt={member.name}
                     className={`
-                      w-full aspect-square object-cover
-                      ${index === 1 ? 'scale-125 -translate-y-4' : ''}
+                      w-full h-full object-cover grayscale transition-all duration-1000 
+                      group-hover:grayscale-0 group-hover:scale-110 
+                      ${index === 1 ? 'object-top' : ''}
+                      will-change-transform
                     `}
                   />
+                  <div className="absolute inset-0 bg-linear-to-t from-obsidian via-obsidian/20 to-transparent opacity-80 group-hover:opacity-40 transition-opacity duration-700" />
+                </div>
 
-                  {/* Overlay */}
-              <div className="absolute bottom-0 left-0 right-0 p-8 bg-linear-to-t from-black/60 to-transparent">
-                    <h3 className="text-2xl md:text-3xl font-semibold text-white">
-                      {member.name}
-                    </h3>
-                    <p className="text-lg text-white/90 mt-1 font-medium">
-                      {member.role}
-                    </p>
+                {/* Info Overlay */}
+                <div className="absolute bottom-0 left-0 right-0 p-12 translate-y-12 group-hover:translate-y-0 transition-transform duration-700 pointer-events-none transform-gpu">
+                  <div className="overflow-hidden mb-2">
+                     <h3 className="member-name text-4xl md:text-5xl font-display font-bold text-white translate-y-[120%] opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500 delay-100 will-change-transform">
+                        {member.name}
+                     </h3>
+                  </div>
+                  <div className="overflow-hidden">
+                     <p className="member-role text-brand font-bold text-lg uppercase tracking-widest translate-y-[120%] opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500 delay-200 will-change-transform">
+                        {member.role}
+                     </p>
+                  </div>
+
+                  
+                  {/* Social Links shown on hover */}
+                  <div className="flex gap-4 mt-8 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-300 pointer-events-auto">
+                     {member.social?.linkedin && (
+                       <a href={member.social.linkedin} target="_blank" rel="noopener noreferrer" className="w-12 h-12 rounded-full bg-white/10 backdrop-blur-md border border-white/10 flex items-center justify-center hover:bg-brand hover:text-obsidian transition-all">
+                          <Linkedin size={20} />
+                       </a>
+                     )}
+                     {member.social?.twitter && (
+                       <a href={member.social.twitter} target="_blank" rel="noopener noreferrer" className="w-12 h-12 rounded-full bg-white/10 backdrop-blur-md border border-white/10 flex items-center justify-center hover:bg-brand hover:text-obsidian transition-all">
+                          <Twitter size={20} />
+                       </a>
+                     )}
+                     {member.social?.instagram && (
+                        <a href={member.social.instagram} target="_blank" rel="noopener noreferrer" className="w-12 h-12 rounded-full bg-white/10 backdrop-blur-md border border-white/10 flex items-center justify-center hover:bg-brand hover:text-obsidian transition-all">
+                           <Instagram size={20} />
+                        </a>
+                     )}
+                     <button className="w-12 h-12 rounded-full bg-white/10 backdrop-blur-md border border-white/10 flex items-center justify-center hover:bg-brand hover:text-obsidian transition-all ml-auto">
+                        <ExternalLink size={20} />
+                     </button>
                   </div>
                 </div>
-              </motion.div>
-            ),
-          )}
+
+
+                {/* Decorative Elements */}
+                <div className="absolute top-8 right-8 w-1 h-16 bg-linear-to-b from-brand to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-1000" />
+                <div className="absolute top-8 right-8 h-1 w-16 bg-linear-to-l from-brand to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-1000" />
+              </div>
+            </div>
+          ))}
         </div>
       </div>
     </section>
   );
 }
+
+

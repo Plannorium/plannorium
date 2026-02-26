@@ -1,126 +1,148 @@
-// components/Roadmap.tsx
+"use client";
+
+import React from 'react';
 import { motion } from "framer-motion";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { Calendar, CheckCircle2, Circle } from "lucide-react";
 
 export default function Roadmap() {
   const { t } = useLanguage();
 
+  const roadmapItems = t("roadmap.items") || [];
+
   return (
     <section
       id="journey"
-      className="
-        min-h-screen flex flex-col justify-center
-bg-gradient-to-br  from-slate-900 via-slate-800 to-slate-900 text-slate-900
-        relative overflow-hidden
-      "
+      className="relative py-32 bg-obsidian overflow-hidden"
     >
-      {/* Enhanced ambient glows */}
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_40%_30%,rgba(16,185,129,0.08),transparent_50%)] pointer-events-none" />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_70%,rgba(6,182,212,0.06),transparent_50%)] pointer-events-none" />
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(20,184,166,0.04),transparent_70%)] pointer-events-none" />
+      {/* Background Decorative Elements */}
+      <div className="absolute top-0 left-0 w-full h-full pointer-events-none">
+        <div className="absolute top-1/4 -left-20 w-80 h-80 bg-brand/5 blur-[120px] rounded-full" />
+        <div className="absolute bottom-1/4 -right-20 w-80 h-80 bg-brand/5 blur-[120px] rounded-full" />
+      </div>
 
-      {/* Floating geometric elements */}
-      <div className="absolute top-24 right-12 w-28 h-28 bg-gradient-to-br from-emerald-200/30 to-teal-200/30 rounded-full blur-xl animate-pulse" />
-      <div
-        className="absolute bottom-36 left-16 w-20 h-20 bg-gradient-to-br from-cyan-200/25 to-blue-200/25 rounded-full blur-lg animate-pulse"
-        style={{ animationDelay: "1.2s" }}
-      />
-      <div
-        className="absolute top-1/3 left-1/5 w-14 h-14 bg-gradient-to-br from-teal-300/20 to-emerald-300/20 rounded-full blur-md animate-pulse"
-        style={{ animationDelay: "2.4s" }}
-      />
-      <div
-        className="absolute bottom-24 right-1/4 w-18 h-18 bg-gradient-to-br from-green-200/30 to-emerald-200/30 rounded-full blur-lg animate-pulse"
-        style={{ animationDelay: "3.6s" }}
-      />
-
-      {/* Additional floating elements */}
-      <div
-        className="absolute top-48 left-24 w-10 h-10 bg-gradient-to-br from-cyan-300/40 to-teal-300/40 rounded-full blur-sm animate-bounce"
-        style={{ animationDelay: "0.8s", animationDuration: "3.5s" }}
-      />
-      <div
-        className="absolute bottom-48 right-32 w-12 h-12 bg-gradient-to-br from-emerald-200/35 to-green-200/35 rounded-full blur-sm animate-bounce"
-        style={{ animationDelay: "1.8s", animationDuration: "4.5s" }}
-      />
-      <div
-        className="absolute top-2/3 right-1/3 w-8 h-8 bg-gradient-to-br from-teal-300/30 to-cyan-300/30 rounded-full blur-sm animate-bounce"
-        style={{ animationDelay: "2.8s", animationDuration: "5.5s" }}
-      />
-
-      <div className="max-w-6xl mx-auto px-6 md:px-10 relative z-10">
-        {/* Header */}
+      <div className="container relative z-10 px-6 mx-auto">
         <motion.div
-          className="text-center mb-20"
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, ease: "easeOut" }}
+          className="max-w-3xl mb-24"
+          initial={{ opacity: 0, x: -20 }}
+          whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
+          transition={{ duration: 0.8 }}
         >
-          <h2
-            className="
-              text-5xl md:text-6xl lg:text-7xl
-              font-semibold tracking-tight
-              bg-gradient-to-r
-from-white via-blue-200 to-white
-              bg-clip-text text-transparent
-            "
-          >
-            {t("roadmap.title")}
+          <span className="text-brand font-bold tracking-[0.3em] uppercase text-xs mb-4 block">
+            {t("roadmap.tagline")}
+          </span>
+          <h2 className="text-4xl md:text-6xl font-display font-bold text-white mb-6">
+            {t("roadmap.title")} <br />
+            <span className="text-gradient-brand">{t("roadmap.titleAccent")}</span>
           </h2>
+          <p className="text-xl text-mercury/40 max-w-xl">
+            {t("roadmap.description")}
+          </p>
         </motion.div>
 
-        {/* Timeline - Staggered Cards */}
-        <div className="grid gap-8 md:gap-12">
-          {t("roadmap.items").map((item: string, index: number) => (
-            <motion.div
-              key={index}
-              className={`flex items-center gap-8 ${
-                index % 2 === 1 ? "md:flex-row-reverse" : ""
-              }`}
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{
-                delay: index * 0.15,
-                duration: 0.8,
-                ease: "easeOut",
-              }}
-              viewport={{ once: true }}
-            >
-              {/* Step Indicator */}
-              <div
-                className="
-                  flex-shrink-0
-                  w-16 h-16
-                  rounded-full bg-neutral-900/70 
-                  flex items-center justify-center
-                  text-white text-xl font-bold
-                  shadow-lg
-                  border border-gray-700
-                "
-                 >
-                {index + 1}
-              </div>
+        <div className="relative">
+          {/* Vertical Line */}
+          <div className="absolute left-8 top-0 bottom-0 w-px bg-linear-to-b from-brand/50 via-brand/10 to-transparent hidden md:block" />
 
-              {/* Content Card */}
-              <div
-                className="
-                  flex-1 bg-slate-800/90
-                  backdrop-blur-xl
-                  rounded-3xl
-                  p-8 md:p-10
-                  border border-slate-700/60
-                  shadow-xl hover:shadow-2xl
-                  transition-all duration-300 hover:scale-[1.02]
-                "
+          <div className="space-y-12">
+            {roadmapItems.map((item: string, index: number) => (
+              <motion.div
+                key={index}
+                className="relative flex flex-col md:flex-row gap-8 items-start group"
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.5, delay: index * 0.1 }}
               >
-                <p className="text-lg md:text-xl text-slate-200 leading-relaxed">
-                  {item}
-                </p>
-              </div>
-            </motion.div>
-          ))}
+                {/* Connector Node */}
+                <div className="hidden md:flex absolute left-8 -translate-x-1/2 w-4 h-4 rounded-full bg-obsidian border-2 border-brand items-center justify-center z-10">
+                   {index === 0 ? (
+                     <div className="w-full h-full rounded-full bg-brand flex items-center justify-center">
+                        <CheckCircle2 size={10} className="text-obsidian" />
+                     </div>
+                   ) : index === 1 ? (
+                     <div className="w-1.5 h-1.5 rounded-full bg-brand animate-pulse" />
+                   ) : (
+                     <div className="w-1.5 h-1.5 rounded-full bg-brand/20" />
+                   )}
+                </div>
+
+                {/* Content Card */}
+                <div className="flex-1 md:pl-20">
+                   <div className={`glass-island p-8 rounded-4xl border transition-all duration-500 ${
+                     index === 1 ? 'border-brand/30 shadow-brand/10' : 'border-white/10 hover:border-brand/30'
+                   }`}>
+                    <div className="flex items-center justify-between mb-6">
+                      <div className="flex items-center gap-4">
+                        <div className={`w-12 h-12 rounded-2xl flex items-center justify-center ${index === 0 ? 'bg-brand text-obsidian' : 'bg-brand/10 text-brand'}`}>
+                          {index === 0 ? <CheckCircle2 size={20} /> : <Calendar size={20} />}
+                        </div>
+                        <div className="text-xs font-bold tracking-widest text-mercury/40 uppercase">
+                           {t("roadmap.phase")} 0{index + 1}
+                        </div>
+                      </div>
+                      <div className="flex lg:hidden items-center gap-2 text-mercury/20 text-[10px] font-bold uppercase tracking-widest">
+                         <Circle size={8} className={index <= 1 ? "text-brand/50" : "text-mercury/10"} />
+                         {index === 0 ? t("roadmap.completed") : index === 1 ? t("roadmap.active") : t("roadmap.upcoming")}
+                      </div>
+                    </div>
+                    
+                    <p className={`text-xl md:text-2xl leading-relaxed font-display font-medium ${index === 0 ? 'text-mercury/50 line-through decoration-brand/30' : 'text-mercury'}`}>
+                      {item}
+                    </p>
+                    
+                     <div className="mt-8 flex items-center gap-6">
+                       <div className="flex -space-x-3">
+                          <img 
+                            src="/planner.jpeg" 
+                            alt="Mustapha Shuaibu" 
+                            className={`w-10 h-10 rounded-full border-2 border-obsidian object-cover transition-all duration-300 ${index > 1 ? 'grayscale opacity-50' : 'grayscale hover:grayscale-0'}`}
+                          />
+                          <img 
+                            src="/Mulouk_ups_mn.png" 
+                            alt="Mulouk" 
+                            className={`w-10 h-10 rounded-full border-2 border-obsidian object-cover transition-all duration-300 ${index > 1 ? 'grayscale opacity-50' : 'grayscale hover:grayscale-0'}`}
+                          />
+                          <img 
+                            src="/Ahmad.jpeg" 
+                            alt="Ahmad" 
+                            className={`w-10 h-10 rounded-full border-2 border-obsidian object-cover transition-all duration-300 ${index > 1 ? 'grayscale opacity-50' : 'grayscale hover:grayscale-0'}`}
+                          />
+                       </div>
+                       {index === 1 && (
+                         <span className="text-xs font-bold text-brand animate-pulse uppercase tracking-widest">
+                            {t("roadmap.researching")}
+                         </span>
+                       )}
+                       {index === 0 && (
+                          <span className="text-xs font-bold text-brand/40 uppercase tracking-widest">
+                             {t("roadmap.completed")}
+                          </span>
+                       )}
+                    </div>
+                  </div>
+                </div>
+
+                {/* Status Column */}
+                <div className="md:w-48 pt-10 hidden lg:block overflow-hidden">
+                   <div className={`flex items-center gap-2 transition-colors text-xs font-bold uppercase tracking-widest ${
+                     index === 1 ? 'text-brand' : 'text-mercury/20'
+                   }`}>
+                      {index === 0 ? (
+                        <CheckCircle2 size={12} className="text-brand" />
+                      ) : (
+                        <Circle size={12} className={index === 1 ? "text-brand animate-pulse" : "text-mercury/10"} />
+                      )}
+                      {index === 0 ? t("roadmap.completed") : index === 1 ? t("roadmap.active") : t("roadmap.upcoming")}
+                   </div>
+                </div>
+
+              </motion.div>
+            ))}
+          </div>
         </div>
+
       </div>
     </section>
   );

@@ -1,11 +1,12 @@
 import { motion } from 'framer-motion';
 import { useLanguage } from '@/contexts/LanguageContext';
-import { Zap, Shield, Cpu } from 'lucide-react';
+import { Activity, Shield, Layers } from 'lucide-react';
 
 export default function WhyPlannorium() {
   const { t } = useLanguage();
 
-  const icons = [Zap, Shield, Cpu];
+  const icons = [Activity, Shield, Layers];
+
 
   return (
     <section className="min-h-screen flex items-center bg-gradient-to-br  from-slate-900 via-slate-800 to-slate-900 text-slate-900 dark:text-white relative overflow-hidden py-[3.5rem] lg:py-[1rem]">
