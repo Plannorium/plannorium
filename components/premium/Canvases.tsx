@@ -440,8 +440,8 @@ export const FabrinCanvas = () => {
               >
                 {circles.map((circle, i) => {
                   const angle = (i * (360 / circles.length)) * (Math.PI / 180);
-                  const x = Math.cos(angle) * 140;
-                  const y = Math.sin(angle) * 140;
+                  const x = Number((Math.cos(angle) * 140).toFixed(3));
+                  const y = Number((Math.sin(angle) * 140).toFixed(3));
                   
                   return (
                     <motion.div 

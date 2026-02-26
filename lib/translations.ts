@@ -82,7 +82,7 @@ export const translations = {
       titleAccent: "The Protocol.",
       headline: "The Minds Behind",
       tagline: "Leadership",
-      members: [
+      leadership: [
         { 
           name: "Mustapha Shuaibu", 
           role: "Chief Executive Officer",
@@ -99,11 +99,13 @@ export const translations = {
             linkedin: "https://www.linkedin.com/in/mulouk-alshammari-798a88195/"
           }
         },
+      ],
+      core: [
         { 
           name: "Ahmad", 
           role: "Lead Software Tester",
           social: {
-            linkedin: "#"
+            linkedin: "https://www.linkedin.com/in/ahmad-abdulazeez/"
           }
         },
       ],
@@ -276,7 +278,7 @@ export const translations = {
         cta: "Join 200+ waiting for the next cohort."
       },
       footerText: "Can't wait? Send your portfolio to:",
-      footerEmail: "talent@plannorium.com"
+      footerEmail: "team@plannorium.com"
     },
     security: {
       backToEcosystem: "Back to Ecosystem",
@@ -616,7 +618,7 @@ export const translations = {
       titleAccent: "البروتوكول.",
       headline: "العقول التي تقف خلف",
       tagline: "القيادة",
-      members: [
+      leadership: [
         { 
           name: "مصطفى شعيبو", 
           role: "الرئيس التنفيذي",
@@ -633,11 +635,13 @@ export const translations = {
             linkedin: "https://www.linkedin.com/in/mulouk-alshammari-798a88195/"
           }
         },
+      ],
+      core: [
         { 
           name: "أحمد", 
           role: "رئيس فريق فحص البرمجيات",
           social: {
-            linkedin: "#"
+            linkedin: "https://www.linkedin.com/in/ahmad-abdulazeez/"
           }
         },
       ],
@@ -806,7 +810,7 @@ export const translations = {
         cta: "انضم إلى أكثر من 200 ينتظرون الدفعة القادمة."
       },
       footerText: "لا تستطيع الانتظار؟ أرسل ملفك الشخصي إلى:",
-      footerEmail: "talent@plannorium.com"
+      footerEmail: "team@plannorium.com"
     },
     security: {
       backToEcosystem: "العودة إلى المنظومة",
