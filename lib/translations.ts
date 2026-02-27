@@ -103,7 +103,7 @@ export const translations = {
       core: [
         { 
           name: "Ahmad", 
-          role: "Lead Software Tester",
+          role: "Product Quality Lead",
           social: {
             linkedin: "https://www.linkedin.com/in/ahmad-abdulazeez/"
           }
@@ -639,7 +639,7 @@ export const translations = {
       core: [
         { 
           name: "أحمد", 
-          role: "رئيس فريق فحص البرمجيات",
+          role: "قائد جودة المنتج",
           social: {
             linkedin: "https://www.linkedin.com/in/ahmad-abdulazeez/"
           }

@@ -1,0 +1,130 @@
+/* 
+  Plannorium - Botpress Midnight Luxe Styling
+  Aligned with brand colors: #10B981 (Emerald) & #0A0A0B (Obsidian)
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;700&family=Inter:wght@400;600&display=swap');
+
+:root {
+  --bp-chat-font-family: 'Inter', sans-serif;
+  --bp-chat-title-font-family: 'Sora', sans-serif;
+  
+  /* Primary Theme Colors */
+  --bp-chat-primary-color: #10B981;
+  --bp-chat-primary-color-dark: #059669;
+  --bp-chat-primary-color-light: #34D399;
+  
+  /* Backgrounds & Surfaces */
+  --bp-chat-bg-color: #0A0A0B;
+  --bp-chat-surface-color: #141415;
+  --bp-chat-surface-color-light: #1A1A1B;
+  
+  /* Text Colors */
+  --bp-chat-text-color: #E5E7EB;
+  --bp-chat-text-color-muted: #9CA3AF;
+  --bp-chat-text-color-contrast: #0A0A0B;
+  
+  /* Borders & Dividers */
+  --bp-chat-border-color: rgba(255, 255, 255, 0.1);
+  --bp-chat-divider-color: rgba(255, 255, 255, 0.05);
+  
+  /* Shapes & Effects */
+  --bp-chat-border-radius: 24px;
+  --bp-chat-message-border-radius: 16px;
+  --bp-chat-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.8), 0 0 40px rgba(16, 185, 129, 0.05);
+}
+
+/* Container Styling */
+.bp-chat-container {
+  border: 1px solid var(--bp-chat-border-color) !important;
+  backdrop-filter: blur(20px) !important;
+}
+
+/* Header Styling */
+.bp-chat-header {
+  background: linear-gradient(135deg, #0A0A0B 0%, #141415 100%) !important;
+  border-bottom: 1px solid var(--bp-chat-border-color) !important;
+  padding: 20px !important;
+}
+
+.bp-chat-header-title {
+  color: #FFFFFF !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em !important;
+}
+
+/* Message Bubbles */
+.bp-chat-message-bubble {
+  padding: 12px 16px !important;
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+}
+
+/* User Message (Sent) */
+.bp-chat-message-bubble[data-sent="true"] {
+  background: #10B981 !important;
+  color: #0A0A0B !important;
+  border-radius: 16px 16px 4px 16px !important;
+  font-weight: 600 !important;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2) !important;
+}
+
+/* Bot Message (Received) */
+.bp-chat-message-bubble[data-sent="false"] {
+  background: #1A1A1B !important;
+  color: #E5E7EB !important;
+  border: 1px solid rgba(255, 255, 255, 0.05) !important;
+  border-radius: 16px 16px 16px 4px !important;
+}
+
+/* Input Area */
+.bp-chat-input-container {
+  background: #0A0A0B !important;
+  border-top: 1px solid var(--bp-chat-border-color) !important;
+  padding: 16px !important;
+}
+
+.bp-chat-input {
+  background: #141415 !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  color: #FFFFFF !important;
+  border-radius: 12px !important;
+  padding: 10px 16px !important;
+}
+
+.bp-chat-input:focus {
+  border-color: #10B981 !important;
+}
+
+/* Floating Action Button (FAB) */
+.bp-chat-fab {
+  background: #10B981 !important;
+  box-shadow: 0 8px 32px rgba(16, 185, 129, 0.3) !important;
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275) !important;
+}
+
+.bp-chat-fab:hover {
+  transform: scale(1.1) rotate(5deg) !important;
+  background: #34D399 !important;
+}
+
+/* Action Buttons */
+.bp-chat-action-button {
+  background: #141415 !important;
+  border: 1px solid #10B981 !important;
+  color: #10B981 !important;
+  font-weight: 600 !important;
+  border-radius: 12px !important;
+  transition: all 0.2s ease !important;
+}
+
+.bp-chat-action-button:hover {
+  background: #10B981 !important;
+  color: #0A0A0B !important;
+}
+
+/* Powered By Branding (Optional: hide or subtle) */
+.bp-chat-powered-by {
+  opacity: 0.3 !important;
+  filter: grayscale(1) !important;
+}

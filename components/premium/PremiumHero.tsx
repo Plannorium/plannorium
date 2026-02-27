@@ -61,7 +61,7 @@ export default function PremiumHero() {
       </div>
 
       {/* Content */}
-      <div className="container relative z-10 px-6 mx-auto text-center">
+      <div className="container relative z-10 px-4 lg:px-6 mx-auto text-center">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 backdrop-blur-md mb-8 animate-pulse">
           <span className="w-2 h-2 rounded-full bg-crimson-gold" />
           <span className="text-[10px] uppercase tracking-[0.2em] font-bold text-mercury/60">
@@ -72,7 +72,7 @@ export default function PremiumHero() {
 
         <h1 
           ref={titleRef}
-          className="text-5xl md:text-8xl lg:text-9xl font-display font-bold text-white mb-8 tracking-tighter leading-[0.9]"
+          className="text-[2.75rem] md:text-8xl lg:text-9xl font-display font-bold text-white mb-8 tracking-tighter leading-[0.9]"
         >
           {t("hero.headline")} <br />
           <span className="text-gradient-brand">{t("hero.headlineAccent")}</span>

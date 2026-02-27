@@ -10,6 +10,7 @@ import { Linkedin, Twitter, ExternalLink, Instagram, Facebook } from "lucide-rea
 export default function Team() {
   const { t } = useLanguage();
   const containerRef = useRef<HTMLDivElement>(null);
+  const [activeMember, setActiveMember] = React.useState<string | null>(null);
 
   useEffect(() => {
     const ctx = gsap.context(() => {
@@ -138,36 +139,38 @@ export default function Team() {
              {(t("team.leadership") as any[] || []).map((member, index) => (
                <div 
                  key={member.name}
-                 className="member-card group relative will-change-transform"
+                 onClick={() => setActiveMember(activeMember === member.name ? null : member.name)}
+                 className={`member-card group relative will-change-transform cursor-pointer ${activeMember === member.name ? 'is-active' : ''}`}
                >
-                 <div className="relative aspect-5/6 overflow-hidden rounded-[2.5rem] bg-zinc-900 border border-white/5 transition-all duration-700 group-hover:border-brand/50 group-hover:shadow-[0_40px_100px_rgba(0,0,0,0.8)] transform-gpu">
+                 <div className="relative aspect-5/6 overflow-hidden rounded-[2.5rem] bg-zinc-900 border border-white/5 transition-all duration-700 group-hover:border-brand/50 group-[.is-active]:border-brand/50 group-hover:shadow-[0_40px_100px_rgba(0,0,0,0.8)] group-[.is-active]:shadow-[0_40px_100px_rgba(0,0,0,0.8)] transform-gpu">
                 <div className="absolute inset-0 bg-zinc-950">
                   <motion.img
                     src={["/planner.jpeg", "/Mulouk.png"][index]}
                     alt={member.name}
                     className={`
                       w-full h-full object-cover grayscale transition-all duration-1000 
-                      group-hover:grayscale-0 group-hover:scale-110 
+                      group-hover:grayscale-0 group-[.is-active]:grayscale-0 
+                      group-hover:scale-110 group-[.is-active]:scale-110
                       ${index === 1 ? 'object-top' : ''}
                       will-change-transform
                     `}
                   />
-                  <div className="absolute inset-0 bg-linear-to-t from-obsidian via-obsidian/20 to-transparent opacity-80 group-hover:opacity-40 transition-opacity duration-700" />
+                  <div className="absolute inset-0 bg-linear-to-t from-obsidian via-obsidian/20 to-transparent opacity-80 group-hover:opacity-40 group-[.is-active]:opacity-40 transition-opacity duration-700" />
                 </div>
 
-                <div className="absolute bottom-0 left-0 right-0 p-8 translate-y-8 group-hover:translate-y-0 transition-transform duration-700 pointer-events-none transform-gpu">
+                <div className="absolute bottom-0 left-0 right-0 p-8 translate-y-8 group-hover:translate-y-0 group-[.is-active]:translate-y-0 transition-transform duration-700 pointer-events-none transform-gpu">
                   <div className="overflow-hidden mb-2">
-                     <h3 className="member-name text-3xl md:text-5xl font-display font-bold text-white translate-y-[120%] opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500 delay-100 will-change-transform">
+                     <h3 className="member-name text-3xl md:text-5xl font-display font-bold text-white translate-y-[120%] opacity-0 group-hover:translate-y-0 group-[.is-active]:translate-y-0 group-hover:opacity-100 group-[.is-active]:opacity-100 transition-all duration-500 delay-100 will-change-transform">
                         {member.name}
                      </h3>
                   </div>
                   <div className="overflow-hidden">
-                     <p className="member-role text-brand font-bold text-base uppercase tracking-widest translate-y-[120%] opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500 delay-200 will-change-transform">
+                     <p className="member-role text-brand font-bold text-base uppercase tracking-widest translate-y-[120%] opacity-0 group-hover:translate-y-0 group-[.is-active]:translate-y-0 group-hover:opacity-100 group-[.is-active]:opacity-100 transition-all duration-500 delay-200 will-change-transform">
                         {member.role}
                      </p>
                   </div>
 
-                  <div className="flex gap-4 mt-8 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-300 pointer-events-auto">
+                  <div className="flex gap-4 mt-8 opacity-0 group-hover:opacity-100 group-[.is-active]:opacity-100 transition-opacity duration-500 delay-300 pointer-events-auto">
                      {member.social?.linkedin && (
                        <a href={member.social.linkedin} target="_blank" rel="noopener noreferrer" className="w-12 h-12 rounded-full bg-white/10 backdrop-blur-md border border-white/10 flex items-center justify-center hover:bg-brand hover:text-obsidian transition-all">
                           <Linkedin size={20} />
@@ -198,23 +201,24 @@ export default function Team() {
               {(t("team.core") as any[] || []).map((member, index) => (
                 <div 
                   key={member.name}
-                  className="member-card group relative"
+                  onClick={() => setActiveMember(activeMember === member.name ? null : member.name)}
+                  className={`member-card group relative cursor-pointer ${activeMember === member.name ? 'is-active' : ''}`}
                 >
-                  <div className="relative aspect-square overflow-hidden rounded-4xl bg-zinc-900 border border-white/5 transition-all duration-500 group-hover:border-brand/30">
+                  <div className="relative aspect-square overflow-hidden rounded-4xl bg-zinc-900 border border-white/5 transition-all duration-500 group-hover:border-brand/30 group-[.is-active]:border-brand/30">
                      <div className="absolute inset-0 bg-zinc-950">
                         <img 
                           src={["/Ahmad.jpeg"][index]} 
                           alt={member.name}
-                          className="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-hover:scale-105"
+                          className="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-[.is-active]:grayscale-0 group-hover:scale-105 group-[.is-active]:scale-105"
                         />
                         <div className="absolute inset-0 bg-linear-to-t from-obsidian via-transparent to-transparent opacity-60" />
                      </div>
                      
-                     <div className="absolute bottom-0 left-0 right-0 p-6 translate-y-4 group-hover:translate-y-0 transition-transform">
+                     <div className="absolute bottom-0 left-0 right-0 p-6 translate-y-4 group-hover:translate-y-0 group-[.is-active]:translate-y-0 transition-transform">
                         <h4 className="text-white font-bold text-lg mb-1">{member.name}</h4>
                         <p className="text-brand/60 text-[10px] font-bold uppercase tracking-widest">{member.role}</p>
                         
-                        <div className="flex gap-3 mt-4 opacity-0 group-hover:opacity-100 transition-opacity">
+                        <div className="flex gap-3 mt-4 opacity-0 group-hover:opacity-100 group-[.is-active]:opacity-100 transition-opacity">
                            {member.social?.linkedin && (
                              <a href={member.social.linkedin} target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-brand transition-colors">
                                 <Linkedin size={14} />
