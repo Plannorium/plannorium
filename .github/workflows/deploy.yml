@@ -3,7 +3,7 @@ name: Vercel Deployment
 on:
   push:
     branches:
-      - main
+      - safe
   pull_request:
 
 env:
