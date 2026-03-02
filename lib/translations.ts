@@ -88,7 +88,7 @@ export const translations = {
           role: "Chief Executive Officer",
           social: {
             linkedin: "https://www.linkedin.com/in/mustapha-shuaibu-91037a1b7/",
-            twitter: "https://x.com/_mussan_planner?s=21",
+            // twitter: "https://x.com/_mussan_planner?s=21",
             instagram: "https://www.instagram.com/m_planner_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
           }
         },
@@ -624,7 +624,7 @@ export const translations = {
           role: "الرئيس التنفيذي",
           social: {
             linkedin: "https://www.linkedin.com/in/mustapha-shuaibu-91037a1b7/",
-            twitter: "https://x.com/_mussan_planner?s=21",
+            // twitter: "https://x.com/_mussan_planner?s=21",
             instagram: "https://www.instagram.com/m_planner_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
           }
         },
