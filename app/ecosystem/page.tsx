@@ -3,11 +3,11 @@
 import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { ArrowLeft, ArrowRight, Shield, Activity, LayoutDashboard, Fingerprint, PenTool, Globe, Zap, Layers, Cpu, Database } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Shield, Activity, LayoutDashboard, Fingerprint, PenTool, Globe, Zap, Layers, Cpu, Database, FileText } from 'lucide-react';
 import { useLanguage } from "@/contexts/LanguageContext";
 import PremiumNavbar from '@/components/premium/PremiumNavbar';
 import PremiumFooter from '@/components/premium/PremiumFooter';
-import { CureniumCanvas, IdentityCanvas, FabrinCanvas, EsignCanvas } from '@/components/premium/Canvases';
+import { CureniumCanvas, IdentityCanvas, FabrinCanvas, EsignCanvas, AenexCanvas } from '@/components/premium/Canvases';
 
 export default function EcosystemPage() {
   const { t } = useLanguage();
@@ -18,40 +18,50 @@ export default function EcosystemPage() {
       name: 'Curenium',
       tagline: t("products.items.1.subtitle"),
       description: t("landing.howItWorks.step1Desc"),
-      icon: <Activity className="text-brand" size={24} />,
+      icon: <img src="/curenium-logo.png" alt="Curenium" className="w-6 h-6 object-contain" />,
       mockup: <CureniumCanvas />,
       status: t("roadmap.completed"),
       link: 'https://curenium.plannorium.com'
     },
     {
-      id: 'fabrin',
-      name: 'Fabrin',
-      tagline: t("products.items.0.subtitle"),
-      description: t("landing.fabrin.description"),
-      icon: <LayoutDashboard className="text-brand" size={24} />,
-      mockup: <FabrinCanvas />,
-      status: t("roadmap.active"),
-      link: 'https://fabrin.plannorium.com'
-    },
-    {
       id: 'esign',
-      name: 'E-sign',
+      name: 'Plannorium Sign',
       tagline: t("landing.esign.drawDesc"),
       description: t("landing.esign.verifyDesc"),
-      icon: <PenTool className="text-brand" size={24} />,
+      icon: <img src="/logo.png" alt="Plannorium Sign" className="w-6 h-6 object-contain" />,
       mockup: <EsignCanvas />,
       status: t("roadmap.active"),
       link: 'https://sign.plannorium.com'
+    },
+    {
+      id: 'aenex',
+      name: 'Aenex',
+      tagline: t("landing.aenex.workspaceTitle"),
+      description: t("landing.aenex.workspaceDesc"),
+      icon: <img src="/Aenex--white.png" alt="Aenex" className="w-6 h-6 object-contain" />,
+      mockup: <AenexCanvas />,
+      status: t("roadmap.active"),
+      link: 'https://aenex.plannorium.com'
     },
     {
       id: 'id',
       name: 'Plannorium ID',
       tagline: t("landing.dashboardCanvas.globalIdentity"),
       description: t("landing.dashboardCanvas.passkeyDesc"),
-      icon: <Fingerprint className="text-brand" size={24} />,
+      icon: <img src="/logo.png" alt="Plannorium ID" className="w-6 h-6 object-contain" />,
       mockup: <IdentityCanvas />,
       status: t("roadmap.active"),
       link: 'https://id.plannorium.com'
+    },
+    {
+      id: 'fabrin',
+      name: 'Fabrin',
+      tagline: t("products.items.0.subtitle"),
+      description: t("landing.fabrin.description"),
+      icon: <img src="/fabrin-logo.png" alt="Fabrin" className="w-6 h-6 object-contain" />,
+      mockup: <FabrinCanvas />,
+      status: t("roadmap.researching"),
+      link: 'https://fabrin.plannorium.com'
     }
   ];
 
@@ -106,9 +116,14 @@ export default function EcosystemPage() {
                      <span className="text-[10px] font-bold text-brand uppercase tracking-widest">{product.status}</span>
                   </div>
                   
-                  <h2 className="text-4xl md:text-6xl font-display font-bold text-white mb-6">
-                    {product.name}
-                  </h2>
+                  <div className="flex items-center gap-4 mb-6">
+                    <div className="w-12 h-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center p-3">
+                      {product.icon}
+                    </div>
+                    <h2 className="text-4xl md:text-6xl font-display font-bold text-white">
+                      {product.name}
+                    </h2>
+                  </div>
                   <p className="text-xl text-brand/80 font-bold mb-6">
                     {product.tagline}
                   </p>
@@ -129,8 +144,8 @@ export default function EcosystemPage() {
                   </div>
                 </div>
 
-                <div className={`relative ${index % 2 !== 0 ? 'lg:order-1' : ''}`}>
-                   <div className="relative aspect-4/5 overflow-hidden rounded-[3rem] bg-zinc-900 border border-white/5 transition-all duration-700 group-hover:border-brand/50 group-hover:shadow-[0_40px_100px_rgba(0,0,0,0.8)] transform-gpu">
+                 <div className={`relative ${index % 2 !== 0 ? 'lg:order-1' : ''} w-full`}>
+                    <div className="relative min-h-[400px] flex items-center justify-center p-6 md:p-10 overflow-hidden rounded-[3rem] bg-zinc-900 border border-white/5 transition-all duration-700 group-hover:border-brand/50 group-hover:shadow-[0_40px_100px_rgba(0,0,0,0.8)] transform-gpu w-full">
 
                       <div className="absolute inset-0 bg-brand/5 opacity-0 group-hover:opacity-100 transition-opacity duration-700 blur-3xl -z-10" />
                       {product.mockup}

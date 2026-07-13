@@ -82,13 +82,13 @@ export default function TermsOfService() {
                   <h2 className="text-3xl font-display font-bold text-white">{t("terms.commitment.title")}</h2>
               </div>
               <div className="space-y-8">
-                <div className="glass-island p-8 rounded-[2rem] border border-white/5">
+                <div className="glass-island p-8 rounded-4xl border border-white/5">
                    <h4 className="text-white font-bold mb-4">{t("terms.commitment.reliabilityTitle")}</h4>
                    <p className="text-mercury/60 leading-relaxed">
                       {t("terms.commitment.reliabilityDesc")}
                    </p>
                 </div>
-                <div className="glass-island p-8 rounded-[2rem] border border-white/5">
+                <div className="glass-island p-8 rounded-4xl border border-white/5">
                    <h4 className="text-white font-bold mb-4">{t("terms.commitment.innovationTitle")}</h4>
                    <p className="text-mercury/60 leading-relaxed">
                       {t("terms.commitment.innovationDesc")}
@@ -133,10 +133,10 @@ export default function TermsOfService() {
                     <p className="text-3xl font-display font-bold text-white mb-2">{t("terms.provider.company")}</p>
                     <p className="text-brand font-bold text-sm mb-4">{t("terms.provider.jurisdiction")}</p>
                     <p className="text-mercury/60 text-sm leading-relaxed mb-6">
-                        {t("terms.provider.text2").split(t("terms.provider.menaRegion")).map((part: string, i: number, arr: string[]) => (
+                        {t("terms.provider.text2").split(t("terms.provider.globalReach")).map((part: string, i: number, arr: string[]) => (
                           <React.Fragment key={i}>
                             {part}
-                            {i < arr.length - 1 && <span className="text-white font-bold border-b border-brand/30 pb-0.5">{t("terms.provider.menaRegion")}</span>}
+                            {i < arr.length - 1 && <span className="text-white font-bold border-b border-brand/30 pb-0.5">{t("terms.provider.globalReach")}</span>}
                           </React.Fragment>
                         ))}
                     </p>

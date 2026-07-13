@@ -165,10 +165,10 @@ export default function PrivacyPolicy() {
                     {t("privacy.compliance.subtitle")}
                   </h4>
                   <p className="text-mercury/60 text-sm leading-relaxed">
-                      {t("privacy.compliance.text").split(t("privacy.compliance.menaRegion")).map((part: string, i: number, arr: string[]) => (
+                      {t("privacy.compliance.text").split(t("privacy.compliance.globalReach")).map((part: string, i: number, arr: string[]) => (
                         <React.Fragment key={i}>
                           {part}
-                          {i < arr.length - 1 && <span className="text-white font-bold border-b border-brand/30 pb-0.5">{t("privacy.compliance.menaRegion")}</span>}
+                          {i < arr.length - 1 && <span className="text-white font-bold border-b border-brand/30 pb-0.5">{t("privacy.compliance.globalReach")}</span>}
                         </React.Fragment>
                       ))}
                   </p>

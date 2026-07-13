@@ -6,8 +6,7 @@ import {
   Shield, Lock, Fingerprint, Key, Globe, Layout, User, Code, 
   Terminal, Copy, Check, Bed, Clock, MousePointer2, Layers,
   Calendar, PenTool, Share2, LayoutDashboard, Activity,
-  Pen, CheckCircle, Smartphone, Camera
-
+  Pen, CheckCircle, Smartphone, Camera, FileText
 } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
@@ -113,9 +112,11 @@ export const EsignCanvas = () => {
               </div>
 
               <div className="flex items-center gap-3 pt-6 border-t border-white/5">
-                 <div className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center">
-                    <User size={14} className="text-mercury/40" />
-                 </div>
+                 <img 
+                   src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=64&h=64&q=85" 
+                   alt="Ahmed Al-Rashid"
+                   className="w-8 h-8 rounded-full border border-white/10 object-cover"
+                 />
                  <div className="flex-1">
                     <div className="text-[10px] font-bold text-white">Ahmed Al-Rashid</div>
                     <div className="text-[8px] text-brand font-black uppercase">{esignT("statusVerified")}</div>
@@ -147,7 +148,8 @@ export const IdentityCanvas = () => {
   const apps = [
     { name: "Curenium", color: "blue" },
     { name: "Fabrin", color: "emerald" },
-    { name: "E-sign", color: "amber" },
+    { name: "Plannorium Sign", color: "amber" },
+    { name: "Aenex", color: "white" },
     { name: "ID", color: "purple" }
   ];
 
@@ -269,9 +271,9 @@ export const CureniumCanvas = () => {
 
             <div className="space-y-3">
               {[
-                { name: "Dr. Sarah Ahmed", role: "Cardiology", status: bedDemoT("occupied") },
-                { name: "Dr. Omar Khalid", role: "Neurology", status: bedDemoT("available") },
-                { name: "Expiring Shift", role: "General", status: bedDemoT("cleaning") },
+                { name: "Dr. Sarah Ahmed", role: "Cardiology", status: bedDemoT("occupied"), avatar: "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=64&h=64&q=85" },
+                { name: "Dr. Omar Khalid", role: "Neurology", status: bedDemoT("available"), avatar: "https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=64&h=64&q=85" },
+                { name: "Expiring Shift", role: "General", status: bedDemoT("cleaning"), avatar: "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=64&h=64&q=85" },
               ].map((staff, i) => (
                 <motion.div 
                   key={i}
@@ -289,9 +291,11 @@ export const CureniumCanvas = () => {
                   className="flex items-center justify-between p-3 rounded-xl bg-white/5 border border-white/5 group hover:border-brand/30 transition-all cursor-grab active:cursor-grabbing"
                 >
                   <div className="flex items-center gap-3">
-                    <div className="w-8 h-8 rounded-full bg-brand/20 flex items-center justify-center text-[10px] font-bold text-brand uppercase">
-                      {staff.name.split(' ')[1][0]}{staff.name.split(' ')[2]?.[0] || ''}
-                    </div>
+                    <img 
+                      src={staff.avatar} 
+                      alt={staff.name} 
+                      className="w-8 h-8 rounded-full border border-white/10 object-cover" 
+                    />
                     <div>
                       <div className="text-xs font-bold text-white">{staff.name}</div>
                       <div className="text-[10px] text-mercury/40">{staff.role}</div>
@@ -521,11 +525,127 @@ export const FabrinCanvas = () => {
                     <span className="text-sm font-bold text-white">{t("landing.fabrin.circles.retail")}. {t("landing.fabrin.circles.production")}.</span>
                  </div>
               </div>
-           </div>
-        </div>
+            </div>
+         </div>
 
       </div>
     </div>
   );
 };
 
+export const AenexCanvas = () => {
+  const { t } = useLanguage();
+  const aenexT = (key: string) => t(`landing.aenex.${key}`);
+
+  return (
+    <div className="flex flex-col gap-12">
+      <div className="grid lg:grid-cols-2 gap-12 items-center text-left">
+        {/* Editor Showcase */}
+        <div className="space-y-6">
+          <div className="glass-island p-6 rounded-3xl border border-white/10 relative overflow-hidden group">
+            <div className="flex items-center gap-4 mb-4">
+              <div className="w-10 h-10 rounded-xl bg-brand/20 flex items-center justify-center text-brand">
+                <FileText size={20} />
+              </div>
+              <div>
+                <h4 className="text-white font-bold text-sm tracking-tight">{aenexT("canvasTitle")}</h4>
+                <p className="text-[10px] text-mercury/40">{aenexT("canvasDesc")}</p>
+              </div>
+            </div>
+            
+            <div className="space-y-3 p-4 bg-zinc-950 rounded-xl border border-white/5 font-sans text-xs">
+              <div className="flex items-center gap-2 border-b border-white/5 pb-2 text-[10px] text-white/40">
+                <span className="font-bold text-white/60">aenex.md</span>
+                <span>•</span>
+                <span>Saved to cloud</span>
+              </div>
+              <div className="space-y-2">
+                <h1 className="text-lg font-bold text-white"># Q3 Launch Plan</h1>
+                <p className="text-white/60 leading-relaxed text-[11px]">
+                  Welcome to the Aenex collaborative canvas. Organize everything you need in one place.
+                </p>
+                <div className="flex items-center gap-2 text-brand">
+                  <span className="animate-pulse">|</span>
+                  <span className="text-[11px] text-white/40">{aenexT("editorPlaceholder")}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="glass-island p-6 rounded-3xl border border-white/10">
+            <div className="flex items-center gap-4 mb-4">
+              <div className="w-10 h-10 rounded-xl bg-brand/20 flex items-center justify-center text-brand">
+                <Layers size={20} />
+              </div>
+              <div>
+                <h4 className="text-white font-bold text-sm tracking-tight">{aenexT("workspaceTitle")}</h4>
+                <p className="text-[10px] text-mercury/40">{aenexT("workspaceDesc")}</p>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-3 gap-2">
+              {['Documents', 'Databases', 'Workflows'].map((tab, idx) => (
+                <div key={idx} className="p-2.5 rounded-xl bg-white/5 border border-white/5 text-center hover:border-brand/40 transition-colors">
+                  <div className="text-[10px] font-bold text-white">{tab}</div>
+                  <div className="text-[8px] text-brand/60 font-medium mt-1">Live Sync</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        {/* Visual Showcase Card */}
+        <div className="relative">
+          <motion.div 
+            initial={{ rotateY: 10, opacity: 0 }}
+            whileInView={{ rotateY: 0, opacity: 1 }}
+            transition={{ duration: 1 }}
+            className="glass-island p-8 rounded-[2.5rem] border border-brand/20 shadow-2xl bg-linear-to-br from-brand/5 to-transparent relative overflow-hidden"
+          >
+            <div className="flex justify-between items-start mb-6">
+              <div>
+                <div className="text-[8px] font-black text-brand uppercase tracking-tighter mb-1">WORKSPACE #AX-920</div>
+                <h3 className="text-xl font-display font-black text-white">Team Knowledge</h3>
+              </div>
+              <div className="w-10 h-10 rounded-full bg-brand/10 border border-brand/20 text-brand flex items-center justify-center">
+                <Share2 size={16} />
+              </div>
+            </div>
+
+            <div className="space-y-2 mb-6">
+              {['Product Requirements', 'Design System', 'API Documentation'].map((item, i) => (
+                <div key={i} className="flex items-center justify-between p-2 rounded-lg bg-white/5 border border-white/5">
+                  <div className="flex items-center gap-2">
+                    <div className="w-1.5 h-1.5 rounded-full bg-brand" />
+                    <span className="text-[10px] text-white/80">{item}</span>
+                  </div>
+                  <span className="text-[8px] text-mercury/40 font-mono">Updated</span>
+                </div>
+              ))}
+            </div>
+
+            <div className="flex items-center justify-between pt-4 border-t border-white/5">
+              <span className="text-[8px] font-bold text-mercury/40 uppercase tracking-widest">Collaborators</span>
+              <div className="flex -space-x-2">
+                {[
+                  "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=64&h=64&q=85",
+                  "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=64&h=64&q=85",
+                  "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=64&h=64&q=85"
+                ].map((url, i) => (
+                  <img 
+                    key={i} 
+                    src={url} 
+                    alt={`Collaborator ${i+1}`} 
+                    className="w-6 h-6 rounded-full border border-obsidian object-cover" 
+                  />
+                ))}
+              </div>
+            </div>
+            
+            <div className="absolute top-0 right-0 w-32 h-32 bg-brand/5 blur-3xl pointer-events-none" />
+          </motion.div>
+        </div>
+      </div>
+    </div>
+  );
+};

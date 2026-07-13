@@ -15,10 +15,10 @@ export const translations = {
     hero: {
       headline: "ORCHESTRATING",
       headlineAccent: "THE FUTURE.",
-      subtext: "The premier digital orchestration platform for MENA enterprises. A unified ecosystem of clinical intelligence, smart workflows, and secure digital identities.",
+      subtext: "The premier digital orchestration platform for global enterprises. A unified ecosystem of clinical intelligence, smart workflows, and secure digital identities.",
       ctaExplore: "Explore Ecosystem",
-      ctaShowcase: "View Showcases",
-      ecosystem: "Ecosystem Live in MENA"
+      ctaShowcase: "View Canvases",
+      ecosystem: "Ecosystem Live Globally"
     },
 
 
@@ -64,10 +64,10 @@ export const translations = {
       titleAccent: "Next Frontier.",
       description: "Our strategic journey towards redefining digital orchestration across clinical and enterprise domains.",
       items: [
-
-        "2025 — Plannorium established, Fabrin and Curenium development initiated.",
-        "2026 — Fabrin and Curenium launch to the public.",
-        "Beyond — Expanding our suite of SaaS products for modern businesses.",
+        "2025 — Plannorium established.",
+        "July 2026 — Plannorium Sign and Aenex to be launched to the public.",
+        "August 2026 — Curenium to be launched to the public.",
+        "Beyond — Expanding our suite of SaaS products to orchestrate a connected future.",
       ],
       phase: "Phase",
       completed: "Completed",
@@ -133,7 +133,7 @@ export const translations = {
     },
     footer: {
       brand: "Plannorium",
-      tagline: "Engineering the digital orchestration layer for the MENA region's most ambitious enterprises.",
+      tagline: "Engineering the digital orchestration layer for the world's most ambitious enterprises.",
       linksTitle: "Links",
       contactTitle: "Connect",
       email: "support@plannorium.com",
@@ -167,7 +167,7 @@ export const translations = {
       title: "The Digital",
       titleAccent: "Orchestration Layer.",
       tagline: "Product Ecosystem",
-      description: "A synchronized suite of intelligence tools designed to dissolve complexity and power progress across the MENA region.",
+      description: "A synchronized suite of intelligence tools designed to dissolve complexity and power progress globally.",
       incomingModules: "Incoming Modules",
       incomingModulesDesc: "Additional flagship modules are currently under development to further expand the Plannorium ecosystem.",
 
@@ -184,7 +184,7 @@ export const translations = {
       description: "Plannorium is not just a software suite; it is a fundamental reconfiguration of how business, health, and identity interact in a digital-first world.",
       northStar: {
         title: "The North Star",
-        text1: "Our mission is to consolidate the fragmented digital landscape of the MENA region into a unified, high-performance orchestration layer.",
+        text1: "Our mission is to consolidate the fragmented digital landscape into a unified, high-performance global orchestration layer.",
         text2: "We believe that by building tools that talk to each other—from health records to supply chains—we can unlock unprecedented levels of human and economic potential."
       },
       pillars: [
@@ -194,8 +194,8 @@ export const translations = {
       ],
       roadmapTitle: "2030 Roadmap",
       milestones: [
-        { year: "2026", goal: "Ecosystem Alpha: Curenium, Fabrin, and E-sign unified under Plannorium OS." },
-        { year: "2028", goal: "MENA-Wide Protocol: The standard for secure clinical and commercial exchange." },
+        { year: "2026", goal: "Ecosystem Alpha: Curenium, Fabrin, Aenex, and Plannorium Sign unified under Plannorium OS." },
+        { year: "2028", goal: "Global Protocol: The standard for secure clinical and commercial exchange." },
         { year: "2030", goal: "Cognitive Autonomy: Self-healing digital infrastructure for the smart-city era." }
       ]
     },
@@ -218,19 +218,19 @@ export const translations = {
       tagline: "Regulatory Framework",
       title: "Trust by",
       titleAccent: "Design.",
-      description: "Plannorium is registered in Nigeria and architected to comply with the diverse clinical governance and data sovereignty standards of the entire MENA Region.",
-      menaRegion: "MENA Region",
+      description: "Plannorium is registered in the United Kingdom and architected to comply with global data sovereignty standards, prioritizing the UK and MEA/MENA regions.",
+      globalReach: "Global Reach",
       items: [
         {
           title: "Primary Jurisdiction",
-          org: "NDPR, Nigeria",
-          desc: "Our core data governance is rooted in the Federal Republic of Nigeria, strictly adhering to the NDPR framework for all primary account orchestration.",
+          org: "GDPR, United Kingdom",
+          desc: "Our core data governance is rooted in the United Kingdom, strictly adhering to the UK GDPR framework for all primary account orchestration.",
           status: "Registered"
         },
         {
-          title: "MENA Data Sovereignty",
-          org: "GCC & Regional Standards",
-          desc: "We respect and implement the local health data residency and electronic transaction requirements of every country we operate in across the MENA region.",
+          title: "Global Data Sovereignty",
+          org: "GCC & International Standards",
+          desc: "We respect and implement the local health data residency and electronic transaction requirements of every country we operate in globally, starting with the UK and MEA/MENA.",
           status: "Compliant"
         },
         {
@@ -242,7 +242,7 @@ export const translations = {
         {
           title: "Contractual Validity",
           org: "Electronic Transaction Laws",
-          desc: "E-sign contracts are engineered to be fully enforceable under the Electronic Acts of our respective operating territories.",
+          desc: "Plannorium Sign contracts are engineered to be fully enforceable under the Electronic Acts of our respective operating territories.",
           status: "Certified"
         }
       ],
@@ -275,7 +275,7 @@ export const translations = {
         title: "Role Openings",
         titleAccent: "Coming Soon",
         description: "We are currently scaling our core infrastructure layers. While we don't have active public roles today, we are always watching for exceptional talent.",
-        cta: "Join 200+ waiting for the next cohort."
+        cta: "Join the next cohort."
       },
       footerText: "Can't wait? Send your portfolio to:",
       footerEmail: "team@plannorium.com"
@@ -303,7 +303,7 @@ export const translations = {
       },
       footer: {
         monitoring: "Live Security Monitoring",
-        systemsStatus: "All Systems Operational in MENA Regions."
+        systemsStatus: "All Systems Operational."
       }
     },
     privacy: {
@@ -345,9 +345,9 @@ export const translations = {
       },
       compliance: {
         title: "Regional Compliance Protocols",
-        subtitle: "Primary Jurisdiction & MENA Alignment",
-        text: "Plannorium is registered and primarily governed by the laws of the Federal Republic of Nigeria (NDPR). However, as a regional orchestration layer, we strictly respect and comply with the data sovereignty requirements, electronic transaction acts, and clinical governance standards of every territory we operate in across the MENA Region. This includes adherence to local health data residency and privacy mandates in Saudi Arabia, UAE, and beyond.",
-        menaRegion: "MENA Region"
+        subtitle: "Primary Jurisdiction & Global Alignment",
+        text: "Plannorium is registered and primarily governed by the laws of the United Kingdom (UK GDPR), serving as our global base, while also strictly respecting and complying with data sovereignty requirements and clinical governance standards across the MEA/MENA region (including NDPR in Nigeria, local health data residency and privacy mandates in Saudi Arabia, UAE, and beyond). As we scale globally, we ensure robust compliance aligned to the highest international data protection benchmarks.",
+        globalReach: "Global Reach"
       },
       footer: "© 2026 Plannorium Operating Systems. Data Governance Unit."
     },
@@ -386,11 +386,11 @@ export const translations = {
         title: "Service Provider",
         text1: "Plannorium services are provided by, and you’re contracting with:",
         company: "Plannorium Operating Systems",
-        jurisdiction: "Primary Jurisdiction: Federal Republic of Nigeria.",
-        text2: "While our principal legal registration is in Nigeria, Plannorium operates as a distributed orchestration layer across the MENA Region. We strictly respect and adhere to the local business laws, data sovereignty mandates, and industrial regulations of every territory where our services are deployed.",
-        address: "Central Business District, Abuja, FCT",
-        reg: "Registration: RC-PLN-OS-2026",
-        menaRegion: "MENA Region"
+        jurisdiction: "Primary Jurisdiction: United Kingdom.",
+        text2: "While our principal legal base is in the United Kingdom, Plannorium operates as a distributed orchestration layer globally, with priority focus on the MEA and MENA regions. We strictly respect and comply with local business laws, data sovereignty requirements, and regulations of every territory where our services are deployed.",
+        address: "London, United Kingdom",
+        reg: "Registration: UK-PLN-OS-2026",
+        globalReach: "Global Reach"
       },
       content: {
         title: "Your Content in our services",
@@ -417,6 +417,7 @@ export const translations = {
     landing: {
 
       esign: {
+        productName: "Plannorium Sign",
         verifyTitle: "Identity Verification",
         verifyDesc: "Secure multi-factor proofing before document access.",
         drawTitle: "Visual Signature",
@@ -425,6 +426,13 @@ export const translations = {
         statusVerified: "Verified",
         completed: "Contract Executed",
         drawPlaceholder: "Draw Signature Here"
+      },
+      aenex: {
+        workspaceTitle: "Structured Workspace",
+        workspaceDesc: "Orchestrate documents, tables, and workflows in real-time.",
+        canvasTitle: "Document Canvas",
+        canvasDesc: "Write with rich markdown, nested pages, and AI context.",
+        editorPlaceholder: "Type '/' for commands..."
       },
       dashboardCanvas: {
         overview: "Overview",
@@ -460,7 +468,7 @@ export const translations = {
           cleaning: "Sanitizing"
         },
         aiAssistant: {
-          title: "Plannorium AI",
+          title: "Cura",
           suggestion: "Risk Detected: Pattern suggests early onset sepsis in Ward B.",
           action: "Draft Prescription",
           referral: "Specialist Referral Required",
@@ -516,22 +524,28 @@ export const translations = {
             feature: "Automated EHR Sync"
           },
           {
-            title: "Strategic Flow",
-            product: "Fabrin",
-            desc: "Operational bottlenecks are dissolved through smart task automation and adaptive Kanban structures.",
-            feature: "Orchestration Engine"
-          },
-          {
             title: "Transactional Trust",
-            product: "E-sign",
+            product: "Plannorium Sign",
             desc: "Contracts are executed with cryptographic precision, ensuring total compliance and regional validity.",
             feature: "Biometric Signing"
+          },
+          {
+            title: "Spatial Knowledge",
+            product: "Aenex",
+            desc: "A unified canvas designed to orchestrate documents, notes, and team knowledge beyond traditional boundaries.",
+            feature: "Structured Workspace"
           },
           {
             title: "Unified Identity",
             product: "Plannorium ID",
             desc: "A single, immutable source of truth for all users across the entire Plannorium ecosystem.",
             feature: "SSO Protocol"
+          },
+          {
+            title: "Strategic Flow",
+            product: "Fabrin",
+            desc: "Operational bottlenecks are dissolved through smart task automation and adaptive Kanban structures.",
+            feature: "Orchestration Engine"
           }
         ]
       }
@@ -553,10 +567,10 @@ export const translations = {
     hero: {
       headline: "تنسيق",
       headlineAccent: "المستقبل.",
-      subtext: "المنصة الرائدة للتنسيق الرقمي للمؤسسات في منطقة الشرق الأوسط وشمال أفريقيا. منظومة موحدة للذكاء السريري، وسير العمل الذكي، والهويات الرقمية الآمنة.",
+      subtext: "المنصة الرائدة للتنسيق الرقمي للمؤسسات العالمية. منظومة موحدة للذكاء السريري، وسير العمل الذكي، والهويات الرقمية الآمنة.",
       ctaExplore: "استكشاف المنظومة",
       ctaShowcase: "عرض النماذج",
-      ecosystem: "المنظومة متاحة في الشرق الأوسط"
+      ecosystem: "المنظومة نشطة عالمياً"
     },
 
     products: {
@@ -601,9 +615,10 @@ export const translations = {
       titleAccent: "الحدود التالية.",
       description: "رحلتنا الاستراتيجية نحو إعادة تعريف التنسيق الرقمي عبر المجالات السريرية والمؤسسية.",
       items: [
-        "2025 — تأسيس بلانوريوم، بدء تطوير فابرين وكورينيوم.",
-        "2026 — إطلاق فابرين وكورينيوم للجمهور.",
-        "المستقبل — توسيع مجموعة منتجات SaaS الراقية للشركات الحديثة.",
+        "2025 — تأسيس بلانوريوم.",
+        "يوليو 2026 — إطلاق Plannorium Sign وأينكس للجمهور.",
+        "أغسطس 2026 — إطلاق كورينيوم للجمهور.",
+        "المستقبل — توسيع مجموعة منتجات SaaS لتنسيق مستقبل متصل.",
       ],
 
       phase: "مرحلة",
@@ -665,7 +680,7 @@ export const translations = {
     },
     footer: {
       brand: "بلانوريوم",
-      tagline: "هندسة طبقة التنسيق الرقمي للمؤسسات الأكثر طموحاً في منطقة الشرق الأوسط وشمال أفريقيا.",
+      tagline: "هندسة طبقة التنسيق الرقمي للمؤسسات الأكثر طموحاً في العالم.",
       linksTitle: "روابط",
       contactTitle: "اتصل بنا",
       email: "support@plannorium.com",
@@ -699,7 +714,7 @@ export const translations = {
       title: "طبقة",
       titleAccent: "التنسيق الرقمي.",
       tagline: "منظومة المنتجات",
-      description: "مجموعة متزامنة من أدوات الذكاء المصممة لتبسيط التعقيد ودفع التقدم عبر منطقة الشرق الأوسط وشمال أفريقيا.",
+      description: "مجموعة متزامنة من أدوات الذكاء المصممة لتبسيط التعقيد ودفع التقدم عالمياً.",
       incomingModules: "الوحدات القادمة",
       incomingModulesDesc: "يتم حالياً تطوير وحدات رائدة إضافية لتوسيع منظومة بلانوريوم بشكل أكبر.",
 
@@ -716,7 +731,7 @@ export const translations = {
       description: "بلانوريوم ليست مجرد مجموعة برمجيات؛ إنها إعادة تشكيل أساسية لكيفية تفاعل الأعمال والصحة والهوية في عالم رقمي أولاً.",
       northStar: {
         title: "نجم الشمال",
-        text1: "مهمتنا هي توحيد المشهد الرقمي المجزأ في منطقة الشرق الأوسط وشمال أفريقيا في طبقة تنسيق موحدة وعالية الأداء.",
+        text1: "مهمتنا هي توحيد المشهد الرقمي المجزأ في طبقة تنسيق موحدة وعالية الأداء على مستوى العالم.",
         text2: "نحن نؤمن بأننا من خلال بناء أدوات تتواصل مع بعضها البعض - من السجلات الصحية إلى سلاسل التوريد - يمكننا إطلاق مستويات غير مسبوقة من الإمكانات البشرية والاقتصادية."
       },
       pillars: [
@@ -726,7 +741,7 @@ export const translations = {
       ],
       roadmapTitle: "خارطة طريق 2030",
       milestones: [
-        { year: "2026", goal: "ألفا المنظومة: توحيد كورينيوم وفابرين والتوقيع الإلكتروني تحت نظام تشغيل بلانوريوم." },
+        { year: "2026", goal: "ألفا المنظومة: توحيد كورينيوم وفابرين وأينكس وPlannorium Sign تحت نظام تشغيل بلانوريوم." },
         { year: "2028", goal: "بروتوكول على مستوى المنطقة: المعيار للتبادل السريري والتجاري الآمن." },
         { year: "2030", goal: "الاستقلالية المعرفية: بنية تحتية رقمية ذاتية الإصلاح لعصر المدن الذكية." }
       ]
@@ -750,19 +765,19 @@ export const translations = {
       tagline: "الإطار التنظيمي",
       title: "الثقة عبر",
       titleAccent: "التصميم.",
-      description: "بلانوريوم مسجلة في نيجيريا ومصممة للامتثال لمعايير الحوكمة السريرية وسيادة البيانات المتنوعة في جميع أنحاء منطقة الشرق الأوسط وشمال أفريقيا.",
-      menaRegion: "منطقة الشرق الأوسط وشمال أفريقيا",
+      description: "بلانوريوم مسجلة في المملكة المتحدة ومصممة للامتثال لمعايير الحوكمة السريرية وسيادة البيانات المتنوعة عالمياً، مع إعطاء الأولوية لمنطقتي الشرق الأوسط وأفريقيا.",
+      globalReach: "التوافق العالمي",
       items: [
         { 
           title: "الولاية القضائية الأساسية", 
-          org: "NDPR، نيجيريا", 
-          desc: "حوكمة البيانات الأساسية لدينا متجذرة في جمهورية نيجيريا الاتحادية، مع الالتزام الصارم بإطار NDPR لجميع عمليات تنسيق الحسابات الأساسية.",
+          org: "GDPR، المملكة المتحدة", 
+          desc: "حوكمة البيانات الأساسية لدينا متجذرة في المملكة المتحدة، مع الالتزام الصارم بإطار UK GDPR لجميع عمليات تنسيق الحسابات الأساسية.",
           status: "مسجل"
         },
         { 
-          title: "سيادة بيانات الشرق الأوسط", 
-          org: "دول مجلس التعاون الخليجي والمعايير الإقليمية", 
-          desc: "نحن نحترم وننفذ متطلبات إقامة البيانات الصحية المحلية والمعاملات الإلكترونية لكل بلد نعمل فيه عبر منطقة الشرق الأوسط وشمال أفريقيا.",
+          title: "السيادة العالمية للبيانات", 
+          org: "المعايير الدولية ودول مجلس التعاون الخليجي", 
+          desc: "نحن نحترم وننفذ متطلبات إقامة البيانات الصحية المحلية والمعاملات الإلكترونية لكل بلد نعمل فيه عالمياً، بدءاً من المملكة المتحدة ومنطقة الشرق الأوسط وأفريقيا.",
           status: "متوافق"
         },
         { 
@@ -774,7 +789,7 @@ export const translations = {
         { 
           title: "الصلاحية التعاقدية", 
           org: "قوانين المعاملات الإلكترونية", 
-          desc: "تم تصميم عقود التوقيع الإلكتروني لتكون قابلة للتنفيذ بالكامل بموجب القوانين الإلكترونية للأقاليم التشغيلية المعنية.",
+          desc: "تم تصميم عقود Plannorium Sign لتكون قابلة للتنفيذ بالكامل بموجب القوانين الإلكترونية للأقاليم التشغيلية المعنية.",
           status: "معتمد"
         }
       ],
@@ -807,7 +822,7 @@ export const translations = {
         title: "فرص العمل",
         titleAccent: "قريباً",
         description: "نقوم حالياً بتوسيع طبقات البنية التحتية الأساسية لدينا. بينما لا نملك أدواراً عامة نشطة اليوم، فنحن نبحث دائماً عن المواهب الاستثنائية.",
-        cta: "انضم إلى أكثر من 200 ينتظرون الدفعة القادمة."
+        cta: "انضم إلى الدفعة القادمة."
       },
       footerText: "لا تستطيع الانتظار؟ أرسل ملفك الشخصي إلى:",
       footerEmail: "team@plannorium.com"
@@ -835,7 +850,7 @@ export const translations = {
       },
       footer: {
         monitoring: "مراقبة أمنية حية",
-        systemsStatus: "جميع الأنظمة تعمل في مناطق الشرق الأوسط وشمال أفريقيا."
+        systemsStatus: "جميع الأنظمة تعمل بكفاءة."
       }
     },
     privacy: {
@@ -877,9 +892,9 @@ export const translations = {
       },
       compliance: {
         title: "بروتوكولات الامتثال الإقليمية",
-        subtitle: "الولاية القضائية الأساسية والتوافق مع منطقة الشرق الأوسط وشمال أفريقيا",
-        text: "بلانوريوم مسجلة وتخضع أساساً لقوانين جمهورية نيجيريا الاتحادية (NDPR). ومع ذلك، كطبقة تنسيق إقليمية، نحن نحترم ونلتزم بدقة بمتطلبات سيادة البيانات، وأعمال المعاملات الإلكترونية، ومعايير الحوكمة السريرية لكل منطقة نعمل فيها عبر منطقة الشرق الأوسط وشمال أفريقيا. يشمل ذلك الالتزام بإقامة البيانات الصحية المحلية وتفويضات الخصوصية في المملكة العربية السعودية والإمارات العربية المتحدة وما وراءها.",
-        menaRegion: "منطقة الشرق الأوسط وشمال أفريقيا"
+        subtitle: "الولاية القضائية الأساسية والتوافق العالمي",
+        text: "بلانوريوم مسجلة وتخضع أساساً لقوانين المملكة المتحدة (UK GDPR)، كقاعدتنا العالمية، مع احترامها الكامل والتزامها التام بمتطلبات سيادة البيانات ومعايير الحوكمة السريرية في منطقة الشرق الأوسط وأفريقيا (بما في ذلك NDPR في نيجيريا، وإقامة البيانات الصحية المحلية وتفويضات الخصوصية في المملكة العربية السعودية والإمارات العربية المتحدة وما وراءها). ومع توسعنا العالمي، نضمن الامتثال القوي المتوافق مع أعلى المعايير الدولية لحماية البيانات.",
+        globalReach: "التوافق العالمي"
       },
       footer: "© 2026 أنظمة تشغيل بلانوريوم. وحدة حوكمة البيانات."
     },
@@ -918,11 +933,11 @@ export const translations = {
         title: "مزود الخدمة",
         text1: "يتم تقديم خدمات بلانوريوم من قبل، وأنت تتعاقد مع:",
         company: "أنظمة تشغيل بلانوريوم",
-        jurisdiction: "الولاية القضائية الأساسية: جمهورية نيجيريا الاتحادية.",
-        text2: "بينما يوجد تسجيلنا القانوني الرئيسي في نيجيريا، تعمل بلانوريوم كطبقة تنسيق موزعة عبر منطقة الشرق الأوسط وشمال أفريقيا. نحن نحترم ونلتزم بدقة بقوانين الأعمال المحلية، وتفويضات سيادة البيانات، واللوائح الصناعية لكل منطقة يتم فيها نشر خدماتنا.",
-        address: "منطقة الأعمال المركزية، أبوجا، FCT",
-        reg: "التسجيل: RC-PLN-OS-2026",
-        menaRegion: "منطقة الشرق الأوسط وشمال أفريقيا"
+        jurisdiction: "الولاية القضائية الأساسية: المملكة المتحدة.",
+        text2: "بينما تقع قاعدتنا القانونية الرئيسية في المملكة المتحدة، تعمل بلانوريوم كطبقة تنسيق موزعة عالمياً، مع التركيز بشكل أساسي على منطقتي الشرق الأوسط وأفريقيا. نحن نحترم ونلتزم بدقة بقوانين الأعمال المحلية، وتفويضات سيادة البيانات، واللوائح الصناعية لكل منطقة يتم فيها نشر خدماتنا.",
+        address: "لندن، المملكة المتحدة",
+        reg: "التسجيل: UK-PLN-OS-2026",
+        globalReach: "التوافق العالمي"
       },
       content: {
         title: "محتواك في خدماتنا",
@@ -949,6 +964,7 @@ export const translations = {
     landing: {
 
       esign: {
+        productName: "Plannorium Sign",
         verifyTitle: "تحقق من الهوية",
         verifyDesc: "توثيق آمن متعدد العوامل قبل الوصول إلى المستند.",
         drawTitle: "التوقيع المرئي",
@@ -957,6 +973,13 @@ export const translations = {
         statusVerified: "تم التحقق",
         completed: "تم تنفيذ العقد",
         drawPlaceholder: "ارسم التوقيع هنا"
+      },
+      aenex: {
+        workspaceTitle: "مساحة عمل منظمة",
+        workspaceDesc: "نسق المستندات والجداول وسير العمل في الوقت الفعلي.",
+        canvasTitle: "لوحة المستندات",
+        canvasDesc: "اكتب باستخدام لغة ماركداون الغنية، والصفحات المتداخلة، وسياق الذكاء الاصطناعي.",
+        editorPlaceholder: "اكتب '/' للأوامر..."
       },
       dashboardCanvas: {
         overview: "نظرة عامة",
@@ -992,7 +1015,7 @@ export const translations = {
           cleaning: "تعقيم"
         },
         aiAssistant: {
-          title: "ذكاء بلانوريوم",
+          title: "كيورا",
           suggestion: "تم اكتشاف خطر: نمط يشير إلى بداية تعفن الدم في الجناح ب.",
           action: "صياغة وصفة طبية",
           referral: "مطلوبة إحالة أخصائي",
@@ -1048,22 +1071,28 @@ export const translations = {
             feature: "مزامنة EHR مؤتمتة"
           },
           {
-            title: "التدفق الاستراتيجي",
-            product: "فابرين",
-            desc: "يتم حل الاختناقات التشغيلية من خلال أتمتة المهام الذكية وهياكل كانبان التكيفية.",
-            feature: "محرك التنسيق"
-          },
-          {
             title: "الثقة التعاقدية",
-            product: "E-sign",
+            product: "Plannorium Sign",
             desc: "يتم تنفيذ العقود بدقة تشفيرية، مما يضمن الامتثال الكامل والصلاحية الإقليمية.",
             feature: "توقيع بيومتري"
+          },
+          {
+            title: "المعرفة المكانية",
+            product: "أينكس",
+            desc: "مساحة عمل موحدة مصممة لتنظيم المستندات والملاحظات والمعرفة الجماعية خارج الحدود التقليدية.",
+            feature: "مساحة عمل منظمة"
           },
           {
             title: "الهوية الموحدة",
             product: "بلانوريوم ID",
             desc: "مصدر واحد غير قابل للتغيير للحقيقة لجميع المستخدمين عبر منظومة بلانوريوم بالكامل.",
             feature: "بروتوكول SSO"
+          },
+          {
+            title: "التدفق الاستراتيجي",
+            product: "فابرين",
+            desc: "يتم حل الاختناقات التشغيلية من خلال أتمتة المهام الذكية وهياكل كانبان التكيفية.",
+            feature: "محرك التنسيق"
           }
         ]
       }

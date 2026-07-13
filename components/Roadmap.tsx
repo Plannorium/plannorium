@@ -97,17 +97,12 @@ export default function Roadmap() {
                           <img 
                             src="/planner.jpeg" 
                             alt="Mustapha Shuaibu" 
-                            className={`w-10 h-10 rounded-full border-2 border-obsidian object-cover transition-all duration-300 ${index > 1 ? 'grayscale opacity-50' : 'grayscale hover:grayscale-0'}`}
+                            className={`w-10 h-10 rounded-full border-2 border-obsidian object-cover transition-all duration-300 ${index > 2 ? 'grayscale opacity-50' : 'grayscale hover:grayscale-0'}`}
                           />
                           <img 
                             src="/Mulouk_ups_mn.png" 
                             alt="Mulouk" 
-                            className={`w-10 h-10 rounded-full border-2 border-obsidian object-cover transition-all duration-300 ${index > 1 ? 'grayscale opacity-50' : 'grayscale hover:grayscale-0'}`}
-                          />
-                          <img 
-                            src="/Ahmad.jpeg" 
-                            alt="Ahmad" 
-                            className={`w-10 h-10 rounded-full border-2 border-obsidian object-cover transition-all duration-300 ${index > 1 ? 'grayscale opacity-50' : 'grayscale hover:grayscale-0'}`}
+                            className={`w-10 h-10 rounded-full border-2 border-obsidian object-cover transition-all duration-300 ${index > 2 ? 'grayscale opacity-50' : 'grayscale hover:grayscale-0'}`}
                           />
                        </div>
                        {index === 1 && (

@@ -4,6 +4,7 @@ import React, { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useLanguage } from "@/contexts/LanguageContext";
+import { motion } from 'framer-motion';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -39,13 +40,40 @@ export default function PremiumPhilosophy() {
     );
   }, []);
 
+  const Typewriter = ({ text, delay = 0, className = "" }: { text: string, delay?: number, className?: string }) => {
+    return (
+      <motion.span
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true }}
+        className={className}
+      >
+        {text.split("").map((char, i) => (
+          <motion.span
+            key={i}
+            variants={{
+              hidden: { opacity: 0 },
+              visible: { opacity: 1 }
+            }}
+            transition={{
+              duration: 0.01,
+              delay: delay + (i * 0.03)
+            }}
+          >
+            {char}
+          </motion.span>
+        ))}
+      </motion.span>
+    );
+  };
+
   const manifesto = [
-    { text: t("landing.philosophy.line1"), accent: false },
-    { text: t("landing.philosophy.line1Accent"), accent: true },
-    { text: t("landing.philosophy.line2"), accent: false },
-    { text: t("landing.philosophy.line2Accent"), accent: true },
-    { text: t("landing.philosophy.line3"), accent: false },
-    { text: t("landing.philosophy.line3Accent"), accent: true }
+    { text: t("landing.philosophy.line1"), accent: false, delay: 0.5 },
+    { text: t("landing.philosophy.line1Accent"), accent: true, delay: 1.2 },
+    { text: t("landing.philosophy.line2"), accent: false, delay: 2.0 },
+    { text: t("landing.philosophy.line2Accent"), accent: true, delay: 2.8 },
+    { text: t("landing.philosophy.line3"), accent: false, delay: 3.8 },
+    { text: t("landing.philosophy.line3Accent"), accent: true, delay: 4.5 }
   ];
 
   return (
@@ -69,7 +97,7 @@ export default function PremiumPhilosophy() {
             {t("landing.philosophy.tagline")}
           </span>
           
-          <div className="space-y-4">
+          <div className="flex flex-wrap gap-x-4 gap-y-2">
             {manifesto.map((line, i) => (
               <div 
                 key={i} 
@@ -77,15 +105,29 @@ export default function PremiumPhilosophy() {
                   line.accent ? 'text-gradient-brand' : 'text-white'
                 }`}
               >
-                {line.text}
+                {line.accent ? (
+                  <Typewriter text={line.text} delay={line.delay} />
+                ) : (
+                  line.text
+                )}
               </div>
             ))}
           </div>
 
 
           <div className="mt-20 philosophy-line">
-             <p className="text-xl text-mercury/40 max-w-xl leading-relaxed">
-               {t("landing.philosophy.subtext")}
+             <p className="text-xl text-mercury/40 max-w-2xl leading-relaxed">
+               {(t("landing.philosophy.subtext") as string).split(" ").map((word: string, i: number) => (
+                 <motion.span
+                    key={i}
+                    initial={{ opacity: 0, filter: 'blur(4px)' }}
+                    whileInView={{ opacity: 1, filter: 'blur(0px)' }}
+                    transition={{ duration: 0.4, delay: 0.5 + i * 0.03 }}
+                    className="inline-block mr-1.5"
+                 >
+                    {word}
+                 </motion.span>
+               ))}
              </p>
           </div>
         </div>

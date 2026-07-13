@@ -1,14 +1,64 @@
 "use client";
 
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { gsap } from 'gsap';
 import { ArrowDown, Play } from 'lucide-react';
+import { motion } from 'framer-motion';
 import { useLanguage } from "@/contexts/LanguageContext";
 
+const TypewriterText = ({ words }: { words: string[] }) => {
+  const [index, setIndex] = useState(0);
+  const [displayText, setDisplayText] = useState("");
+  const [isDeleting, setIsDeleting] = useState(false);
+  const [colorIndex, setColorIndex] = useState(0);
+
+  const colors = [
+    "text-brand",
+    "text-emerald-400",
+    "text-teal-400",
+    "text-white"
+  ];
+
+  useEffect(() => {
+    let timeout: NodeJS.Timeout;
+    const currentWord = words[index];
+    
+    if (isDeleting) {
+      timeout = setTimeout(() => {
+        setDisplayText(prev => prev.slice(0, -1));
+        if (displayText === "") {
+          setIsDeleting(false);
+          setIndex((prev) => (prev + 1) % words.length);
+          setColorIndex((prev) => (prev + 1) % colors.length);
+        }
+      }, 30);
+    } else {
+      timeout = setTimeout(() => {
+        setDisplayText(currentWord.slice(0, displayText.length + 1));
+        if (displayText === currentWord) {
+          setTimeout(() => setIsDeleting(true), 2000);
+        }
+      }, 80);
+    }
+    
+    return () => clearTimeout(timeout);
+  }, [displayText, isDeleting, index, words]);
+
+  return (
+    <span className={`${colors[colorIndex]} transition-colors duration-1000`}>
+      {displayText}
+      <motion.span
+        animate={{ opacity: [0, 1, 0] }}
+        transition={{ duration: 0.8, repeat: Infinity }}
+        className="inline-block w-[2px] h-[0.8em] bg-current ml-1 align-middle"
+      />
+    </span>
+  );
+};
 
 export default function PremiumHero() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const containerRef = useRef<HTMLDivElement>(null);
   const titleRef = useRef<HTMLHeadingElement>(null);
   const subtitleRef = useRef<HTMLParagraphElement>(null);
@@ -45,6 +95,10 @@ export default function PremiumHero() {
     });
   }, []);
 
+  const headlineWords = language === 'en' 
+    ? ["THE FUTURE.", "POSSIBILITIES.", "PROGRESS."]
+    : ["المستقبل.", "الاحتمالات.", "التقدم."];
+
   return (
     <section 
       ref={containerRef}
@@ -75,7 +129,7 @@ export default function PremiumHero() {
           className="text-[2.75rem] md:text-8xl lg:text-9xl font-display font-bold text-white mb-8 tracking-tighter leading-[0.9]"
         >
           {t("hero.headline")} <br />
-          <span className="text-gradient-brand">{t("hero.headlineAccent")}</span>
+          <TypewriterText words={headlineWords} />
         </h1>
 
         <p 

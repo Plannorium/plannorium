@@ -2,7 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
-import { ArrowLeft, Sparkles, Rocket, Brain } from "lucide-react";
+import { ArrowLeft, Rocket, Brain, Compass } from "lucide-react";
 import { motion } from "framer-motion";
 import { useLanguage } from "@/contexts/LanguageContext";
 
@@ -20,7 +20,7 @@ export default function Careers() {
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          className="mb-24 text-center"
+          className="mb-24 text-left"
         >
           <Link href="/" className="inline-flex items-center gap-2 text-brand font-bold mb-12 hover:text-white transition-colors group">
             <ArrowLeft size={16} className="group-hover:-translate-x-1 transition-transform" />
@@ -31,7 +31,7 @@ export default function Careers() {
             {careersT("title")} <br />
             <span className="text-gradient-brand">{careersT("titleAccent")}</span>
           </h1>
-          <p className="text-xl text-mercury/40 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-xl text-mercury/40 max-w-2xl leading-relaxed">
             {careersT("description")}
           </p>
         </motion.div>
@@ -47,7 +47,7 @@ export default function Careers() {
                 </p>
              </div>
              <div className="glass-island p-12 rounded-[3.5rem] border border-white/5 bg-linear-to-br from-brand/5 to-transparent">
-                <Rocket className="text-brand mb-8" size={40} />
+                <Compass className="text-brand mb-8" size={40} />
                 <h3 className="text-3xl font-display font-bold text-white mb-6">{t("careers.culture.rocket.title")}</h3>
                 <p className="text-mercury/60 leading-relaxed text-lg">
                    {t("careers.culture.rocket.text")}
@@ -60,7 +60,7 @@ export default function Careers() {
              <div className="absolute inset-0 bg-linear-to-b from-brand/5 to-transparent" />
              <div className="relative z-10">
                 <div className="inline-flex items-center gap-2 px-6 py-2 bg-brand/10 border border-brand/20 rounded-full text-brand text-xs font-black uppercase tracking-widest mb-10">
-                   <Sparkles size={14} className="animate-pulse" />
+                   <Rocket size={14} className="animate-pulse" />
                    {t("careers.pipeline.tagline")}
                 </div>
                 <h2 className="text-4xl md:text-6xl font-display font-bold text-white mb-8">{t("careers.pipeline.title")} <br /> <span className="text-mercury/20 italic">{t("careers.pipeline.titleAccent")}</span></h2>
@@ -69,8 +69,18 @@ export default function Careers() {
                 </p>
                 <div className="flex flex-col md:flex-row gap-4 items-center justify-center">
                    <div className="flex -space-x-4">
-                      {[1, 2, 3, 4].map(i => (
-                        <div key={i} className="w-12 h-12 rounded-full border-2 border-obsidian bg-zinc-800" />
+                      {[
+                        "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=80&h=80&q=85",
+                        "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=80&h=80&q=85",
+                        "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=80&h=80&q=85",
+                        "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&h=80&q=85"
+                      ].map((url, i) => (
+                        <img 
+                          key={i} 
+                          src={url} 
+                          alt={`Member ${i+1}`} 
+                          className="w-12 h-12 rounded-full border-2 border-obsidian object-cover" 
+                        />
                       ))}
                       <div className="w-12 h-12 rounded-full border-2 border-obsidian bg-brand text-obsidian flex items-center justify-center font-bold">
                         +

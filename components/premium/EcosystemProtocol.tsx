@@ -13,7 +13,13 @@ export default function EcosystemProtocol() {
   const containerRef = useRef<HTMLDivElement>(null);
   const triggerRef = useRef<HTMLDivElement>(null);
 
-  const protocolIcons = [Activity, Layers, ShieldCheck, Share2];
+  const protocolLogos = [
+    "/curenium-logo.png",
+    "/logo.png",
+    "/Aenex--white.png",
+    "/logo.png",
+    "/fabrin-logo.png"
+  ];
 
   const protocolItems = (t("landing.protocol.items") as any[]) || [];
 
@@ -82,9 +88,8 @@ export default function EcosystemProtocol() {
               style={{ zIndex: i + 1 }}
             >
               <div className="flex-1 text-center md:text-left">
-                <div className="w-16 h-16 rounded-2xl bg-white/5 flex items-center justify-center mb-6 mx-auto md:mx-0 border border-white/10">
-                   {/* @ts-ignore */}
-                   {React.createElement(protocolIcons[i], { className: "text-brand", size: 32 })}
+                <div className="w-16 h-16 rounded-2xl bg-white/5 flex items-center justify-center mb-6 mx-auto md:mx-0 border border-white/10 p-3">
+                   <img src={protocolLogos[i]} alt={protocol.product} className="w-full h-full object-contain" />
                 </div>
                 <h3 className="text-brand font-bold text-sm uppercase tracking-widest mb-2">
                    {protocol.product}

@@ -21,7 +21,7 @@ export default function Vision() {
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          className="mb-24 text-center"
+          className="mb-24 text-left"
         >
           <Link href="/" className="inline-flex items-center gap-2 text-brand font-bold mb-12 hover:text-white transition-colors group">
             <ArrowLeft size={16} className="group-hover:-translate-x-1 transition-transform" />
@@ -33,7 +33,7 @@ export default function Vision() {
             <span className="text-gradient-brand">{visionT("titleAccent")}</span> <br />
             {visionT("titleSuffix")}
           </h1>
-          <p className="text-xl text-mercury/40 max-w-2xl mx-auto leading-relaxed">
+          <p className="text-xl text-mercury/40 max-w-2xl leading-relaxed">
             {visionT("description")}
           </p>
         </motion.div>

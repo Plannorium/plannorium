@@ -2,7 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
-import { ArrowLeft, Quote, Sparkles, ShieldCheck, Zap } from "lucide-react";
+import { ArrowLeft, Quote, Feather, ShieldCheck, Zap } from "lucide-react";
 import { motion } from "framer-motion";
 import { useLanguage } from "@/contexts/LanguageContext";
 
@@ -53,8 +53,8 @@ export default function Manifesto() {
 
           <div className="grid md:grid-cols-3 gap-8">
              {((t("manifesto.values") as any[]) || []).map((value, i) => {
-               const icons = [Sparkles, ShieldCheck, Zap];
-               const Icon = icons[i] || Sparkles;
+               const icons = [Feather, ShieldCheck, Zap];
+               const Icon = icons[i] || Feather;
                return (
                 <div key={i} className="space-y-6">
                    <div className="w-12 h-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-brand">

@@ -4,16 +4,16 @@ import React, { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Link from 'next/link';
-import { Activity, LayoutDashboard, Fingerprint, PenTool, ArrowRight } from 'lucide-react';
+import { Activity, LayoutDashboard, Fingerprint, PenTool, ArrowRight, FileText } from 'lucide-react';
 
 import { useLanguage } from "@/contexts/LanguageContext";
 
 gsap.registerPlugin(ScrollTrigger);
 
-import { CureniumCanvas, IdentityCanvas, FabrinCanvas, EsignCanvas } from './Canvases';
+import { CureniumCanvas, IdentityCanvas, FabrinCanvas, EsignCanvas, AenexCanvas } from './Canvases';
 
 export default function ProductCanvases() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const containerRef = useRef<HTMLDivElement>(null);
 
   const products = [
@@ -22,44 +22,60 @@ export default function ProductCanvases() {
       name: t("products.items.1.title"),
       tagline: t("products.items.1.subtitle"),
       description: t("products.items.1.subtitle"), // Reusing as tagline/desc are similar in current schema
-      icon: <Activity className="text-brand" size={24} />,
+      icon: <img src="/curenium-logo.png" alt="Curenium" className="w-6 h-6 object-contain" />,
       color: 'from-brand/20',
       mockup: <CureniumCanvas />,
       fullWidth: true,
+      status: "Active",
       link: 'https://curenium.plannorium.com'
     },
     {
-      id: 'fabrin',
-      name: t("products.items.0.title"),
-      tagline: t("products.items.0.subtitle"),
-      description: t("products.items.0.subtitle"),
-      icon: <LayoutDashboard className="text-brand" size={24} />,
-      color: 'from-brand/20',
-      mockup: <FabrinCanvas />,
-      fullWidth: true,
-      link: 'https://fabrin.plannorium.com'
-    },
-    {
       id: 'esign',
-      name: 'E-sign',
-      tagline: t("landing.fabrin.tagline"), // Fallback or add specific esign keys
+      name: 'Plannorium Sign',
+      tagline: t("landing.esign.drawDesc"),
       description: t("landing.esign.verifyDesc"),
-      icon: <PenTool className="text-brand" size={24} />,
+      icon: <img src="/logo.png" alt="Plannorium Sign" className="w-6 h-6 object-contain" />,
       color: 'from-brand/20',
       mockup: <EsignCanvas />,
       fullWidth: true,
+      status: "Active",
       link: 'https://sign.plannorium.com'
+    },
+    {
+      id: 'aenex',
+      name: 'Aenex',
+      tagline: t("landing.aenex.workspaceTitle"),
+      description: t("landing.aenex.workspaceDesc"),
+      icon: <img src="/Aenex--white.png" alt="Aenex" className="w-6 h-6 object-contain" />,
+      color: 'from-brand/20',
+      mockup: <AenexCanvas />,
+      fullWidth: true,
+      status: "Active",
+      link: 'https://aenex.plannorium.com'
     },
     {
       id: 'id',
       name: 'Plannorium ID',
       tagline: t("landing.dashboardCanvas.globalIdentity"),
       description: t("landing.dashboardCanvas.passkeyDesc"),
-      icon: <Fingerprint className="text-brand" size={24} />,
+      icon: <img src="/logo.png" alt="Plannorium ID" className="w-6 h-6 object-contain" />,
       color: 'from-brand/20',
       mockup: <IdentityCanvas />,
       fullWidth: true,
+      status: "Active",
       link: 'https://id.plannorium.com'
+    },
+    {
+      id: 'fabrin',
+      name: t("products.items.0.title").replace(" (Coming Soon)", ""), // Handle previous edit
+      tagline: t("products.items.0.subtitle"),
+      description: t("products.items.0.subtitle"),
+      icon: <img src="/fabrin-logo.png" alt="Fabrin" className="w-6 h-6 object-contain" />,
+      color: 'from-brand/20',
+      mockup: <FabrinCanvas />,
+      fullWidth: true,
+      status: "Coming Soon",
+      link: 'https://fabrin.plannorium.com'
     }
   ];
 
@@ -109,8 +125,10 @@ export default function ProductCanvases() {
                   <div className="w-12 h-12 rounded-2xl bg-white/5 flex items-center justify-center border border-white/10 group-hover:scale-110 transition-transform duration-500">
                     {product.icon}
                   </div>
-                  <span className="text-[10px] uppercase tracking-widest font-bold text-mercury/40">
-                    {t("products.active")}
+                  <span className={`text-[10px] uppercase tracking-widest font-bold px-3 py-1 rounded-full ${
+                    product.status === "Coming Soon" ? "bg-brand/20 text-brand" : "text-mercury/40"
+                  }`}>
+                    {product.status === "Coming Soon" ? (language === 'ar' ? 'قريباً' : 'Coming Soon') : (language === 'ar' ? 'نشط' : 'Active')}
                   </span>
                 </div>
 
@@ -145,7 +163,7 @@ export default function ProductCanvases() {
              href="/ecosystem" 
              className="group relative px-10 py-5 rounded-full bg-white/5 border border-white/10 text-white font-bold text-lg overflow-hidden transition-all hover:border-brand/40"
            >
-              <div className="absolute inset-0 bg-linear-to-r from-brand/10 to-transparent translate-x-[-100%] group-hover:translate-x-0 transition-transform duration-500" />
+              <div className="absolute inset-0 bg-linear-to-r from-brand/10 to-transparent -translate-x-full group-hover:translate-x-0 transition-transform duration-500" />
               <div className="relative flex items-center gap-3">
                  {t("products.ctaExploreMore")}
                  <ArrowRight size={20} className="group-hover:translate-x-2 transition-transform duration-300" />

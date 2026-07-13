@@ -12,6 +12,7 @@ export default function Team() {
   const containerRef = useRef<HTMLDivElement>(null);
   const [activeMember, setActiveMember] = React.useState<string | null>(null);
 
+
   useEffect(() => {
     const ctx = gsap.context(() => {
       // Card Entrance
@@ -194,43 +195,7 @@ export default function Team() {
            </div>
         </div>
 
-        {/* Core Team Section */}
-        <div className="pt-20 border-t border-white/5">
-           <h3 className="text-white/20 font-bold uppercase tracking-[0.4em] text-xs mb-12 text-center">Core Protocol Team</h3>
-           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
-              {(t("team.core") as any[] || []).map((member, index) => (
-                <div 
-                  key={member.name}
-                  onClick={() => setActiveMember(activeMember === member.name ? null : member.name)}
-                  className={`member-card group relative cursor-pointer ${activeMember === member.name ? 'is-active' : ''}`}
-                >
-                  <div className="relative aspect-square overflow-hidden rounded-4xl bg-zinc-900 border border-white/5 transition-all duration-500 group-hover:border-brand/30 group-[.is-active]:border-brand/30">
-                     <div className="absolute inset-0 bg-zinc-950">
-                        <img 
-                          src={["/Ahmad.jpeg"][index]} 
-                          alt={member.name}
-                          className="w-full h-full object-cover grayscale transition-all duration-700 group-hover:grayscale-0 group-[.is-active]:grayscale-0 group-hover:scale-105 group-[.is-active]:scale-105"
-                        />
-                        <div className="absolute inset-0 bg-linear-to-t from-obsidian via-transparent to-transparent opacity-60" />
-                     </div>
-                     
-                     <div className="absolute bottom-0 left-0 right-0 p-6 translate-y-4 group-hover:translate-y-0 group-[.is-active]:translate-y-0 transition-transform">
-                        <h4 className="text-white font-bold text-lg mb-1">{member.name}</h4>
-                        <p className="text-brand/60 text-[10px] font-bold uppercase tracking-widest">{member.role}</p>
-                        
-                        <div className="flex gap-3 mt-4 opacity-0 group-hover:opacity-100 group-[.is-active]:opacity-100 transition-opacity">
-                           {member.social?.linkedin && (
-                             <a href={member.social.linkedin} target="_blank" rel="noopener noreferrer" className="text-white/40 hover:text-brand transition-colors">
-                                <Linkedin size={14} />
-                             </a>
-                           )}
-                        </div>
-                     </div>
-                  </div>
-                </div>
-              ))}
-           </div>
-        </div>
+
       </div>
     </section>
   );

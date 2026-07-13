@@ -33,11 +33,10 @@ export default function Compliance() {
             <span className="text-gradient-brand">{complianceT("titleAccent")}</span>
           </h1>
           <p className="text-xl text-mercury/40 max-w-2xl leading-relaxed">
-            {complianceT("description").split(complianceT("menaRegion")).map((part: string, i: number, arr: string[]) => (
-
+            {complianceT("description").split(complianceT("globalReach")).map((part: string, i: number, arr: string[]) => (
               <React.Fragment key={i}>
                 {part}
-                {i < arr.length - 1 && <span className="text-white font-bold border-b border-brand/30 pb-0.5">{complianceT("menaRegion")}</span>}
+                {i < arr.length - 1 && <span className="text-white font-bold border-b border-brand/30 pb-0.5">{complianceT("globalReach")}</span>}
               </React.Fragment>
             ))}
           </p>
