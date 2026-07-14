@@ -1,0 +1,166 @@
+import fs from 'fs';
+import path from 'path';
+
+export interface BlogPost {
+  slug: string;
+  title: string;
+  date: string;
+  category: string;
+  description: string;
+  author: string;
+  image: string;
+  readTime: string;
+  content: string; // HTML string
+}
+
+function parseFrontMatter(fileContent: string) {
+  const match = fileContent.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  if (!match) return { data: {} as Record<string, string>, content: fileContent };
+  
+  const frontMatterBlock = match[1];
+  const body = fileContent.slice(match[0].length);
+  const data: Record<string, string> = {};
+  
+  frontMatterBlock.split('\n').forEach(line => {
+    const colonIndex = line.indexOf(':');
+    if (colonIndex > -1) {
+      const key = line.slice(0, colonIndex).trim();
+      const value = line.slice(colonIndex + 1).trim().replace(/^['"]|['"]$/g, '');
+      data[key] = value;
+    }
+  });
+  
+  return { data, content: body };
+}
+
+function convertMarkdownToHtml(md: string): string {
+  let html = md.trim().replace(/\r\n/g, '\n');
+
+  // Escape HTML entities to prevent injection/breaking layout
+  html = html
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+
+  // Headings
+  html = html.replace(/^### (.*$)/gim, '<h3 class="text-xl md:text-2xl font-bold text-white mt-10 mb-4 font-display">$1</h3>');
+  html = html.replace(/^## (.*$)/gim, '<h2 class="text-2xl md:text-3xl font-bold text-white mt-12 mb-4 font-display">$1</h2>');
+  html = html.replace(/^# (.*$)/gim, '<h1 class="text-3xl md:text-4xl font-bold text-white mt-16 mb-6 font-display">$1</h1>');
+
+  // Bold / Italic
+  html = html.replace(/\*\*(.*?)\*\*/g, '<strong class="text-white font-bold">$1</strong>');
+  html = html.replace(/\*(.*?)\*/g, '<em class="italic text-mercury/80">$1</em>');
+
+  // Blockquotes
+  html = html.replace(/^&gt;\s+(.*$)/gim, '<blockquote class="border-l-4 border-brand pl-6 my-6 italic text-mercury/60 bg-white/2 py-2 pr-4 rounded-r-xl">$1</blockquote>');
+
+  // Links: [Text](URL)
+  html = html.replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" class="text-brand hover:text-brand-light hover:underline transition-colors font-semibold">$1</a>');
+
+  // Lists (Unordered)
+  let inList = false;
+  const lines = html.split('\n');
+  const processedLines = lines.map(line => {
+    const trimmed = line.trim();
+    const listMatch = trimmed.match(/^[\-\*]\s+(.*)$/);
+    if (listMatch) {
+      let result = '';
+      if (!inList) {
+        result += '<ul class="list-disc pl-6 my-6 space-y-3 text-mercury/70">';
+        inList = true;
+      }
+      result += `<li class="leading-relaxed">${listMatch[1]}</li>`;
+      return result;
+    } else {
+      if (inList) {
+        inList = false;
+        return '</ul>\n' + line;
+      }
+      return line;
+    }
+  });
+  if (inList) {
+    processedLines.push('</ul>');
+  }
+  html = processedLines.join('\n');
+
+  // Paragraphs
+  const blocks = html.split(/\n\n+/);
+  html = blocks.map(block => {
+    const trimmed = block.trim();
+    if (!trimmed) return '';
+    // If it already starts with a block tag, do not wrap in <p>
+    if (/^&lt;blockquote/i.test(trimmed) || /^<[a-z]+/i.test(trimmed)) {
+      return trimmed;
+    }
+    return `<p class="leading-relaxed mb-6 text-lg text-mercury/70">${trimmed}</p>`;
+  }).filter(Boolean).join('\n');
+
+  return html;
+}
+
+const getBlogDirectory = () => path.join(process.cwd(), 'content', 'blog');
+
+export function getAllPosts(): BlogPost[] {
+  const dir = getBlogDirectory();
+  if (!fs.existsSync(dir)) return [];
+  
+  const files = fs.readdirSync(dir);
+  const posts: BlogPost[] = [];
+  
+  files.forEach(file => {
+    if (file.endsWith('.mdx') || file.endsWith('.md')) {
+      const filePath = path.join(dir, file);
+      const fileContent = fs.readFileSync(filePath, 'utf8');
+      const { data, content } = parseFrontMatter(fileContent);
+      const slug = file.replace(/\.mdx?$/, '');
+      
+      posts.push({
+        slug,
+        title: data.title || 'Untitled',
+        date: data.date || '',
+        category: data.category || 'General',
+        description: data.description || '',
+        author: data.author || 'Plannorium Team',
+        image: data.image || '',
+        readTime: data.readTime || '3 min read',
+        content: convertMarkdownToHtml(content)
+      });
+    }
+  });
+  
+  return posts.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
+}
+
+export function getPostBySlug(slug: string): BlogPost | null {
+  const dir = getBlogDirectory();
+  const filePaths = [
+    path.join(dir, `${slug}.mdx`),
+    path.join(dir, `${slug}.md`)
+  ];
+  
+  let filePath = '';
+  for (const fp of filePaths) {
+    if (fs.existsSync(fp)) {
+      filePath = fp;
+      break;
+    }
+  }
+  
+  if (!filePath) return null;
+  
+  const fileContent = fs.readFileSync(filePath, 'utf8');
+  const { data, content } = parseFrontMatter(fileContent);
+  
+  return {
+    slug,
+    title: data.title || 'Untitled',
+    date: data.date || '',
+    category: data.category || 'General',
+    description: data.description || '',
+    author: data.author || 'Plannorium Team',
+    image: data.image || '',
+    readTime: data.readTime || '3 min read',
+    content: convertMarkdownToHtml(content)
+  };
+}

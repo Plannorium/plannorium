@@ -36,6 +36,7 @@ export default function PremiumFooter() {
     { name: t("footer.companyLinks.manifesto"), href: "/manifesto" },
     { name: t("footer.companyLinks.ecosystem"), href: "/ecosystem" },
     { name: t("footer.companyLinks.careers"), href: "/careers" },
+    { name: t("footer.companyLinks.blog"), href: "/blog" },
   ];
 
   return (

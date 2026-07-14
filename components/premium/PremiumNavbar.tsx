@@ -54,6 +54,7 @@ export default function PremiumNavbar() {
     { name: t("navigation.links.protocol"), href: "/#protocol" },
     { name: t("navigation.links.roadmap"), href: "/#journey" },
     { name: t("navigation.links.team"), href: "/#team" },
+    { name: t("navigation.links.blog") || "Blog", href: "/blog" },
   ];
 
   return (

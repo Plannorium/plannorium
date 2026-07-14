@@ -8,6 +8,7 @@ export const translations = {
         protocol: "Protocol",
         roadmap: "Roadmap",
         team: "Team",
+        blog: "Blogs"
       },
       cta: "View Products",
     },
@@ -153,7 +154,8 @@ export const translations = {
         vision: "Vision",
         manifesto: "Manifesto",
         ecosystem: "Ecosystem",
-        careers: "Careers"
+        careers: "Careers",
+        blog: "Blogs"
       },
       legalLinks: {
         privacy: "Privacy",
@@ -176,7 +178,7 @@ export const translations = {
       visionText: "Building the underlying protocol for modern enterprise excellence."
     },
     vision: {
-      backToEcosystem: "Back to Ecosystem",
+      backToEcosystem: "Home",
       tagline: "Our Vision",
       title: "Architecting the",
       titleAccent: "Operating System",
@@ -200,7 +202,7 @@ export const translations = {
       ]
     },
     manifesto: {
-      backToEcosystem: "Back to Ecosystem",
+      backToEcosystem: "Home",
       title: "The",
       titleAccent: "Manifesto.",
       quote: "We believe the digital tools of today are too static for the complexities of tomorrow.",
@@ -214,7 +216,7 @@ export const translations = {
       footerQuote: "We are building the silent engine that powers the ambitious."
     },
     compliance: {
-      backToEcosystem: "Back to Ecosystem",
+      backToEcosystem: "Home",
       tagline: "Regulatory Framework",
       title: "Trust by",
       titleAccent: "Design.",
@@ -255,7 +257,7 @@ export const translations = {
       footerEmail: "compliance@plannorium.com"
     },
     careers: {
-      backToEcosystem: "Back to Ecosystem",
+      backToEcosystem: "Home",
       tagline: "Join the Protocol",
       title: "Help us Build",
       titleAccent: "The Future.",
@@ -281,7 +283,7 @@ export const translations = {
       footerEmail: "team@plannorium.com"
     },
     security: {
-      backToEcosystem: "Back to Ecosystem",
+      backToEcosystem: "Home",
       tagline: "Security Protocol",
       title: "Fortress",
       titleAccent: "Orchestration.",
@@ -307,7 +309,7 @@ export const translations = {
       }
     },
     privacy: {
-      backToEcosystem: "Back to Ecosystem",
+      backToEcosystem: "Home",
       title: "Privacy",
       titleAccent: "Policy.",
       lastUpdated: "Last updated: February 26, 2026",
@@ -352,7 +354,7 @@ export const translations = {
       footer: "© 2026 Plannorium Operating Systems. Data Governance Unit."
     },
     terms: {
-      backToEcosystem: "Back to Ecosystem",
+      backToEcosystem: "Home",
       title: "Terms of",
       titleAccent: "Service.",
       effectiveDate: "Effective: February 26, 2026",
@@ -412,6 +414,22 @@ export const translations = {
         text: "Need more information on our legal framework?",
         button: "Contact Legal Team"
       }
+    },
+
+    blog: {
+      backToEcosystem: "Home",
+      title: "Blogs",
+      titleAccent: "Hub.",
+      description: "Deep dives into clinical safety, data compliance, and technical engineering inside the healthcare and commerce sectors.",
+      all: "All",
+      curenium: "Curenium",
+      aenex: "Aenex",
+      fabrin: "Fabrin",
+      sign: "Plannorium Sign",
+      id: "Plannorium ID",
+      readMore: "Read Article",
+      writtenBy: "By",
+      publishedOn: "Published on"
     },
 
     landing: {
@@ -559,7 +577,8 @@ export const translations = {
         products: "منتجاتنا",
         protocol: "بروتوكول",
         roadmap: "خارطة الطريق",
-        team: "الفريق"
+        team: "الفريق",
+        blog: "المدونات"
       },
       cta: "عرض المنتجات",
     },
@@ -700,7 +719,8 @@ export const translations = {
         vision: "الرؤية",
         manifesto: "البيان",
         ecosystem: "المنظومة",
-        careers: "الوظائف"
+        careers: "الوظائف",
+        blog: "المدونات"
       },
       legalLinks: {
         privacy: "الخصوصية",
@@ -723,7 +743,7 @@ export const translations = {
       visionText: "بناء البروتوكول الأساسي للتميز في المؤسسات الحديثة."
     },
     vision: {
-      backToEcosystem: "العودة إلى المنظومة",
+      backToEcosystem: "الرئيسية",
       tagline: "رؤيتنا",
       title: "هندسة",
       titleAccent: "نظام التشغيل",
@@ -747,8 +767,8 @@ export const translations = {
       ]
     },
     manifesto: {
-      backToEcosystem: "العودة إلى المنظومة",
-      title: "الـ",
+      backToEcosystem: "الرئيسية",
+      title: "البيان",
       titleAccent: "بيان.",
       quote: "نحن نؤمن بأن الأدوات الرقمية اليوم ثابتة للغاية بالنسبة لتعقيدات الغد.",
       text1: "تأسست بلانوريوم بناءً على إدراك بسيط: البرمجية ليست مجرد تعليمات، بل هي بنيتنا التحتية الجماعية الجديدة. عندما تكون هذه البنية التحتية مجزأة، تضيع الإمكانات البشرية في الفجوات بين علامات التبويب وجداول البيانات وقواعد البيانات.",
@@ -761,7 +781,7 @@ export const translations = {
       footerQuote: "نحن نبني المحرك الصامت الذي يدفع الطموحين."
     },
     compliance: {
-      backToEcosystem: "العودة إلى المنظومة",
+      backToEcosystem: "الرئيسية",
       tagline: "الإطار التنظيمي",
       title: "الثقة عبر",
       titleAccent: "التصميم.",
@@ -802,7 +822,7 @@ export const translations = {
       footerEmail: "compliance@plannorium.com"
     },
     careers: {
-      backToEcosystem: "العودة إلى المنظومة",
+      backToEcosystem: "الرئيسية",
       tagline: "انضم إلى البروتوكول",
       title: "ساهم في بناء",
       titleAccent: "المستقبل.",
@@ -828,7 +848,7 @@ export const translations = {
       footerEmail: "team@plannorium.com"
     },
     security: {
-      backToEcosystem: "العودة إلى المنظومة",
+      backToEcosystem: "الرئيسية",
       tagline: "بروتوكول الأمان",
       title: "تنسيق",
       titleAccent: "الحصن.",
@@ -846,7 +866,7 @@ export const translations = {
         logsTitle: "سجلات غير قابلة للتغيير",
         logsDesc: "يتم تسجيل كل إجراء إداري في دفتر حسابات غير قابل للتغيير، مما يضمن أن عمليات تدقيق الأمان صالحة دائماً ومقاومة للعبث.",
         permsTitle: "أذونات دقيقة",
-        permsDesc: "تضمن ميزة RBAC (التحكم في الوصول القائم على الأدوار) أن يرى الموظفون البيانات التي يحتاجونها فقط، وبالضبط عندما يحتاجون إليها."
+        permsDesc: "تضمن ميزة RBAC (الكم في الوصول القائم على الأدوار) أن يرى الموظفون البيانات التي يحتاجونها فقط، وبالضبط عندما يحتاجون إليها."
       },
       footer: {
         monitoring: "مراقبة أمنية حية",
@@ -854,8 +874,8 @@ export const translations = {
       }
     },
     privacy: {
-      backToEcosystem: "العودة إلى المنظومة",
-      title: "سياسة",
+      backToEcosystem: "الرئيسية",
+      title: "الخصوصية",
       titleAccent: "الخصوصية.",
       lastUpdated: "آخر تحديث: 26 فبراير 2026",
       introduction: {
@@ -899,7 +919,7 @@ export const translations = {
       footer: "© 2026 أنظمة تشغيل بلانوريوم. وحدة حوكمة البيانات."
     },
     terms: {
-      backToEcosystem: "العودة إلى المنظومة",
+      backToEcosystem: "الرئيسية",
       title: "شروط",
       titleAccent: "الخدمة.",
       effectiveDate: "تاريخ السريان: 26 فبراير 2026",
@@ -959,6 +979,22 @@ export const translations = {
         text: "هل تحتاج إلى مزيد من المعلومات حول إطارنا القانوني؟",
         button: "اتصل بالفريق القانوني"
       }
+    },
+
+    blog: {
+      backToEcosystem: "الرئيسية",
+      title: "مدونات",
+      titleAccent: "المعرفة.",
+      description: "تحليلات متعمقة حول السلامة السريرية، وامتثال البيانات، والهندسة التقنية في قطاعي الرعاية الصحية والتجارة.",
+      all: "الكل",
+      curenium: "كيورا",
+      aenex: "أينكس",
+      fabrin: "فابرين",
+      sign: "بلانوريوم ساين",
+      id: "بلانوريوم آي دي",
+      readMore: "اقرأ المقال",
+      writtenBy: "بواسطة",
+      publishedOn: "نُشر في"
     },
 
     landing: {
