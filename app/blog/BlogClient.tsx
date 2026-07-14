@@ -32,9 +32,7 @@ export default function BlogClient({ initialPosts }: BlogClientProps) {
   const filteredPosts = initialPosts.filter((post) => {
     const matchesCategory =
       selectedCategory === "All" ||
-      post.category.toLowerCase() === selectedCategory.toLowerCase() ||
-      (selectedCategory.toLowerCase() === "sign" &&
-        post.category.toLowerCase().includes("sign"));
+      post.category.toLowerCase().includes(selectedCategory.toLowerCase());
 
     const matchesSearch =
       realSearchQuery === "" ||
