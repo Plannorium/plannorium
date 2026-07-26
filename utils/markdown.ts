@@ -92,6 +92,42 @@ function convertMarkdownToHtml(md: string): string {
     '<a href="$2" class="text-brand hover:text-brand-light hover:underline transition-colors font-semibold">$1</a>',
   );
 
+  // Tables: | col1 | col2 | ...
+  html = html.replace(
+    /^\|(.+)\|\r?\n\|[-| :]+\|\r?\n((?:\|.+\|\r?\n?)*)/gm,
+    (_match, headerRow, bodyRows) => {
+      const headers: string[] = headerRow
+        .split("|")
+        .map((h: string) => h.trim())
+        .filter(Boolean);
+      const rows: string[][] = bodyRows
+        .trim()
+        .split("\n")
+        .filter((r: string) => r.trim())
+        .map((row: string) =>
+          row
+            .split("|")
+            .map((c: string) => c.trim())
+            .filter(Boolean),
+        );
+      let table =
+        '<div class="overflow-x-auto my-8"><table class="w-full text-sm border-collapse">\n<thead>\n<tr>';
+      headers.forEach((h) => {
+        table += `<th class="border border-white/10 bg-white/5 px-4 py-3 text-left font-bold text-white">${h}</th>`;
+      });
+      table += "</tr>\n</thead>\n<tbody>\n";
+      rows.forEach((row, ri) => {
+        table += `<tr class="${ri % 2 === 0 ? "bg-white/2" : "bg-transparent"}">`;
+        row.forEach((cell) => {
+          table += `<td class="border border-white/10 px-4 py-3 text-mercury/70">${cell}</td>`;
+        });
+        table += "</tr>\n";
+      });
+      table += "</tbody>\n</table></div>";
+      return table;
+    },
+  );
+
   // Lists (Unordered)
   let inList = false;
   const lines = html.split("\n");
