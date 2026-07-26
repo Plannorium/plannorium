@@ -128,30 +128,43 @@ function convertMarkdownToHtml(md: string): string {
     },
   );
 
-  // Lists (Unordered)
+  // Lists (Unordered & Ordered)
   let inList = false;
+  let listType = "";
   const lines = html.split("\n");
   const processedLines = lines.map((line) => {
     const trimmed = line.trim();
-    const listMatch = trimmed.match(/^[\-\*]\s+(.*)$/);
-    if (listMatch) {
-      let result = "";
-      if (!inList) {
-        result += '<ul class="list-disc pl-6 my-6 space-y-3 text-mercury/70">';
+    const ulMatch = trimmed.match(/^[\-\*]\s+(.*)$/);
+    const olMatch = trimmed.match(/^\d+\.\s+(.*)$/);
+    if (ulMatch || olMatch) {
+      const content = ulMatch ? ulMatch[1] : olMatch![1];
+      const tag = ulMatch ? "ul" : "ol";
+      const wrapperTag = ulMatch
+        ? '<ul class="list-disc pl-6 my-6 space-y-3 text-mercury/70">'
+        : '<ol class="list-decimal pl-6 my-6 space-y-3 text-mercury/70">';
+      if (!inList || listType !== tag) {
+        if (inList) {
+          const closeTag = listType === "ul" ? "</ul>" : "</ol>";
+          inList = false;
+          return closeTag + "\n" + wrapperTag + `<li class="leading-relaxed">${content}</li>`;
+        }
         inList = true;
+        listType = tag;
+        return wrapperTag + `<li class="leading-relaxed">${content}</li>`;
       }
-      result += `<li class="leading-relaxed">${listMatch[1]}</li>`;
-      return result;
+      return `<li class="leading-relaxed">${content}</li>`;
     } else {
       if (inList) {
         inList = false;
-        return "</ul>\n" + line;
+        const closeTag = listType === "ul" ? "</ul>" : "</ol>";
+        return closeTag + "\n" + line;
       }
       return line;
     }
   });
   if (inList) {
-    processedLines.push("</ul>");
+    const closeTag = listType === "ul" ? "</ul>" : "</ol>";
+    processedLines.push(closeTag);
   }
   html = processedLines.join("\n");
 
