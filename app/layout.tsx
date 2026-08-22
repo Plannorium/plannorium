@@ -23,25 +23,22 @@ export const metadata: Metadata = {
   authors: [{ name: "Plannorium", url: "https://plannorium.com" }],
   generator: "Next.js",
   keywords: [
-    "digital orchestration platform",
-    "enterprise orchestration layer",
-    "global SaaS ecosystem",
-    "clinical intelligence platform",
-    "smart production workflows",
+    "healthcare operations software",
+    "clinical workflow software",
+    "digital signature software",
+    "document collaboration software",
+    "fashion production software",
     "secure digital identity",
-    "unified enterprise protocol",
-    "orchestrated operating system",
-    "high-performance digital infrastructure",
-    "cognitive automation platform",
-    "Plannorium OS",
-    "modern enterprise solutions",
-    "منصة التنسيق الرقمي",
-    "طبقة التنسيق للمؤسسات",
-    "منظومة SaaS العالمية",
-    "منصة الذكاء السريري",
-    "سير العمل الذكي",
+    "connected business software",
+    "Curenium",
+    "Plannorium Sign",
+    "Aenex",
+    "Fabrin",
+    "Plannorium ID",
+    "برمجيات عمليات الرعاية الصحية",
+    "برمجيات التوقيع الرقمي",
+    "برمجيات تعاون المستندات",
     "الهوية الرقمية الآمنة",
-    "بروتوكول المؤسسات الموحد",
   ],
   referrer: "origin-when-cross-origin",
   creator: "Plannorium",
@@ -113,6 +110,7 @@ export default function RootLayout({
         <link rel="apple-touch-icon" href="/logo.png" />
         <link rel="icon" type="image/png" sizes="32x32" href="/logo.png" />
         <link rel="icon" type="image/png" sizes="16x16" href="/logo.png" />
+        <link rel="describedby" href="/llms.txt" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{

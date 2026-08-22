@@ -5,7 +5,7 @@ export const translations = {
       links: {
         philosophy: "Philosophy",
         products: "Products",
-        protocol: "Protocol",
+        protocol: "How It Connects",
         roadmap: "Roadmap",
         team: "Team",
         blog: "Blogs"
@@ -14,12 +14,11 @@ export const translations = {
     },
 
     hero: {
-      headline: "ORCHESTRATING",
-      headlineAccent: "THE FUTURE.",
-      subtext: "The premier digital orchestration platform for global enterprises. A unified ecosystem of clinical intelligence, smart workflows, and secure digital identities.",
+      headline: "TOOLS THAT WORK",
+      headlineAccent: "TOGETHER.",
+      subtext: "One connected place to run healthcare, commerce, documents, and identity across teams and borders.",
       ctaExplore: "Explore Ecosystem",
-      ctaShowcase: "View Canvases",
-      ecosystem: "Ecosystem Live Globally"
+      ctaShowcase: "See Our Roadmap"
     },
 
 
@@ -35,13 +34,13 @@ export const translations = {
         {
           title: "Fabrin",
           subtitle:
-            "An intelligent fashion-tech platform connecting brands, vendors, and tailors through real-time collaboration and smart production workflows.",
+            "A fashion operations platform connecting brands, vendors, and tailors through real-time collaboration and practical production workflows.",
           cta: "Try Fabrin Free",
         },
         {
           title: "Curenium",
           subtitle:
-            "A unified healthcare operations platform enabling faster, safer, and more coordinated care through real-time communication and AI-driven insights.",
+            "A unified healthcare operations platform for faster, safer, and more coordinated care through real-time communication and clear operational insight.",
           cta: "Explore Curenium",
         },
       ],
@@ -61,14 +60,15 @@ export const translations = {
     },
     roadmap: {
       tagline: "The Roadmap",
-      title: "Pioneering The",
-      titleAccent: "Next Frontier.",
-      description: "Our strategic journey towards redefining digital orchestration across clinical and enterprise domains.",
+      title: "What Comes",
+      titleAccent: "Next.",
+      description: "What we have built, what is in progress, and what comes next.",
       items: [
-        "2025 — Plannorium established.",
-        "July 2026 — Plannorium Sign and Aenex to be launched to the public.",
-        "August 2026 — Curenium to be launched to the public.",
-        "Beyond — Expanding our suite of SaaS products to orchestrate a connected future.",
+        "2025: Plannorium established.",
+        "September 2026: Plannorium Sign launches publicly.",
+        "September 2026: Curenium pilot starts.",
+        "Early November 2026: Aenex launches publicly.",
+        "Beyond: More connected tools for healthcare and business operations.",
       ],
       phase: "Phase",
       completed: "Completed",
@@ -80,8 +80,8 @@ export const translations = {
 
     team: {
       title: "Our Leadership",
-      titleAccent: "The Protocol.",
-      headline: "The Minds Behind",
+      titleAccent: "The Team.",
+      headline: "Meet",
       tagline: "Leadership",
       leadership: [
         { 
@@ -118,7 +118,7 @@ export const translations = {
       title: "What Our Users Say",
       items: [
         {
-          quote: "Fabrin changed how I prototype—faster and more eco-friendly!",
+          quote: "Fabrin changed how I prototype. It is faster and more eco-friendly!",
           author: "Creative Designer",
         },
         {
@@ -134,7 +134,7 @@ export const translations = {
     },
     footer: {
       brand: "Plannorium",
-      tagline: "Engineering the digital orchestration layer for the world's most ambitious enterprises.",
+      tagline: "Connected software for healthcare and business teams working across borders.",
       linksTitle: "Links",
       contactTitle: "Connect",
       email: "support@plannorium.com",
@@ -166,54 +166,54 @@ export const translations = {
     },
 
     ecosystem: {
-      title: "The Digital",
-      titleAccent: "Orchestration Layer.",
-      tagline: "Product Ecosystem",
-      description: "A synchronized suite of intelligence tools designed to dissolve complexity and power progress globally.",
-      incomingModules: "Incoming Modules",
-      incomingModulesDesc: "Additional flagship modules are currently under development to further expand the Plannorium ecosystem.",
+      title: "Connected",
+      titleAccent: "Products.",
+      tagline: "Product Suite",
+      description: "Five products that share data and identity, so teams can move between tasks without starting over.",
+      incomingModules: "What Comes Next",
+      incomingModulesDesc: "We are developing more tools where they solve a clear customer need.",
 
       backToHome: "Return Home",
       visionTitle: "The Vision",
-      visionText: "Building the underlying protocol for modern enterprise excellence."
+      visionText: "Building software that works well together."
     },
     vision: {
       backToEcosystem: "Home",
       tagline: "Our Vision",
-      title: "Architecting the",
-      titleAccent: "Operating System",
-      titleSuffix: "of the Future.",
-      description: "Plannorium is not just a software suite; it is a fundamental reconfiguration of how business, health, and identity interact in a digital-first world.",
+      title: "Building",
+      titleAccent: "Connected Tools",
+      titleSuffix: "for Real Work.",
+      description: "Plannorium brings healthcare, commerce, documents, and identity into one product family that works together.",
       northStar: {
-        title: "The North Star",
-        text1: "Our mission is to consolidate the fragmented digital landscape into a unified, high-performance global orchestration layer.",
-        text2: "We believe that by building tools that talk to each other—from health records to supply chains—we can unlock unprecedented levels of human and economic potential."
+        title: "Our Direction",
+        text1: "Our goal is to reduce the number of disconnected systems that teams rely on every day.",
+        text2: "When tools share identity and information, people spend less time moving data around and more time doing useful work."
       },
       pillars: [
-        { title: "Regional Sovereignty", desc: "Building infrastructure that respects local data territory while enabling global scale." },
-        { title: "Cognitive Automation", desc: "Moving beyond static tools to AI-driven systems that anticipate enterprise needs." },
-        { title: "Identity First", desc: "Returning data ownership to the individual through a secure, unified Plannorium ID." }
+        { title: "Data Where It Belongs", desc: "Infrastructure should respect local data requirements without limiting how organizations grow." },
+        { title: "Useful Automation", desc: "Automation should remove repetitive steps and leave important decisions with people." },
+        { title: "User-Controlled Identity", desc: "A secure Plannorium ID gives each person consistent control over access to their data." }
       ],
       roadmapTitle: "2030 Roadmap",
       milestones: [
-        { year: "2026", goal: "Ecosystem Alpha: Curenium, Fabrin, Aenex, and Plannorium Sign unified under Plannorium OS." },
-        { year: "2028", goal: "Global Protocol: The standard for secure clinical and commercial exchange." },
-        { year: "2030", goal: "Cognitive Autonomy: Self-healing digital infrastructure for the smart-city era." }
+        { year: "2026", goal: "Connect Curenium, Fabrin, Aenex, and Plannorium Sign through shared identity and data." },
+        { year: "2028", goal: "Support secure clinical and commercial exchange across more markets." },
+        { year: "2030", goal: "Give organizations a dependable set of connected tools for everyday operations." }
       ]
     },
     manifesto: {
       backToEcosystem: "Home",
       title: "The",
       titleAccent: "Manifesto.",
-      quote: "We believe the digital tools of today are too static for the complexities of tomorrow.",
-      text1: "Plannorium was founded on a simple realization: code is not just instructions, it is our new collective infrastructure. When that infrastructure is fragmented, human potential is lost in the gaps between tabs, spreadsheets, and databases.",
-      text2: "Our manifesto is a commitment to liquid orchestration. We don't build software that waits for your input; we build protocols that anticipate your intent.",
+      quote: "Software should reduce the work around the work.",
+      text1: "Plannorium started with a practical problem: teams lose time when important information is spread across tabs, spreadsheets, and systems that do not communicate.",
+      text2: "We build focused products that share the right context, keep people in control, and make routine work easier to complete.",
       values: [
-        { title: "Simplicity is Depth", desc: "A premium interface is not about what we add, but what we have the courage to remove." },
-        { title: "Immutable Trust", desc: "Privacy is not a feature; it is the fundamental physics of the Plannorium OS." },
-        { title: "Kinetic Flow", desc: "Systems should move at the speed of thought. Zero friction, total intent." }
+        { title: "Clear by Default", desc: "A good interface makes the next action obvious and removes anything that gets in the way." },
+        { title: "Privacy Built In", desc: "Every product should protect sensitive information from the start." },
+        { title: "Work That Flows", desc: "People should be able to move between tasks without re-entering the same information." }
       ],
-      footerQuote: "We are building the silent engine that powers the ambitious."
+      footerQuote: "Build useful tools. Make them work together."
     },
     compliance: {
       backToEcosystem: "Home",
@@ -226,7 +226,7 @@ export const translations = {
         {
           title: "Primary Jurisdiction",
           org: "GDPR, United Kingdom",
-          desc: "Our core data governance is rooted in the United Kingdom, strictly adhering to the UK GDPR framework for all primary account orchestration.",
+          desc: "Our core data governance is rooted in the United Kingdom and follows the UK GDPR framework for primary account services.",
           status: "Registered"
         },
         {
@@ -258,48 +258,48 @@ export const translations = {
     },
     careers: {
       backToEcosystem: "Home",
-      tagline: "Join the Protocol",
-      title: "Help us Build",
-      titleAccent: "The Future.",
-      description: "Plannorium is looking for the most ambitious engineers, designers, and operators across the continent.",
+      tagline: "Work at Plannorium",
+      title: "Build Useful",
+      titleAccent: "Products With Us.",
+      description: "We are looking for thoughtful engineers, designers, and operators who care about solving real problems well.",
       culture: {
         brain: {
           title: "First-Principles Thinking",
           text: "We don't solve problems by looking at what others did. We break them down to their basic truths and rebuild from there."
         },
         rocket: {
-          title: "Radical Autonomy",
-          text: "At Plannorium, talent is the only hierarchy. We give our team the tools, the trust, and the space to innovate at the edge."
+          title: "Ownership With Support",
+          text: "People have room to make decisions, clear responsibilities, and support when they need it."
         }
       },
       pipeline: {
-        tagline: "Talent Pipeline",
+        tagline: "Future Openings",
         title: "Role Openings",
         titleAccent: "Coming Soon",
-        description: "We are currently scaling our core infrastructure layers. While we don't have active public roles today, we are always watching for exceptional talent.",
-        cta: "Join the next cohort."
+        description: "We do not have public openings today, but we are happy to hear from people whose work fits what we are building.",
+        cta: "Send us your work and a short introduction."
       },
-      footerText: "Can't wait? Send your portfolio to:",
+      footerText: "Send your portfolio to:",
       footerEmail: "team@plannorium.com"
     },
     security: {
       backToEcosystem: "Home",
-      tagline: "Security Protocol",
-      title: "Fortress",
-      titleAccent: "Orchestration.",
-      description: "Every byte of data in the Plannorium ecosystem is protected by military-grade encryption and adaptive security logic.",
+      tagline: "Security",
+      title: "Protection",
+      titleAccent: "at Every Layer.",
+      description: "Plannorium uses encryption, access controls, audit records, and monitoring to protect data across its products.",
       features: [
-        { title: "AES-256 Encryption", desc: "Data at rest and in transit is protected by the highest standard of cryptographic protocols." },
+        { title: "AES-256 Encryption", desc: "Sensitive data is encrypted at rest, with secure transport protection while it moves between systems." },
         { title: "Biometric Binding", desc: "Multi-factor authentication is integrated directly into document signing and clinical access." },
         { title: "Zero Knowledge", desc: "We design our systems so that sensitive data is only accessible to authorized end-users." },
-        { title: "Intrusion Detection", desc: "AI-driven anomaly detection monitors the ecosystem 24/7 for suspicious activity." },
-        { title: "Resilient Hosting", desc: "Redundant server architecture across multiple territories ensures 99.99% availability." },
+        { title: "Intrusion Detection", desc: "Automated monitoring flags suspicious activity for review and response." },
+        { title: "Resilient Hosting", desc: "Redundant infrastructure helps services remain available when individual systems fail." },
         { title: "TLS 1.3 Protocol", desc: "All communications are forced through the latest, most secure transport layer protocols." }
       ],
       infrastructure: {
         title: "Hardened Infrastructure",
-        logsTitle: "Immutable Logs",
-        logsDesc: "Every administrative action is logged in an immutable ledger, ensuring that security audits are always valid and tamper-proof.",
+        logsTitle: "Audit Logs",
+        logsDesc: "Administrative actions are recorded to support security review and incident investigation.",
         permsTitle: "Granular Permissions",
         permsDesc: "RBAC (Role-Based Access Control) ensures that staff only see the data they need, precisely when they need it."
       },
@@ -329,11 +329,11 @@ export const translations = {
       },
       whyCollect: {
         title: "Why We Collect Data",
-        text: "We use the information we collect from all our services for high-orchestration purposes:",
+        text: "We use the information we collect from our services for the purposes described below:",
         items: [
           { title: "Service Delivery", desc: "Processing records and project files." },
           { title: "Improvement", desc: "Troubleshooting and performance optimization." },
-          { title: "Innovation", desc: "Developing new AI-driven capabilities." },
+          { title: "Product Development", desc: "Developing and improving product capabilities." },
           { title: "Security", desc: "2FA and anomaly detection protocols." }
         ]
       },
@@ -363,16 +363,16 @@ export const translations = {
         text1: "We know it’s tempting to skip these Terms of Service, but it’s important to establish what you can expect from us as you use Plannorium services, and what we expect from you.",
         text2: "These terms reflect the way Plannorium’s business works, the laws that apply to our company, and certain things we’ve always believed to be true.",
         commitmentTitle: "Our Commitment",
-        commitmentDesc: "Describes how we provide and develop our orchestration services (Curenium, Fabrin, etc.).",
+        commitmentDesc: "Describes how we provide and develop Plannorium services, including Curenium and Fabrin.",
         responsibilityTitle: "Your Responsibility",
         responsibilityDesc: "Establishes certain rules for using our services, ensuring a safe environment for all parties."
       },
       commitment: {
         title: "Our Commitment",
         reliabilityTitle: "Service Reliability",
-        reliabilityDesc: "We commit to maintaining the high-orchestration integrity of the Plannorium OS. This includes regular updates to Curenium’s clinical logic and Fabrin’s commerce protocols to ensure they meet evolving industry standards.",
+        reliabilityDesc: "We work to maintain the reliability and integrity of Plannorium services. This includes regular updates to Curenium’s clinical workflows and Fabrin’s commerce workflows as industry standards evolve.",
         innovationTitle: "Innovation & Continuity",
-        innovationDesc: "Plannorium continuously develops new capabilities (such as AI-driven diagnostics and supply-chain automation) and will notify you of significant changes to existing services."
+        innovationDesc: "Plannorium continues to develop capabilities such as clinical workflow support and supply-chain automation, and will notify you of significant changes to existing services."
       },
       responsibility: {
         title: "Your Responsibility",
@@ -380,7 +380,7 @@ export const translations = {
         rules: [
           "Maintain the security of your Plannorium ID and 2FA credentials.",
           "Ensure all patient data uploaded to Curenium is accurate and lawful.",
-          "Refrain from attempting to reverse-engineer or disrupt the orchestration protocols.",
+          "Refrain from attempting to reverse-engineer or disrupt the platform or its services.",
           "Comply with local digital laws in your respective territory."
         ]
       },
@@ -389,7 +389,7 @@ export const translations = {
         text1: "Plannorium services are provided by, and you’re contracting with:",
         company: "Plannorium Operating Systems",
         jurisdiction: "Primary Jurisdiction: United Kingdom.",
-        text2: "While our principal legal base is in the United Kingdom, Plannorium operates as a distributed orchestration layer globally, with priority focus on the MEA and MENA regions. We strictly respect and comply with local business laws, data sovereignty requirements, and regulations of every territory where our services are deployed.",
+        text2: "While our principal legal base is in the United Kingdom, Plannorium serves customers across markets, with an initial focus on the MEA and MENA regions. We respect applicable local business laws, data sovereignty requirements, and regulations in each territory where our services are offered.",
         address: "London, United Kingdom",
         reg: "Registration: UK-PLN-OS-2026",
         globalReach: "Global Reach"
@@ -447,9 +447,9 @@ export const translations = {
       },
       aenex: {
         workspaceTitle: "Structured Workspace",
-        workspaceDesc: "Orchestrate documents, tables, and workflows in real-time.",
+        workspaceDesc: "Organize documents, tables, and workflows in real time.",
         canvasTitle: "Document Canvas",
-        canvasDesc: "Write with rich markdown, nested pages, and AI context.",
+        canvasDesc: "Write with rich markdown, nested pages, and shared workspace context.",
         editorPlaceholder: "Type '/' for commands..."
       },
       dashboardCanvas: {
@@ -471,12 +471,12 @@ export const translations = {
         liveFeedback: "Live Feedback"
       },
       howItWorks: {
-        step1: "Real-time Orchestration",
+        step1: "Real-time Coordination",
         step1Desc: "Coordinate complex operations with split-second precision across your entire clinical facility.",
         step2: "Visual Logic",
         step2Desc: "Our intuitive drag-and-drop interfaces turn complex data into manageable, visual workflows.",
         step3: "Automated Resourcing",
-        step3Desc: "AI-driven insights automatically predict and allocate resources before bottlenecks occur.",
+        step3Desc: "Live operational data helps teams allocate resources before bottlenecks occur.",
         bedDemo: {
           title: "Resource Roster",
           ward: "Clinical Ward A",
@@ -487,18 +487,18 @@ export const translations = {
         },
         aiAssistant: {
           title: "Cura",
-          suggestion: "Risk Detected: Pattern suggests early onset sepsis in Ward B.",
-          action: "Draft Prescription",
-          referral: "Specialist Referral Required",
-          status: "Analyzing Live Vitals...",
-          prescriptions: "Digital Rx Pending"
+          suggestion: "Review needed: Ward B vitals match a pattern associated with early sepsis.",
+          action: "Review Care Plan",
+          referral: "Request Specialist Review",
+          status: "Reviewing Live Vitals...",
+          prescriptions: "Medication Review Pending"
         }
       },
       identity: {
         portableTitle: "Portable Identity",
         portableDesc: "Your secure credentials travel with you across all Plannorium ecosystem products.",
-        securityTitle: "Military Grade",
-        securityDesc: "Protected by end-to-end encryption and multi-factor biometric authentication."
+        securityTitle: "Strong Protection",
+        securityDesc: "Protected with end-to-end encryption and multi-factor biometric authentication."
       },
       fabrin: {
         title: "Commerce Ecosystem",
@@ -512,6 +512,7 @@ export const translations = {
         crmStatus: "CRM Status",
         crmCycles: "Cycles",
         partiesLinked: "Parties Linked",
+        activityStatus: "Recent Activity",
         circles: {
           brand: "Brand Owner",
           production: "Production",
@@ -524,46 +525,46 @@ export const translations = {
         tagline: "Our Philosophy",
         line1: "Legacy systems are",
         line1Accent: "FRAGMENTED.",
-        line2: "The MENA enterprise deserves",
-        line2Accent: "ORCHESTRATION.",
+        line2: "Growing organizations deserve",
+        line2Accent: "CONNECTED SYSTEMS.",
         line3: "We build the digital instruments",
         line3Accent: "THAT POWER PROGRESS.",
-        subtext: "In a region defined by rapid transformation, we provide the underlying protocol for digital excellence. Beyond software, we engineer certainty."
+        subtext: "We build practical software that helps teams share information, make decisions, and keep work moving."
       },
       protocol: {
-        tagline: "Ecosystem Protocol",
-        title: "Orchestrated",
-        titleAccent: "Workflows.",
+        tagline: "How It Connects",
+        title: "One Connected",
+        titleAccent: "Workflow.",
         items: [
           {
-            title: "Clinical Intelligence",
+            title: "Clinical Operations",
             product: "Curenium",
-            desc: "Data captured at the point of care becomes the fuel for enterprise-wide clinical orchestration.",
+            desc: "Care teams can capture information once and use it across day-to-day clinical operations.",
             feature: "Automated EHR Sync"
           },
           {
-            title: "Transactional Trust",
+            title: "Digital Signing",
             product: "Plannorium Sign",
-            desc: "Contracts are executed with cryptographic precision, ensuring total compliance and regional validity.",
+            desc: "Teams can verify signers, execute contracts, and keep a clear record of every step.",
             feature: "Biometric Signing"
           },
           {
-            title: "Spatial Knowledge",
+            title: "Shared Knowledge",
             product: "Aenex",
-            desc: "A unified canvas designed to orchestrate documents, notes, and team knowledge beyond traditional boundaries.",
+            desc: "Documents, notes, tables, and team knowledge live together in one structured workspace.",
             feature: "Structured Workspace"
           },
           {
             title: "Unified Identity",
             product: "Plannorium ID",
-            desc: "A single, immutable source of truth for all users across the entire Plannorium ecosystem.",
-            feature: "SSO Protocol"
+            desc: "One secure identity gives users consistent access across the Plannorium product suite.",
+            feature: "Single Sign-On"
           },
           {
-            title: "Strategic Flow",
+            title: "Production Flow",
             product: "Fabrin",
-            desc: "Operational bottlenecks are dissolved through smart task automation and adaptive Kanban structures.",
-            feature: "Orchestration Engine"
+            desc: "Shared tasks and adaptable boards help teams spot delays and keep production moving.",
+            feature: "Shared Work Queue"
           }
         ]
       }
@@ -575,7 +576,7 @@ export const translations = {
       links: {
         philosophy: "فلسفتنا",
         products: "منتجاتنا",
-        protocol: "بروتوكول",
+        protocol: "كيف تترابط",
         roadmap: "خارطة الطريق",
         team: "الفريق",
         blog: "المدونات"
@@ -584,12 +585,11 @@ export const translations = {
     },
 
     hero: {
-      headline: "تنسيق",
-      headlineAccent: "المستقبل.",
-      subtext: "المنصة الرائدة للتنسيق الرقمي للمؤسسات العالمية. منظومة موحدة للذكاء السريري، وسير العمل الذكي، والهويات الرقمية الآمنة.",
+      headline: "أدوات تعمل",
+      headlineAccent: "معاً.",
+      subtext: "مكان مترابط واحد لإدارة الرعاية الصحية والتجارة والمستندات والهوية عبر الفرق والحدود.",
       ctaExplore: "استكشاف المنظومة",
-      ctaShowcase: "عرض النماذج",
-      ecosystem: "المنظومة نشطة عالمياً"
+      ctaShowcase: "عرض خارطة الطريق"
     },
 
     products: {
@@ -604,13 +604,13 @@ export const translations = {
         {
           title: "فابرين",
           subtitle:
-            "منصة ذكية لتكنولوجيا الموضة تربط العلامات التجارية، البائعين، والخياطين من خلال التعاون في الوقت الفعلي وسير العمل الإنتاجي الذكي.",
+            "منصة لعمليات الأزياء تربط العلامات التجارية والبائعين والخياطين من خلال التعاون الفوري وسير عمل إنتاجي عملي.",
           cta: "جرب فابرين مجاناً",
         },
         {
           title: "كورينيوم",
           subtitle:
-            "منصة موحدة لعمليات الرعاية الصحية تمكن من رعاية أسرع وأكثر أماناً وتنسيقاً من خلال التواصل في الوقت الفعلي ورؤى مدعومة بالذكاء الاصطناعي.",
+            "منصة موحدة لعمليات الرعاية الصحية تدعم رعاية أسرع وأكثر أماناً وتنسيقاً من خلال التواصل الفوري ورؤية تشغيلية واضحة.",
           cta: "استكشف كورينيوم",
         },
       ],
@@ -630,14 +630,15 @@ export const translations = {
     },
     roadmap: {
       tagline: "خارطة الطريق",
-      title: "ريادة",
-      titleAccent: "الحدود التالية.",
-      description: "رحلتنا الاستراتيجية نحو إعادة تعريف التنسيق الرقمي عبر المجالات السريرية والمؤسسية.",
+      title: "ما يأتي",
+      titleAccent: "بعد ذلك.",
+      description: "ما أنجزناه، وما نعمل عليه الآن، وما يأتي بعد ذلك.",
       items: [
-        "2025 — تأسيس بلانوريوم.",
-        "يوليو 2026 — إطلاق Plannorium Sign وأينكس للجمهور.",
-        "أغسطس 2026 — إطلاق كورينيوم للجمهور.",
-        "المستقبل — توسيع مجموعة منتجات SaaS لتنسيق مستقبل متصل.",
+        "2025: تأسيس بلانوريوم.",
+        "سبتمبر 2026: إطلاق Plannorium Sign للجمهور.",
+        "سبتمبر 2026: بدء البرنامج التجريبي لكورينيوم.",
+        "أوائل نوفمبر 2026: إطلاق أينكس للجمهور.",
+        "المستقبل: أدوات أكثر ترابطاً لعمليات الرعاية الصحية والأعمال.",
       ],
 
       phase: "مرحلة",
@@ -649,8 +650,8 @@ export const translations = {
     },
     team: {
       title: "القيادة",
-      titleAccent: "البروتوكول.",
-      headline: "العقول التي تقف خلف",
+      titleAccent: "الفريق.",
+      headline: "تعرف على",
       tagline: "القيادة",
       leadership: [
         { 
@@ -687,7 +688,7 @@ export const translations = {
       title: "ماذا يقول مستخدمونا",
       items: [
         {
-          quote: "غير فابرين طريقة نمذجتي—أسرع وأكثر صداقة للبيئة!",
+          quote: "غير فابرين طريقة نمذجتي. أصبح العمل أسرع وأكثر صداقة للبيئة!",
           author: "مصمم إبداعي",
         },
         {
@@ -699,7 +700,7 @@ export const translations = {
     },
     footer: {
       brand: "بلانوريوم",
-      tagline: "هندسة طبقة التنسيق الرقمي للمؤسسات الأكثر طموحاً في العالم.",
+      tagline: "برمجيات مترابطة لفرق الرعاية الصحية والأعمال التي تعمل عبر الحدود.",
       linksTitle: "روابط",
       contactTitle: "اتصل بنا",
       email: "support@plannorium.com",
@@ -731,54 +732,54 @@ export const translations = {
     },
 
     ecosystem: {
-      title: "طبقة",
-      titleAccent: "التنسيق الرقمي.",
-      tagline: "منظومة المنتجات",
-      description: "مجموعة متزامنة من أدوات الذكاء المصممة لتبسيط التعقيد ودفع التقدم عالمياً.",
-      incomingModules: "الوحدات القادمة",
-      incomingModulesDesc: "يتم حالياً تطوير وحدات رائدة إضافية لتوسيع منظومة بلانوريوم بشكل أكبر.",
+      title: "منتجات",
+      titleAccent: "مترابطة.",
+      tagline: "مجموعة المنتجات",
+      description: "خمسة منتجات تشترك في البيانات والهوية، لتنتقل الفرق بين المهام دون البدء من جديد.",
+      incomingModules: "ما يأتي لاحقاً",
+      incomingModulesDesc: "نطور أدوات إضافية عندما تلبي حاجة واضحة لدى العملاء.",
 
       backToHome: "العودة للرئيسية",
       visionTitle: "الرؤية",
-      visionText: "بناء البروتوكول الأساسي للتميز في المؤسسات الحديثة."
+      visionText: "بناء برمجيات تعمل جيداً معاً."
     },
     vision: {
       backToEcosystem: "الرئيسية",
       tagline: "رؤيتنا",
-      title: "هندسة",
-      titleAccent: "نظام التشغيل",
-      titleSuffix: "للمستقبل.",
-      description: "بلانوريوم ليست مجرد مجموعة برمجيات؛ إنها إعادة تشكيل أساسية لكيفية تفاعل الأعمال والصحة والهوية في عالم رقمي أولاً.",
+      title: "نبني",
+      titleAccent: "أدوات مترابطة",
+      titleSuffix: "للعمل الحقيقي.",
+      description: "تجمع بلانوريوم الرعاية الصحية والتجارة والمستندات والهوية في عائلة واحدة من المنتجات المترابطة.",
       northStar: {
-        title: "نجم الشمال",
-        text1: "مهمتنا هي توحيد المشهد الرقمي المجزأ في طبقة تنسيق موحدة وعالية الأداء على مستوى العالم.",
-        text2: "نحن نؤمن بأننا من خلال بناء أدوات تتواصل مع بعضها البعض - من السجلات الصحية إلى سلاسل التوريد - يمكننا إطلاق مستويات غير مسبوقة من الإمكانات البشرية والاقتصادية."
+        title: "اتجاهنا",
+        text1: "هدفنا هو تقليل عدد الأنظمة المنفصلة التي تعتمد عليها الفرق كل يوم.",
+        text2: "عندما تشترك الأدوات في الهوية والمعلومات، يقضي الناس وقتاً أقل في نقل البيانات ووقتاً أطول في العمل المفيد."
       },
       pillars: [
-        { title: "السيادة الإقليمية", desc: "بناء بنية تحتية تحترم إقليمية البيانات المحلية مع تمكين التوسع العالمي." },
-        { title: "الأتمتة المعرفية", desc: "الانتقال من الأدوات الثابتة إلى أنظمة مدعومة بالذكاء الاصطناعي تستبق احتياجات المؤسسة." },
-        { title: "الهوية أولاً", desc: "إعادة ملكية البيانات للفرد من خلال هوية بلانوريوم الموحدة والآمنة." }
+        { title: "البيانات في مكانها الصحيح", desc: "يجب أن تحترم البنية التحتية متطلبات البيانات المحلية دون تقييد نمو المؤسسات." },
+        { title: "أتمتة مفيدة", desc: "يجب أن تزيل الأتمتة الخطوات المتكررة وتترك القرارات المهمة للناس." },
+        { title: "هوية يتحكم بها المستخدم", desc: "تمنح هوية بلانوريوم الآمنة كل شخص تحكماً ثابتاً في الوصول إلى بياناته." }
       ],
       roadmapTitle: "خارطة طريق 2030",
       milestones: [
-        { year: "2026", goal: "ألفا المنظومة: توحيد كورينيوم وفابرين وأينكس وPlannorium Sign تحت نظام تشغيل بلانوريوم." },
-        { year: "2028", goal: "بروتوكول على مستوى المنطقة: المعيار للتبادل السريري والتجاري الآمن." },
-        { year: "2030", goal: "الاستقلالية المعرفية: بنية تحتية رقمية ذاتية الإصلاح لعصر المدن الذكية." }
+        { year: "2026", goal: "ربط كورينيوم وفابرين وأينكس وPlannorium Sign عبر هوية وبيانات مشتركة." },
+        { year: "2028", goal: "دعم التبادل السريري والتجاري الآمن في أسواق أكثر." },
+        { year: "2030", goal: "توفير مجموعة موثوقة من الأدوات المترابطة للعمليات اليومية." }
       ]
     },
     manifesto: {
       backToEcosystem: "الرئيسية",
       title: "البيان",
       titleAccent: "بيان.",
-      quote: "نحن نؤمن بأن الأدوات الرقمية اليوم ثابتة للغاية بالنسبة لتعقيدات الغد.",
-      text1: "تأسست بلانوريوم بناءً على إدراك بسيط: البرمجية ليست مجرد تعليمات، بل هي بنيتنا التحتية الجماعية الجديدة. عندما تكون هذه البنية التحتية مجزأة، تضيع الإمكانات البشرية في الفجوات بين علامات التبويب وجداول البيانات وقواعد البيانات.",
-      text2: "بياننا هو التزام بالتنسيق السائل. نحن لا نبني برمجيات تنتظر مدخلاتك؛ نحن نبني بروتوكولات تستبق نواياك.",
+      quote: "يجب أن تقلل البرمجيات العمل المحيط بالعمل الأساسي.",
+      text1: "بدأت بلانوريوم من مشكلة عملية: تضيع الفرق وقتها عندما تتوزع المعلومات المهمة بين علامات التبويب والجداول والأنظمة التي لا تتواصل.",
+      text2: "نبني منتجات مركزة تشترك في السياق المناسب، وتبقي الناس مسيطرين، وتجعل العمل اليومي أسهل.",
       values: [
-        { title: "البساطة هي العمق", desc: "الواجهة الممتازة لا تتعلق بما نضيفه، بل بما نملك الشجاعة لإزالته." },
-        { title: "ثقة غير قابلة للتغيير", desc: "الخصوصية ليست ميزة؛ إنها الفيزياء الأساسية لنظام تشغيل بلانوريوم." },
-        { title: "التدفق الحركي", desc: "يجب أن تتحرك الأنظمة بسرعة الفكر. صفر احتكاك، نية كاملة." }
+        { title: "الوضوح أولاً", desc: "توضح الواجهة الجيدة الخطوة التالية وتزيل ما يعطل العمل." },
+        { title: "الخصوصية من البداية", desc: "يجب أن يحمي كل منتج المعلومات الحساسة منذ البداية." },
+        { title: "عمل يتدفق بسلاسة", desc: "يجب أن ينتقل الناس بين المهام دون إعادة إدخال المعلومات نفسها." }
       ],
-      footerQuote: "نحن نبني المحرك الصامت الذي يدفع الطموحين."
+      footerQuote: "نبني أدوات مفيدة ونجعلها تعمل معاً."
     },
     compliance: {
       backToEcosystem: "الرئيسية",
@@ -823,48 +824,48 @@ export const translations = {
     },
     careers: {
       backToEcosystem: "الرئيسية",
-      tagline: "انضم إلى البروتوكول",
-      title: "ساهم في بناء",
-      titleAccent: "المستقبل.",
-      description: "تبحث بلانوريوم عن المهندسين والمصممين والمشغلين الأكثر طموحاً في القارة.",
+      tagline: "العمل في بلانوريوم",
+      title: "ابنِ معنا",
+      titleAccent: "منتجات مفيدة.",
+      description: "نبحث عن مهندسين ومصممين ومشغلين يهتمون بحل المشكلات الحقيقية بإتقان.",
       culture: {
         brain: {
           title: "التفكير بالمبادئ الأولى",
           text: "نحن لا نحل المشكلات من خلال النظر فيما فعله الآخرون. نحن نفككها إلى حقائقها الأساسية ونعيد البناء من هناك."
         },
         rocket: {
-          title: "الاستقلالية الجذرية",
-          text: "في بلانوريوم، الموهبة هي التسلسل الهرمي الوحيد. نحن نمنح فريقنا الأدوات والثقة والمساحة للابتكار في الطليعة."
+          title: "مسؤولية مع دعم",
+          text: "يملك كل شخص مساحة لاتخاذ القرار ومسؤوليات واضحة ودعماً عند الحاجة."
         }
       },
       pipeline: {
-        tagline: "خط المواهب",
+        tagline: "فرص مستقبلية",
         title: "فرص العمل",
         titleAccent: "قريباً",
-        description: "نقوم حالياً بتوسيع طبقات البنية التحتية الأساسية لدينا. بينما لا نملك أدواراً عامة نشطة اليوم، فنحن نبحث دائماً عن المواهب الاستثنائية.",
-        cta: "انضم إلى الدفعة القادمة."
+        description: "لا توجد وظائف معلنة اليوم، لكن يسعدنا التواصل مع من يناسب عملهم ما نبنيه.",
+        cta: "أرسل لنا أعمالك ونبذة قصيرة عنك."
       },
-      footerText: "لا تستطيع الانتظار؟ أرسل ملفك الشخصي إلى:",
+      footerText: "أرسل ملفك الشخصي إلى:",
       footerEmail: "team@plannorium.com"
     },
     security: {
       backToEcosystem: "الرئيسية",
-      tagline: "بروتوكول الأمان",
-      title: "تنسيق",
-      titleAccent: "الحصن.",
-      description: "كل بايت من البيانات في منظومة بلانوريوم محمي بتشفير من الدرجة العسكرية ومنطق أمان تكيفي.",
+      tagline: "الأمان",
+      title: "حماية",
+      titleAccent: "في كل طبقة.",
+      description: "تستخدم بلانوريوم التشفير وضوابط الوصول وسجلات التدقيق والمراقبة لحماية البيانات عبر منتجاتها.",
       features: [
         { title: "تشفير AES-256", desc: "البيانات المخزنة والمتحركة محمية بأعلى معايير البروتوكولات التشفيرية." },
         { title: "الارتباط البيومتري", desc: "المصادقة متعددة العوامل مدمجة مباشرة في توقيع المستندات والوصول السريري." },
         { title: "المعرفة الصفرية", desc: "نحن نصمم أنظمتنا بحيث لا يمكن الوصول إلى البيانات الحساسة إلا للمستخدمين المصرح لهم." },
-        { title: "كشف التسلل", desc: "كشف الشذوذ المدعوم بالذكاء الاصطناعي يراقب المنظومة على مدار الساعة طوال أيام الأسبوع بحثاً عن أي نشاط مشبوه." },
-        { title: "استضافة مرنة", desc: "بنية خوادم احتياطية عبر أقاليم متعددة تضمن توافراً بنسبة 99.99٪." },
+        { title: "كشف التسلل", desc: "ترصد المراقبة الآلية النشاط المشبوه للمراجعة والاستجابة." },
+        { title: "استضافة مرنة", desc: "تساعد البنية التحتية الاحتياطية في استمرار الخدمات عند تعطل نظام منفرد." },
         { title: "بروتوكول TLS 1.3", desc: "يتم إجبار جميع الاتصالات من خلال أحدث بروتوكولات طبقة النقل وأكثرها أماناً." }
       ],
       infrastructure: {
         title: "بنية تحتية محصنة",
-        logsTitle: "سجلات غير قابلة للتغيير",
-        logsDesc: "يتم تسجيل كل إجراء إداري في دفتر حسابات غير قابل للتغيير، مما يضمن أن عمليات تدقيق الأمان صالحة دائماً ومقاومة للعبث.",
+        logsTitle: "سجلات التدقيق",
+        logsDesc: "تسجل الإجراءات الإدارية لدعم مراجعات الأمان والتحقيق في الحوادث.",
         permsTitle: "أذونات دقيقة",
         permsDesc: "تضمن ميزة RBAC (الكم في الوصول القائم على الأدوار) أن يرى الموظفون البيانات التي يحتاجونها فقط، وبالضبط عندما يحتاجون إليها."
       },
@@ -894,11 +895,11 @@ export const translations = {
       },
       whyCollect: {
         title: "لماذا نجمع البيانات",
-        text: "نستخدم المعلومات التي نجمعها من جميع خدماتنا لأغراض التنسيق العالي:",
+        text: "نستخدم المعلومات التي نجمعها من خدماتنا للأغراض الموضحة أدناه:",
         items: [
           { title: "تقديم الخدمة", desc: "معالجة السجلات وملفات المشاريع." },
           { title: "التحسين", desc: "استكشاف الأخطاء وإصلاحها وتحسين الأداء." },
-          { title: "الابتكار", desc: "تطوير قدرات جديدة مدفوعة بالذكاء الاصطناعي." },
+          { title: "تطوير المنتجات", desc: "تطوير قدرات المنتجات وتحسينها." },
           { title: "الأمان", desc: "بروتوكولات المصادقة الثنائية وكشف الشذوذ." }
         ]
       },
@@ -935,9 +936,9 @@ export const translations = {
       commitment: {
         title: "التزامنا",
         reliabilityTitle: "موثوقية الخدمة",
-        reliabilityDesc: "نحن نلتزم بالحفاظ على نزاهة التنسيق العالي لنظام تشغيل بلانوريوم. يشمل ذلك تحديثات منتظمة لمنطق كورينيوم السريري وبروتوكولات تجارة فابرين لضمان تلبيتها لمعايير الصناعة المتطورة.",
+        reliabilityDesc: "نعمل على الحفاظ على موثوقية خدمات بلانوريوم وسلامتها. ويشمل ذلك تحديثات منتظمة لسير العمل السريري في كورينيوم وسير العمل التجاري في فابرين مع تطور معايير الصناعة.",
         innovationTitle: "الابتكار والاستمرارية",
-        innovationDesc: "تطور بلانوريوم باستمرار قدرات جديدة (مثل التشخيص المدفوع بالذكاء الاصطناعي وأتمتة سلسلة التوريد) وستقوم بإخطارك بالتغييرات الجوهرية في الخدمات الحالية."
+        innovationDesc: "تواصل بلانوريوم تطوير قدرات مثل دعم سير العمل السريري وأتمتة سلسلة التوريد، وستبلغك بالتغييرات الجوهرية في الخدمات الحالية."
       },
       responsibility: {
         title: "مسؤوليتك",
@@ -945,7 +946,7 @@ export const translations = {
         rules: [
           "الحفاظ على أمان هوية بلانوريوم وبيانات المصادقة الثنائية الخاصة بك.",
           "التأكد من أن جميع بيانات المرضى التي يتم رفعها إلى كورينيوم دقيقة وقانونية.",
-          "الامتناع عن محاولة الهندسة العكسية أو تعطيل بروتوكولات التنسيق.",
+          "الامتناع عن محاولة الهندسة العكسية أو تعطيل المنصة أو خدماتها.",
           "الالتزام بالقوانين الرقمية المحلية في منطقتك الجغرافية."
         ]
       },
@@ -1012,9 +1013,9 @@ export const translations = {
       },
       aenex: {
         workspaceTitle: "مساحة عمل منظمة",
-        workspaceDesc: "نسق المستندات والجداول وسير العمل في الوقت الفعلي.",
+        workspaceDesc: "نظم المستندات والجداول وسير العمل في الوقت الفعلي.",
         canvasTitle: "لوحة المستندات",
-        canvasDesc: "اكتب باستخدام لغة ماركداون الغنية، والصفحات المتداخلة، وسياق الذكاء الاصطناعي.",
+        canvasDesc: "اكتب باستخدام لغة ماركداون الغنية والصفحات المتداخلة وسياق مساحة العمل المشترك.",
         editorPlaceholder: "اكتب '/' للأوامر..."
       },
       dashboardCanvas: {
@@ -1036,12 +1037,12 @@ export const translations = {
         liveFeedback: "تحديث مباشر"
       },
       howItWorks: {
-        step1: "التنسيق الفوري",
+        step1: "التعاون الفوري",
         step1Desc: "تنسيق العمليات المعقدة بدقة متناهية عبر منشأتك السريرية بالكامل.",
         step2: "المنطق البصري",
         step2Desc: "واجهات السحب والإفلات البديهية تحول البيانات المعقدة إلى سير عمل بصري سهل الإدارة.",
         step3: "أتمتة الموارد",
-        step3Desc: "رؤى مدعومة بالذكاء الاصطناعي تتنبأ وتخصص الموارد تلقائياً قبل حدوث الاختناقات.",
+        step3Desc: "تساعد البيانات التشغيلية المباشرة الفرق على تخصيص الموارد قبل حدوث الاختناقات.",
         bedDemo: {
           title: "جدول الموارد",
           ward: "الجناح السريري أ",
@@ -1052,17 +1053,17 @@ export const translations = {
         },
         aiAssistant: {
           title: "كيورا",
-          suggestion: "تم اكتشاف خطر: نمط يشير إلى بداية تعفن الدم في الجناح ب.",
-          action: "صياغة وصفة طبية",
-          referral: "مطلوبة إحالة أخصائي",
-          status: "تحليل المؤشرات الحيوية...",
-          prescriptions: "وصفات رقمية معلقة"
+          suggestion: "تحتاج إلى مراجعة: تتوافق مؤشرات الجناح ب مع نمط مرتبط ببداية تعفن الدم.",
+          action: "مراجعة خطة الرعاية",
+          referral: "طلب مراجعة أخصائي",
+          status: "مراجعة المؤشرات الحيوية...",
+          prescriptions: "مراجعة الدواء معلقة"
         }
       },
       identity: {
         portableTitle: "الهوية المحمولة",
         portableDesc: "تنتقل بيانات اعتمادك الآمنة معك عبر جميع منتجات منظومة بلانوريوم.",
-        securityTitle: "مستوى عسكري",
+        securityTitle: "حماية قوية",
         securityDesc: "محمي بتشفير طرفي ومصادقة بيومترية متعددة العوامل."
       },
       fabrin: {
@@ -1077,6 +1078,7 @@ export const translations = {
         crmStatus: "حالة CRM",
         crmCycles: "دورات",
         partiesLinked: "الأطراف المرتبطة",
+        activityStatus: "النشاط الأخير",
         circles: {
           brand: "مالك العلامة",
           production: "الإنتاج",
@@ -1089,46 +1091,46 @@ export const translations = {
         tagline: "فلسفتنا",
         line1: "الأنظمة القديمة هي",
         line1Accent: "مجزأة.",
-        line2: "المؤسسات في منطقة الشرق الأوسط تستحق",
-        line2Accent: "التنسيق.",
+        line2: "المؤسسات النامية تستحق",
+        line2Accent: "أنظمة مترابطة.",
         line3: "نحن نبني الأدوات الرقمية",
         line3Accent: "التي تدفع بالتقدم.",
-        subtext: "في منطقة تتميز بالتحول السريع، نوفر البروتوكول الأساسي للتميز الرقمي. ما وراء البرمجيات، نحن نهندس اليقين."
+        subtext: "نبني برمجيات عملية تساعد الفرق على مشاركة المعلومات واتخاذ القرارات واستمرار العمل."
       },
       protocol: {
-        tagline: "بروتوكول المنظومة",
-        title: "عمليات التنسيق",
-        titleAccent: "المنظمة.",
+        tagline: "كيف تترابط",
+        title: "سير عمل",
+        titleAccent: "مترابط.",
         items: [
           {
-            title: "الذكاء السريري",
+            title: "العمليات السريرية",
             product: "كورينيوم",
-            desc: "البيانات التي يتم التقاطها في نقطة الرعاية تصبح وقوداً للتنسيق السريري على مستوى المؤسسة.",
+            desc: "يمكن لفرق الرعاية تسجيل المعلومات مرة واحدة واستخدامها في العمليات السريرية اليومية.",
             feature: "مزامنة EHR مؤتمتة"
           },
           {
-            title: "الثقة التعاقدية",
+            title: "التوقيع الرقمي",
             product: "Plannorium Sign",
-            desc: "يتم تنفيذ العقود بدقة تشفيرية، مما يضمن الامتثال الكامل والصلاحية الإقليمية.",
+            desc: "يمكن للفرق التحقق من الموقعين وتنفيذ العقود والاحتفاظ بسجل واضح لكل خطوة.",
             feature: "توقيع بيومتري"
           },
           {
-            title: "المعرفة المكانية",
+            title: "المعرفة المشتركة",
             product: "أينكس",
-            desc: "مساحة عمل موحدة مصممة لتنظيم المستندات والملاحظات والمعرفة الجماعية خارج الحدود التقليدية.",
+            desc: "تجتمع المستندات والملاحظات والجداول ومعرفة الفريق في مساحة عمل منظمة واحدة.",
             feature: "مساحة عمل منظمة"
           },
           {
             title: "الهوية الموحدة",
             product: "بلانوريوم ID",
-            desc: "مصدر واحد غير قابل للتغيير للحقيقة لجميع المستخدمين عبر منظومة بلانوريوم بالكامل.",
-            feature: "بروتوكول SSO"
+            desc: "تمنح هوية آمنة واحدة المستخدمين وصولاً متسقاً عبر مجموعة منتجات بلانوريوم.",
+            feature: "تسجيل دخول موحد"
           },
           {
-            title: "التدفق الاستراتيجي",
+            title: "تدفق الإنتاج",
             product: "فابرين",
-            desc: "يتم حل الاختناقات التشغيلية من خلال أتمتة المهام الذكية وهياكل كانبان التكيفية.",
-            feature: "محرك التنسيق"
+            desc: "تساعد المهام المشتركة واللوحات المرنة الفرق على اكتشاف التأخير واستمرار الإنتاج.",
+            feature: "قائمة عمل مشتركة"
           }
         ]
       }

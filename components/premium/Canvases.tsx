@@ -322,7 +322,7 @@ export const CureniumCanvas = () => {
             >
                <div className="px-4 py-2 bg-brand text-obsidian rounded-full text-[10px] font-bold flex items-center gap-2 shadow-2xl scale-75">
                   <MousePointer2 size={12} fill="currentColor" />
-                  Orchestrating Shift
+                  Updating Shift Plan
                </div>
             </motion.div>
 
@@ -336,7 +336,7 @@ export const CureniumCanvas = () => {
           </div>
         </div>
 
-        {/* Premium Looming AI Assistant */}
+        {/* Clinical assistant */}
         <div className="relative">
           <motion.div 
             animate={{ y: [0, -10, 0] }}
@@ -371,7 +371,7 @@ export const CureniumCanvas = () => {
                     <span className="text-[10px] font-black uppercase">{aiT("suggestion")}</span>
                  </div>
                  <p className="text-xs text-white/80 leading-relaxed">
-                   Analysis of vitals for Patient #819 shows elevated cytokine levels. Early sepsis logic triggered.
+                   Ward B has a sustained change in recorded vitals. Review the patient chart and follow the facility escalation protocol.
                  </p>
                </motion.div>
 
@@ -493,7 +493,7 @@ export const FabrinCanvas = () => {
                  </div>
                  <div>
                     <h4 className="text-white font-bold">{fabrinT("whatsapp")}</h4>
-                    <p className="text-[10px] text-white/40 uppercase tracking-widest leading-none mt-1">{t("landing.howItWorks.aiAssistant.status")}</p>
+                    <p className="text-[10px] text-white/40 uppercase tracking-widest leading-none mt-1">{t("landing.fabrin.activityStatus")}</p>
                  </div>
               </div>
 

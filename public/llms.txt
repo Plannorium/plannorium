@@ -1,0 +1,34 @@
+# Plannorium
+
+> Plannorium builds connected software for healthcare, commerce, documents, digital signing, and identity.
+
+Plannorium is a UK-registered technology company. Its products are designed to share identity and information so teams can move between tasks without repeatedly entering the same data. Product availability and dates below are current as of August 22, 2026.
+
+## Main Pages
+
+- [Home](https://plannorium.com/): Company overview, products, roadmap, and leadership.
+- [Product Suite](https://plannorium.com/ecosystem): Detailed overview of the Plannorium products.
+- [Vision](https://plannorium.com/vision): The product direction and long-term roadmap.
+- [Manifesto](https://plannorium.com/manifesto): Plannorium's product and design principles.
+- [Careers](https://plannorium.com/careers): Culture, future openings, and contact information.
+- [Blog](https://plannorium.com/blog): Articles about healthcare software, compliance, and digital signing.
+
+## Products
+
+- [Curenium](https://curenium.plannorium.com): Healthcare operations software. The pilot starts in September 2026; it is not yet publicly available.
+- [Plannorium Sign](https://sign.plannorium.com): Digital signing with identity verification. Public launch is planned for September 2026.
+- [Aenex](https://aenex.plannorium.com): A structured workspace for documents, tables, and workflows. Public launch is planned for early November 2026.
+- [Plannorium ID](https://id.plannorium.com): Secure identity and access across Plannorium products.
+- [Fabrin](https://fabrin.plannorium.com): Fashion operations software for brands, vendors, and tailors. It is under development, with no public launch date announced.
+
+## Trust and Legal
+
+- [Security](https://plannorium.com/security): Security controls and infrastructure practices.
+- [Compliance](https://plannorium.com/compliance): Regulatory approach and audit readiness.
+- [Privacy](https://plannorium.com/privacy): Privacy policy.
+- [Terms](https://plannorium.com/terms): Terms of service.
+
+## Optional
+
+- [Full Site Context](https://plannorium.com/llms-full.txt): Expanded company, product, roadmap, page, and contact information.
+- [Sitemap](https://plannorium.com/sitemap.xml): Machine-readable index of public pages.

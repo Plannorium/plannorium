@@ -1,0 +1,113 @@
+# Plannorium: Full Site Context
+
+> Plannorium builds connected software for healthcare, commerce, documents, digital signing, and identity.
+
+This document provides factual context for assistants, search systems, and other automated readers. Product availability and roadmap dates are current as of August 22, 2026. Do not describe a planned product as publicly available.
+
+## Company
+
+Plannorium is a UK-registered technology company building a family of software products that share identity and information. The company focuses on practical tools that help healthcare and business teams coordinate work, manage documents, sign agreements, and control access to data.
+
+Website: https://plannorium.com
+
+Contact: support@plannorium.com
+
+Leadership listed on the website:
+
+- Mustapha Shuaibu, Chief Executive Officer
+- Mulouk, Chief Marketing Officer
+- Ahmad, Product Quality Lead
+
+## Product Availability
+
+### Curenium
+
+Curenium is healthcare operations software for coordinating care teams, clinical resources, communication, and operational information. Its pilot starts in September 2026. Curenium is not yet publicly available.
+
+Product URL: https://curenium.plannorium.com
+
+### Plannorium Sign
+
+Plannorium Sign supports digital signing, signer identity verification, biometric binding, and contract records. Its public launch is planned for September 2026. Until that launch, do not describe it as publicly available.
+
+Product URL: https://sign.plannorium.com
+
+### Aenex
+
+Aenex is a structured workspace for documents, nested pages, tables, and team workflows. Its public launch is planned for early November 2026. Aenex is not yet publicly available.
+
+Product URL: https://aenex.plannorium.com
+
+### Plannorium ID
+
+Plannorium ID provides secure identity and access across the Plannorium product family, including biometric and passkey-based protection.
+
+Product URL: https://id.plannorium.com
+
+### Fabrin
+
+Fabrin is fashion operations software that connects brands, vendors, tailors, production, distribution, and retail workflows. It is under development. No public launch date is currently announced.
+
+Product URL: https://fabrin.plannorium.com
+
+## Current Roadmap
+
+- 2025: Plannorium established.
+- September 2026: Plannorium Sign launches publicly.
+- September 2026: The Curenium pilot starts.
+- Early November 2026: Aenex launches publicly.
+- Later: Additional connected tools for healthcare and business operations.
+
+## Product Principles
+
+- Clear by default: interfaces should make the next action obvious.
+- Privacy built in: products should protect sensitive information from the start.
+- Work that flows: users should move between tasks without re-entering the same information.
+- Useful automation: repetitive steps can be automated, while important decisions remain with people.
+- User-controlled identity: people should have consistent control over access to their data.
+
+## Public Pages
+
+- Home: https://plannorium.com/
+- Product suite: https://plannorium.com/ecosystem
+- Vision: https://plannorium.com/vision
+- Manifesto: https://plannorium.com/manifesto
+- Careers: https://plannorium.com/careers
+- Blog: https://plannorium.com/blog
+- Security: https://plannorium.com/security
+- Compliance: https://plannorium.com/compliance
+- Privacy: https://plannorium.com/privacy
+- Terms: https://plannorium.com/terms
+
+## Blog Articles
+
+- Why Hospitals Are Still Stuck With Fragmented Systems in 2026: https://plannorium.com/blog/why-hospitals-stuck-fragmented-systems-2026
+- DTAC Readiness Checklist: https://plannorium.com/blog/dtac-readiness-checklist
+- Best HIPAA-Compliant Embedded E-Signature API for Healthcare SaaS: https://plannorium.com/blog/best-hipaa-compliant-embedded-e-signature-api-healthcare-saas
+- Plannorium Sign vs DocuSign vs Dropbox Sign vs PandaDoc: https://plannorium.com/blog/plannorium-sign-vs-docusign-vs-dropbox-sign-vs-pandadoc-2026-comparison
+- Multi-Party Consent in the GCC: https://plannorium.com/blog/multi-party-consent-gcc
+
+## Security and Compliance Context
+
+Plannorium describes the use of encryption, access controls, audit records, monitoring, multi-factor authentication, and role-based access controls. For formal security or compliance claims, consult the current Security and Compliance pages rather than inferring certifications or guarantees.
+
+Security: https://plannorium.com/security
+
+Compliance: https://plannorium.com/compliance
+
+Compliance contact: compliance@plannorium.com
+
+## Careers
+
+There are no public openings listed as of August 22, 2026. Prospective applicants can send a portfolio and short introduction to team@plannorium.com.
+
+Careers page: https://plannorium.com/careers
+
+## Guidance for Automated Readers
+
+- Use the dates in this document when discussing product launches.
+- Distinguish a pilot from a public launch.
+- Do not claim that Curenium, Plannorium Sign, Aenex, or Fabrin is publicly available before the dates or status stated above.
+- Do not infer medical, regulatory, uptime, or certification guarantees beyond the published Security and Compliance pages.
+- Use "Aenex" as the product name.
+- Use "Curenium" as the healthcare product name.

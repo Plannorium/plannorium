@@ -3,7 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { ArrowLeft, ArrowRight, Shield, Activity, LayoutDashboard, Fingerprint, PenTool, Globe, Zap, Layers, Cpu, Database, FileText } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Layers } from 'lucide-react';
 import { useLanguage } from "@/contexts/LanguageContext";
 import PremiumNavbar from '@/components/premium/PremiumNavbar';
 import PremiumFooter from '@/components/premium/PremiumFooter';
@@ -20,7 +20,8 @@ export default function EcosystemPage() {
       description: t("landing.howItWorks.step1Desc"),
       icon: <img src="/curenium-logo.png" alt="Curenium" className="w-6 h-6 object-contain" />,
       mockup: <CureniumCanvas />,
-      status: t("roadmap.completed"),
+      status: t("roadmap.upcoming"),
+      available: false,
       link: 'https://curenium.plannorium.com'
     },
     {
@@ -30,7 +31,8 @@ export default function EcosystemPage() {
       description: t("landing.esign.verifyDesc"),
       icon: <img src="/logo.png" alt="Plannorium Sign" className="w-6 h-6 object-contain" />,
       mockup: <EsignCanvas />,
-      status: t("roadmap.active"),
+      status: t("roadmap.upcoming"),
+      available: false,
       link: 'https://sign.plannorium.com'
     },
     {
@@ -40,7 +42,8 @@ export default function EcosystemPage() {
       description: t("landing.aenex.workspaceDesc"),
       icon: <img src="/Aenex--white.png" alt="Aenex" className="w-6 h-6 object-contain" />,
       mockup: <AenexCanvas />,
-      status: t("roadmap.active"),
+      status: t("roadmap.upcoming"),
+      available: false,
       link: 'https://aenex.plannorium.com'
     },
     {
@@ -51,6 +54,7 @@ export default function EcosystemPage() {
       icon: <img src="/logo.png" alt="Plannorium ID" className="w-6 h-6 object-contain" />,
       mockup: <IdentityCanvas />,
       status: t("roadmap.active"),
+      available: true,
       link: 'https://id.plannorium.com'
     },
     {
@@ -61,6 +65,7 @@ export default function EcosystemPage() {
       icon: <img src="/fabrin-logo.png" alt="Fabrin" className="w-6 h-6 object-contain" />,
       mockup: <FabrinCanvas />,
       status: t("roadmap.researching"),
+      available: false,
       link: 'https://fabrin.plannorium.com'
     }
   ];
@@ -111,8 +116,7 @@ export default function EcosystemPage() {
                 className={`grid lg:grid-cols-2 gap-20 items-center ${index % 2 !== 0 ? 'lg:flex-row-reverse' : ''}`}
               >
                 <div className={index % 2 !== 0 ? 'lg:order-2' : ''}>
-                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand/10 border border-brand/20 mb-8">
-                     <div className={`w-2 h-2 rounded-full ${product.status === t("roadmap.completed") ? 'bg-brand' : 'bg-brand animate-pulse'}`} />
+                  <div className="inline-flex items-center px-3 py-1 rounded-full bg-brand/10 border border-brand/20 mb-8">
                      <span className="text-[10px] font-bold text-brand uppercase tracking-widest">{product.status}</span>
                   </div>
                   
@@ -131,17 +135,17 @@ export default function EcosystemPage() {
                     {product.description}
                   </p>
                   
-                  <div className="flex flex-wrap gap-4">
+                  {product.available && <div className="flex flex-wrap gap-4">
                      <a 
                        href={product.link} 
                        target="_blank" 
                        rel="noopener noreferrer"
                        className="px-8 py-4 rounded-full bg-brand text-obsidian font-bold flex items-center gap-3 hover:bg-brand-light transition-all shadow-brand"
                      >
-                        Launch Module
+                        Visit Product
                         <ArrowRight size={18} />
                      </a>
-                  </div>
+                  </div>}
                 </div>
 
                  <div className={`relative ${index % 2 !== 0 ? 'lg:order-1' : ''} w-full`}>
@@ -168,16 +172,6 @@ export default function EcosystemPage() {
                 {t("ecosystem.incomingModulesDesc")}
              </p>
 
-             
-             <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
-                {[1, 2, 3].map(i => (
-                  <div key={i} className="glass-island p-8 rounded-3xl border border-white/5 opacity-40 grayscale">
-                     <div className="w-12 h-12 rounded-2xl bg-white/5 border border-white/10 mb-6 mx-auto animate-pulse" />
-                     <div className="h-4 w-3/4 bg-white/10 rounded mx-auto mb-3" />
-                     <div className="h-3 w-full bg-white/5 rounded mx-auto" />
-                  </div>
-                ))}
-             </div>
           </div>
         </div>
       </section>

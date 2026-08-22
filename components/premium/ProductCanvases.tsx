@@ -4,7 +4,7 @@ import React, { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Link from 'next/link';
-import { Activity, LayoutDashboard, Fingerprint, PenTool, ArrowRight, FileText } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 
 import { useLanguage } from "@/contexts/LanguageContext";
 
@@ -26,7 +26,7 @@ export default function ProductCanvases() {
       color: 'from-brand/20',
       mockup: <CureniumCanvas />,
       fullWidth: true,
-      status: "Active",
+      status: "Pilot",
       link: 'https://curenium.plannorium.com'
     },
     {
@@ -38,7 +38,7 @@ export default function ProductCanvases() {
       color: 'from-brand/20',
       mockup: <EsignCanvas />,
       fullWidth: true,
-      status: "Active",
+      status: "September",
       link: 'https://sign.plannorium.com'
     },
     {
@@ -50,7 +50,7 @@ export default function ProductCanvases() {
       color: 'from-brand/20',
       mockup: <AenexCanvas />,
       fullWidth: true,
-      status: "Active",
+      status: "Coming Soon",
       link: 'https://aenex.plannorium.com'
     },
     {
@@ -80,9 +80,9 @@ export default function ProductCanvases() {
   ];
 
   useEffect(() => {
-    const cards = gsap.utils.toArray('.product-card');
+    const cards = gsap.utils.toArray<HTMLElement>('.product-card');
     
-    cards.forEach((card: any, i) => {
+    cards.forEach((card) => {
       gsap.fromTo(card,
         { y: 100, opacity: 0 },
         {
@@ -126,9 +126,15 @@ export default function ProductCanvases() {
                     {product.icon}
                   </div>
                   <span className={`text-[10px] uppercase tracking-widest font-bold px-3 py-1 rounded-full ${
-                    product.status === "Coming Soon" ? "bg-brand/20 text-brand" : "text-mercury/40"
+                    product.status !== "Active" ? "bg-brand/20 text-brand" : "text-mercury/40"
                   }`}>
-                    {product.status === "Coming Soon" ? (language === 'ar' ? 'قريباً' : 'Coming Soon') : (language === 'ar' ? 'نشط' : 'Active')}
+                    {product.status === "Coming Soon"
+                      ? (language === 'ar' ? 'قريباً' : 'Coming Soon')
+                      : product.status === "Pilot"
+                        ? (language === 'ar' ? 'البرنامج التجريبي في سبتمبر' : 'Pilot starts in September')
+                        : product.status === "September"
+                          ? (language === 'ar' ? 'الإطلاق في سبتمبر' : 'Launching in September')
+                          : (language === 'ar' ? 'نشط' : 'Active')}
                   </span>
                 </div>
 
@@ -146,12 +152,12 @@ export default function ProductCanvases() {
                   {product.mockup}
                 </div>
 
-                <div className="mt-auto">
+                {product.status === "Active" && <div className="mt-auto">
                    <a href={product.link} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-white font-bold text-sm group/btn">
                      {t("products.learnMore")} {product.name}
                      <ArrowRight size={16} className="group-hover/btn:translate-x-2 transition-transform" />
                    </a>
-                </div>
+                </div>}
               </div>
             </div>
           ))}
@@ -175,5 +181,3 @@ export default function ProductCanvases() {
     </section>
   );
 }
-
-

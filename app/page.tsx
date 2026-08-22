@@ -1,6 +1,5 @@
 'use client';
 
-import { useEffect } from 'react';
 import PremiumNavbar from '@/components/premium/PremiumNavbar';
 import PremiumHero from '@/components/premium/PremiumHero';
 import ProductCanvases from '@/components/premium/ProductCanvases';

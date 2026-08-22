@@ -61,7 +61,7 @@ export default function Roadmap() {
                      <div className="w-full h-full rounded-full bg-brand flex items-center justify-center">
                         <CheckCircle2 size={10} className="text-obsidian" />
                      </div>
-                   ) : index === 1 ? (
+                   ) : index <= 2 ? (
                      <div className="w-1.5 h-1.5 rounded-full bg-brand animate-pulse" />
                    ) : (
                      <div className="w-1.5 h-1.5 rounded-full bg-brand/20" />
@@ -71,7 +71,7 @@ export default function Roadmap() {
                 {/* Content Card */}
                 <div className="flex-1 md:pl-20">
                    <div className={`glass-island p-8 rounded-4xl border transition-all duration-500 ${
-                     index === 1 ? 'border-brand/30 shadow-brand/10' : 'border-white/10 hover:border-brand/30'
+                     index === 1 || index === 2 ? 'border-brand/30 shadow-brand/10' : 'border-white/10 hover:border-brand/30'
                    }`}>
                     <div className="flex items-center justify-between mb-6">
                       <div className="flex items-center gap-4">
@@ -83,8 +83,8 @@ export default function Roadmap() {
                         </div>
                       </div>
                       <div className="flex lg:hidden items-center gap-2 text-mercury/20 text-[10px] font-bold uppercase tracking-widest">
-                         <Circle size={8} className={index <= 1 ? "text-brand/50" : "text-mercury/10"} />
-                         {index === 0 ? t("roadmap.completed") : index === 1 ? t("roadmap.active") : t("roadmap.upcoming")}
+                         <Circle size={8} className={index <= 2 ? "text-brand/50" : "text-mercury/10"} />
+                         {index === 0 ? t("roadmap.completed") : index <= 2 ? t("roadmap.active") : t("roadmap.upcoming")}
                       </div>
                     </div>
                     
@@ -105,7 +105,7 @@ export default function Roadmap() {
                             className={`w-10 h-10 rounded-full border-2 border-obsidian object-cover transition-all duration-300 ${index > 2 ? 'grayscale opacity-50' : 'grayscale hover:grayscale-0'}`}
                           />
                        </div>
-                       {index === 1 && (
+                       {(index === 1 || index === 2) && (
                          <span className="text-xs font-bold text-brand animate-pulse uppercase tracking-widest">
                             {t("roadmap.researching")}
                          </span>
@@ -122,14 +122,14 @@ export default function Roadmap() {
                 {/* Status Column */}
                 <div className="md:w-48 pt-10 hidden lg:block overflow-hidden">
                    <div className={`flex items-center gap-2 transition-colors text-xs font-bold uppercase tracking-widest ${
-                     index === 1 ? 'text-brand' : 'text-mercury/20'
+                     index === 1 || index === 2 ? 'text-brand' : 'text-mercury/20'
                    }`}>
                       {index === 0 ? (
                         <CheckCircle2 size={12} className="text-brand" />
                       ) : (
-                        <Circle size={12} className={index === 1 ? "text-brand animate-pulse" : "text-mercury/10"} />
+                        <Circle size={12} className={index <= 2 ? "text-brand" : "text-mercury/10"} />
                       )}
-                      {index === 0 ? t("roadmap.completed") : index === 1 ? t("roadmap.active") : t("roadmap.upcoming")}
+                      {index === 0 ? t("roadmap.completed") : index <= 2 ? t("roadmap.active") : t("roadmap.upcoming")}
                    </div>
                 </div>
 
