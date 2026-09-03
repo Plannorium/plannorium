@@ -146,14 +146,33 @@ export default function PremiumFooter() {
             <h4 className="text-white font-bold mb-6 text-sm uppercase tracking-widest">
               {t("footer.contactTitle")}
             </h4>
-            <div>
+            <div className="space-y-3 mb-6">
               <a
                 href="mailto:support@plannorium.com"
-                className="flex items-center gap-3 text-white font-bold hover:text-brand transition-colors text-sm"
+                className="flex items-center gap-3 text-mercury/70 hover:text-brand transition-colors text-sm"
               >
-                <Mail size={18} className="text-brand" />
-                {t("footer.email")}
+                <Mail size={16} className="text-brand shrink-0" />
+                <span>support@plannorium.com</span>
               </a>
+              <a
+                href="mailto:info@plannorium.com"
+                className="flex items-center gap-3 text-mercury/70 hover:text-brand transition-colors text-sm"
+              >
+                <Mail size={16} className="text-brand/70 shrink-0" />
+                <span>info@plannorium.com</span>
+              </a>
+            </div>
+
+            <div className="pt-4 border-t border-white/5 space-y-1.5">
+              <div className="flex items-start gap-2.5 text-mercury/50 text-xs leading-relaxed">
+                <MapPin size={15} className="text-brand/70 shrink-0 mt-0.5" />
+                <div>
+                  <p className="font-semibold text-white/90">Plannorium Ltd</p>
+                  <p>71-75 Shelton Street</p>
+                  <p>London, WC2H 9JQ</p>
+                  <p>United Kingdom</p>
+                </div>
+              </div>
             </div>
           </div>
         </div>

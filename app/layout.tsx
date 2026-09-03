@@ -117,9 +117,34 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
-              name: "Plannorium",
+              name: "Plannorium Ltd",
+              legalName: "Plannorium Ltd",
               url: "https://plannorium.com",
               logo: "https://www.plannorium.com/logo.png",
+              address: {
+                "@type": "PostalAddress",
+                streetAddress: "71-75 Shelton Street",
+                addressLocality: "London",
+                postalCode: "WC2H 9JQ",
+                addressCountry: "GB",
+              },
+              contactPoint: [
+                {
+                  "@type": "ContactPoint",
+                  email: "support@plannorium.com",
+                  contactType: "customer support",
+                },
+                {
+                  "@type": "ContactPoint",
+                  email: "info@plannorium.com",
+                  contactType: "general inquiries",
+                },
+                {
+                  "@type": "ContactPoint",
+                  email: "team@plannorium.com",
+                  contactType: "careers and recruitment",
+                },
+              ],
               sameAs: [
                 "https://linkedin.com/company/plannorium",
                 "https://www.instagram.com/plannorium?igsh=YW10NTU2cWU4c24z",

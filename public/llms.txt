@@ -2,7 +2,7 @@
 
 > Plannorium builds connected software for healthcare, commerce, documents, digital signing, and identity.
 
-Plannorium is a UK-registered technology company. Its products are designed to share identity and information so teams can move between tasks without repeatedly entering the same data. Product availability and dates below are current as of August 22, 2026.
+Plannorium Ltd is a UK-registered technology company (71-75 Shelton Street, London, WC2H 9JQ, United Kingdom). Its products are designed to share identity and information so teams can move between tasks without repeatedly entering the same data. Product availability and dates below are current as of August 22, 2026.
 
 ## Main Pages
 
@@ -19,7 +19,7 @@ Plannorium is a UK-registered technology company. Its products are designed to s
 - [Plannorium Sign](https://sign.plannorium.com): Digital signing with identity verification. Public launch is planned for September 2026.
 - [Aenex](https://aenex.plannorium.com): A structured workspace for documents, tables, and workflows. Public launch is planned for early November 2026.
 - [Plannorium ID](https://id.plannorium.com): Secure identity and access across Plannorium products.
-- [Fabrin](https://fabrin.plannorium.com): Fashion operations software for brands, vendors, and tailors. It is under development, with no public launch date announced.
+- [Fabrin](https://fabrin.plannorium.com): End to end market flow tool connecting producers, wholesalers, distributors, tailors, and retailers. It is under development, with no public launch date announced.
 
 ## Trust and Legal
 

@@ -6,11 +6,15 @@ This document provides factual context for assistants, search systems, and other
 
 ## Company
 
-Plannorium is a UK-registered technology company building a family of software products that share identity and information. The company focuses on practical tools that help healthcare and business teams coordinate work, manage documents, sign agreements, and control access to data.
+Plannorium Ltd is a UK-registered technology company building a family of software products that share identity and information. The company focuses on practical tools that help healthcare and business teams coordinate work, manage documents, sign agreements, and control access to data.
+
+Registered Office: 71-75 Shelton Street, London, WC2H 9JQ, United Kingdom
 
 Website: https://plannorium.com
 
-Contact: support@plannorium.com
+General Inquiries: info@plannorium.com
+Support: support@plannorium.com
+Careers: team@plannorium.com
 
 Leadership listed on the website:
 
@@ -46,7 +50,7 @@ Product URL: https://id.plannorium.com
 
 ### Fabrin
 
-Fabrin is fashion operations software that connects brands, vendors, tailors, production, distribution, and retail workflows. It is under development. No public launch date is currently announced.
+Fabrin connects the entire market flow from producer to final buyer, bringing together wholesalers, distributors, tailors, and retailers in one end to end tool. It is under development. No public launch date is currently announced.
 
 Product URL: https://fabrin.plannorium.com
 
@@ -95,7 +99,7 @@ Security: https://plannorium.com/security
 
 Compliance: https://plannorium.com/compliance
 
-Compliance contact: compliance@plannorium.com
+Compliance contact: support@plannorium.com
 
 ## Careers
 

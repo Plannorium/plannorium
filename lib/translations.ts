@@ -134,15 +134,21 @@ export const translations = {
     },
     footer: {
       brand: "Plannorium",
+      legalName: "Plannorium Ltd",
       tagline: "Connected software for healthcare and business teams working across borders.",
       linksTitle: "Links",
       contactTitle: "Connect",
       email: "support@plannorium.com",
+      infoEmail: "info@plannorium.com",
+      supportEmail: "support@plannorium.com",
+      registeredOffice: "Registered Office",
+      address: "71-75 Shelton Street, London, WC2H 9JQ, United Kingdom",
       offices: [
+        { city: "London", country: "United Kingdom", address: "71-75 Shelton Street, WC2H 9JQ" },
         { city: "Riyadh", country: "Saudi Arabia", address: "" },
         { city: "Abuja", country: "Nigeria", address: "Central Business District" }
       ],
-      copyright: "© 2026 Plannorium Operating Systems. All rights reserved.",
+      copyright: "© 2026 Plannorium Ltd. All rights reserved.",
       status: "System Operational",
       globalReach: "Global Reach",
       sections: {
@@ -254,7 +260,7 @@ export const translations = {
         { title: "SSO Integration", desc: "Unified identity management prevents unauthorized access and ensures clear privilege hierarchy across all apps." }
       ],
       footerText: "Request formal compliance documentation",
-      footerEmail: "compliance@plannorium.com"
+      footerEmail: "support@plannorium.com"
     },
     careers: {
       backToEcosystem: "Home",
@@ -351,7 +357,7 @@ export const translations = {
         text: "Plannorium is registered and primarily governed by the laws of the United Kingdom (UK GDPR), serving as our global base, while also strictly respecting and complying with data sovereignty requirements and clinical governance standards across the MEA/MENA region (including NDPR in Nigeria, local health data residency and privacy mandates in Saudi Arabia, UAE, and beyond). As we scale globally, we ensure robust compliance aligned to the highest international data protection benchmarks.",
         globalReach: "Global Reach"
       },
-      footer: "© 2026 Plannorium Operating Systems. Data Governance Unit."
+      footer: "© 2026 Plannorium Ltd. Data Governance Unit."
     },
     terms: {
       backToEcosystem: "Home",
@@ -387,10 +393,10 @@ export const translations = {
       provider: {
         title: "Service Provider",
         text1: "Plannorium services are provided by, and you’re contracting with:",
-        company: "Plannorium Operating Systems",
+        company: "Plannorium Ltd",
         jurisdiction: "Primary Jurisdiction: United Kingdom.",
         text2: "While our principal legal base is in the United Kingdom, Plannorium serves customers across markets, with an initial focus on the MEA and MENA regions. We respect applicable local business laws, data sovereignty requirements, and regulations in each territory where our services are offered.",
-        address: "London, United Kingdom",
+        address: "71-75 Shelton Street, London, WC2H 9JQ, United Kingdom",
         reg: "Registration: UK-PLN-OS-2026",
         globalReach: "Global Reach"
       },
@@ -561,10 +567,10 @@ export const translations = {
             feature: "Single Sign-On"
           },
           {
-            title: "Production Flow",
+            title: "Market Flow",
             product: "Fabrin",
-            desc: "Shared tasks and adaptable boards help teams spot delays and keep production moving.",
-            feature: "Shared Work Queue"
+            desc: "Connects the entire market flow from producer to final buyer, unifying wholesalers, distributors, tailors, and retailers in one end to end tool.",
+            feature: "End to End Market Flow"
           }
         ]
       }
@@ -700,15 +706,21 @@ export const translations = {
     },
     footer: {
       brand: "بلانوريوم",
+      legalName: "شركة بلانوريوم المحدودة (Plannorium Ltd)",
       tagline: "برمجيات مترابطة لفرق الرعاية الصحية والأعمال التي تعمل عبر الحدود.",
       linksTitle: "روابط",
       contactTitle: "اتصل بنا",
       email: "support@plannorium.com",
+      infoEmail: "info@plannorium.com",
+      supportEmail: "support@plannorium.com",
+      registeredOffice: "المقر المسجل",
+      address: "71-75 شارع شيلتون، لندن، WC2H 9JQ، المملكة المتحدة",
       offices: [
+        { city: "لندن", country: "المملكة المتحدة", address: "71-75 شارع شيلتون، WC2H 9JQ" },
         { city: "الرياض", country: "المملكة العربية السعودية", address: "" },
         { city: "أبوجا", country: "نيجيريا", address: "منطقة الأعمال المركزية" }
       ],
-      copyright: "© 2026 بلانوريوم للأنظمة التشغيلية. جميع الحقوق محفوظة.",
+      copyright: "© 2026 شركة بلانوريوم المحدودة. جميع الحقوق محفوظة.",
       status: "النظام يعمل",
       globalReach: "تغطية عالمية",
       sections: {
@@ -820,7 +832,7 @@ export const translations = {
         { title: "تكامل SSO", desc: "تمنع إدارة الهوية الموحدة الوصول غير المصرح به وتضمن تسلسلاً هرمياً واضحاً للامتيازات عبر جميع التطبيقات." }
       ],
       footerText: "اطلب وثائق الامتثال الرسمية",
-      footerEmail: "compliance@plannorium.com"
+      footerEmail: "support@plannorium.com"
     },
     careers: {
       backToEcosystem: "الرئيسية",
@@ -917,7 +929,7 @@ export const translations = {
         text: "بلانوريوم مسجلة وتخضع أساساً لقوانين المملكة المتحدة (UK GDPR)، كقاعدتنا العالمية، مع احترامها الكامل والتزامها التام بمتطلبات سيادة البيانات ومعايير الحوكمة السريرية في منطقة الشرق الأوسط وأفريقيا (بما في ذلك NDPR في نيجيريا، وإقامة البيانات الصحية المحلية وتفويضات الخصوصية في المملكة العربية السعودية والإمارات العربية المتحدة وما وراءها). ومع توسعنا العالمي، نضمن الامتثال القوي المتوافق مع أعلى المعايير الدولية لحماية البيانات.",
         globalReach: "التوافق العالمي"
       },
-      footer: "© 2026 أنظمة تشغيل بلانوريوم. وحدة حوكمة البيانات."
+      footer: "© 2026 شركة بلانوريوم المحدودة. وحدة حوكمة البيانات."
     },
     terms: {
       backToEcosystem: "الرئيسية",
@@ -953,10 +965,10 @@ export const translations = {
       provider: {
         title: "مزود الخدمة",
         text1: "يتم تقديم خدمات بلانوريوم من قبل، وأنت تتعاقد مع:",
-        company: "أنظمة تشغيل بلانوريوم",
+        company: "شركة بلانوريوم المحدودة (Plannorium Ltd)",
         jurisdiction: "الولاية القضائية الأساسية: المملكة المتحدة.",
         text2: "بينما تقع قاعدتنا القانونية الرئيسية في المملكة المتحدة، تعمل بلانوريوم كطبقة تنسيق موزعة عالمياً، مع التركيز بشكل أساسي على منطقتي الشرق الأوسط وأفريقيا. نحن نحترم ونلتزم بدقة بقوانين الأعمال المحلية، وتفويضات سيادة البيانات، واللوائح الصناعية لكل منطقة يتم فيها نشر خدماتنا.",
-        address: "لندن، المملكة المتحدة",
+        address: "71-75 شارع شيلتون، لندن، WC2H 9JQ، المملكة المتحدة",
         reg: "التسجيل: UK-PLN-OS-2026",
         globalReach: "التوافق العالمي"
       },
@@ -1127,10 +1139,10 @@ export const translations = {
             feature: "تسجيل دخول موحد"
           },
           {
-            title: "تدفق الإنتاج",
+            title: "تدفق السوق",
             product: "فابرين",
-            desc: "تساعد المهام المشتركة واللوحات المرنة الفرق على اكتشاف التأخير واستمرار الإنتاج.",
-            feature: "قائمة عمل مشتركة"
+            desc: "يربط مسار تدفق السوق بالكامل من المنتج الأساسي إلى المشتري النهائي، موحداً تجار الجملة والموزعين والخياطين وتجار التجزئة في أداة شاملة متكاملة.",
+            feature: "تدفق سوقي شامل"
           }
         ]
       }
