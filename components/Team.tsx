@@ -135,8 +135,8 @@ export default function Team() {
 
         {/* Leadership Section */}
         <div className="mb-24">
-           <h3 className="text-white/20 font-bold uppercase tracking-[0.4em] text-xs mb-12 text-center">Trustees & Founders</h3>
-           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 max-w-5xl mx-auto">
+           <h3 className="text-white/20 font-bold uppercase tracking-[0.4em] text-xs mb-12 text-center">Founder & Leadership</h3>
+           <div className="grid grid-cols-1 max-w-lg mx-auto">
              {(t("team.leadership") as any[] || []).map((member, index) => (
                <div 
                  key={member.name}
@@ -146,15 +146,9 @@ export default function Team() {
                  <div className="relative aspect-5/6 overflow-hidden rounded-[2.5rem] bg-zinc-900 border border-white/5 transition-all duration-700 group-hover:border-brand/50 group-[.is-active]:border-brand/50 group-hover:shadow-[0_40px_100px_rgba(0,0,0,0.8)] group-[.is-active]:shadow-[0_40px_100px_rgba(0,0,0,0.8)] transform-gpu">
                 <div className="absolute inset-0 bg-zinc-950">
                   <motion.img
-                    src={["/planner.jpeg", "/Mulouk.png"][index]}
+                    src="/planner.jpeg"
                     alt={member.name}
-                    className={`
-                      w-full h-full object-cover grayscale transition-all duration-1000 
-                      group-hover:grayscale-0 group-[.is-active]:grayscale-0 
-                      group-hover:scale-110 group-[.is-active]:scale-110
-                      ${index === 1 ? 'object-top' : ''}
-                      will-change-transform
-                    `}
+                    className="w-full h-full object-cover grayscale transition-all duration-1000 group-hover:grayscale-0 group-[.is-active]:grayscale-0 group-hover:scale-110 group-[.is-active]:scale-110 will-change-transform"
                   />
                   <div className="absolute inset-0 bg-linear-to-t from-obsidian via-obsidian/20 to-transparent opacity-80 group-hover:opacity-40 group-[.is-active]:opacity-40 transition-opacity duration-700" />
                 </div>

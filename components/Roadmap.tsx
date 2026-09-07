@@ -93,15 +93,10 @@ export default function Roadmap() {
                     </p>
                     
                      <div className="mt-8 flex items-center gap-6">
-                       <div className="flex -space-x-3">
+                       <div className="flex">
                           <img 
                             src="/planner.jpeg" 
                             alt="Mustapha Shuaibu" 
-                            className={`w-10 h-10 rounded-full border-2 border-obsidian object-cover transition-all duration-300 ${index > 2 ? 'grayscale opacity-50' : 'grayscale hover:grayscale-0'}`}
-                          />
-                          <img 
-                            src="/Mulouk_ups_mn.png" 
-                            alt="Mulouk" 
                             className={`w-10 h-10 rounded-full border-2 border-obsidian object-cover transition-all duration-300 ${index > 2 ? 'grayscale opacity-50' : 'grayscale hover:grayscale-0'}`}
                           />
                        </div>

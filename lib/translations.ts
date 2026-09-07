@@ -93,26 +93,9 @@ export const translations = {
             instagram: "https://www.instagram.com/m_planner_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
           }
         },
-        { 
-          name: "Mulouk", 
-          role: "Chief Marketing Officer",
-          social: {
-            linkedin: "https://www.linkedin.com/in/mulouk-alshammari-798a88195/"
-          }
-        },
       ],
-      core: [
-        { 
-          name: "Ahmad", 
-          role: "Product Quality Lead",
-          social: {
-            linkedin: "https://www.linkedin.com/in/ahmad-abdulazeez/"
-          }
-        },
-      ],
-
       supporting:
-        "A focused team of founders and operators shaping Plannorium's product vision and long-term direction.",
+        "Leadership shaping Plannorium's product vision and long-term direction.",
     },
     testimonials: {
       title: "What Our Users Say",
@@ -669,26 +652,9 @@ export const translations = {
             instagram: "https://www.instagram.com/m_planner_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
           }
         },
-        { 
-          name: "ملوك", 
-          role: "مدير التسويق التنفيذي",
-          social: {
-            linkedin: "https://www.linkedin.com/in/mulouk-alshammari-798a88195/"
-          }
-        },
       ],
-      core: [
-        { 
-          name: "أحمد", 
-          role: "قائد جودة المنتج",
-          social: {
-            linkedin: "https://www.linkedin.com/in/ahmad-abdulazeez/"
-          }
-        },
-      ],
-
       supporting:
-        "فريق من المؤسسين والقادة التنفيذيين يقودون رؤية بلانوريوم ومنتجاتها على المدى الطويل.",
+        "يقود رؤية بلانوريوم ومنتجاتها على المدى الطويل.",
     },
     testimonials: {
       title: "ماذا يقول مستخدمونا",
