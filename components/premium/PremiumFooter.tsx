@@ -32,11 +32,17 @@ export default function PremiumFooter() {
   ];
 
   const companyLinks = [
+    {
+      name:
+        t("footer.companyLinks.about") ||
+        (language === "en" ? "About Us" : "من نحن"),
+      href: "/about",
+    },
     { name: t("footer.companyLinks.vision"), href: "/vision" },
     { name: t("footer.companyLinks.manifesto"), href: "/manifesto" },
-    { name: t("footer.companyLinks.ecosystem"), href: "/ecosystem" },
+    // { name: t("footer.companyLinks.ecosystem"), href: "/ecosystem" },
     { name: t("footer.companyLinks.careers"), href: "/careers" },
-    { name: t("footer.companyLinks.blog"), href: "/blog" },
+    // { name: t("footer.companyLinks.blog"), href: "/blog" },
   ];
 
   return (
@@ -170,7 +176,9 @@ export default function PremiumFooter() {
               <div className="flex items-start gap-2.5 text-mercury/40 text-xs leading-relaxed">
                 <MapPin size={14} className="text-brand shrink-0 mt-0.5" />
                 <div>
-                  <p className="font-semibold text-white/80">{t("footer.legalName")}</p>
+                  <p className="font-semibold text-white/80">
+                    {t("footer.legalName")}
+                  </p>
                   <p>71-75 Shelton Street</p>
                   <p>London, WC2H 9JQ</p>
                   <p>United Kingdom</p>
@@ -182,9 +190,7 @@ export default function PremiumFooter() {
 
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-white/5 text-center">
-          <div className="text-mercury/30 text-xs">
-            {t("footer.copyright")}
-          </div>
+          <div className="text-mercury/30 text-xs">{t("footer.copyright")}</div>
         </div>
       </div>
     </footer>

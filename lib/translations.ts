@@ -3,6 +3,7 @@ export const translations = {
     navigation: {
       brand: "Plannorium",
       links: {
+        about: "About",
         philosophy: "Philosophy",
         products: "Products",
         protocol: "How It Connects",
@@ -62,13 +63,13 @@ export const translations = {
       tagline: "The Roadmap",
       title: "What Comes",
       titleAccent: "Next.",
-      description: "What we have built, what is in progress, and what comes next.",
+      description: "What we have built, what is in progress, and what comes next, engineering infrastructure that makes complex work feel simple.",
       items: [
-        "2025: Plannorium established.",
-        "September 2026: Plannorium Sign launches publicly.",
-        "September 2026: Curenium pilot starts.",
-        "Early November 2026: Aenex launches publicly.",
-        "Beyond: More connected tools for healthcare and business operations.",
+        "2025: Plannorium established, building the foundation for simpler, connected infrastructure.",
+        "September 2026: Plannorium Sign launches publicly, trusted agreement and consent infrastructure.",
+        "September 2026: Curenium pilot starts, AI-orchestrated clinical platform reducing clinical noise.",
+        "Early November 2026: Aenex launches publicly, intelligent organizational and knowledge workspace.",
+        "Beyond: More connected tools for healthcare and business operations, building less noise and building what matters.",
       ],
       phase: "Phase",
       completed: "Completed",
@@ -140,6 +141,7 @@ export const translations = {
         legal: "Legal"
       },
       companyLinks: {
+        about: "About",
         vision: "Vision",
         manifesto: "Manifesto",
         ecosystem: "Ecosystem",
@@ -151,6 +153,147 @@ export const translations = {
         terms: "Terms",
         compliance: "Compliance",
         security: "Security"
+      }
+    },
+
+    about: {
+      backToHome: "Return Home",
+      tagline: "Brand Story",
+      hero: {
+        title: "We believe technology should make",
+        titleAccent: "complex work feel simple.",
+        subtext: "Plannorium exists to build the infrastructure that makes important work simpler, more connected, and more intelligent. We are building for industries where complexity is unavoidable, but the experience of working through that complexity doesn't have to be."
+      },
+      stats: [
+        { value: "01 Standard", label: "Reduce the noise, don't add to it" },
+        { value: "05 Products", label: "Connected through one unified suite" },
+        { value: "100%", label: "Human agency and transparent control" }
+      ],
+      problem: {
+        number: "01",
+        title: "The Problem",
+        headline: "The world has more software than ever. Yet important work still feels fragmented.",
+        desc1: "People move between different systems. Information gets buried. Communication gets noisy. Teams spend time managing technology instead of doing the work that matters.",
+        desc2: "In regulated and high-stakes environments, this becomes even more consequential. The problem isn't a lack of technology. It's that technology often creates more complexity than it removes.",
+        points: [
+          { title: "Fragmented Workflows", desc: "Critical knowledge isolated across siloed applications and disconnected tabs." },
+          { title: "Communication Noise", desc: "Conversations, alerts, and decisions separated from the actual operational context." },
+          { title: "Cognitive Overhead", desc: "Teams spending precious hours managing software instead of doing the work that truly matters." }
+        ]
+      },
+      belief: {
+        number: "02",
+        title: "What We Believe",
+        headline: "At Plannorium, we believe there should be a better way.",
+        desc: "Technology should reduce complexity, not add to it. It should feel clear. It should feel connected. It should work quietly in the background while people focus on what actually matters.",
+        standard: "That's the standard we're building towards."
+      },
+      healthcare: {
+        number: "03",
+        title: "Where It Begins: Healthcare",
+        headline: "Proving the philosophy where the stakes are highest.",
+        desc1: "Healthcare is one of the clearest examples of this problem. Doctors, nurses, administrators, laboratories, pharmacies, and patients all depend on information moving between people and systems.",
+        desc2: "Too often, that information is scattered across disconnected workflows. More systems don't necessarily mean better care. What healthcare needs is better infrastructure. And that's where Curenium begins."
+      },
+      curenium: {
+        number: "04",
+        title: "Meet Curenium",
+        badge: "Flagship Clinical Platform",
+        headline: "Reduce the noise. Don't add to it.",
+        subtext: "Curenium is our first major step towards a simpler clinical infrastructure. An AI-orchestrated clinical platform designed to bring communication, collaboration, and healthcare workflows together.",
+        callout: "The goal isn't to make healthcare workers learn another complicated system. The goal is to make the work itself feel simpler.",
+        items: [
+          "Clinical communication",
+          "Patient information",
+          "Care coordination",
+          "Appointments & scheduling",
+          "Operational workflows",
+          "AI-assisted work"
+        ]
+      },
+      ai: {
+        number: "05",
+        title: "AI That Works With You",
+        headline: "AI should assist the work, not become the work.",
+        subtext: "AI shouldn't exist simply because it's possible. It should exist because it makes someone's work better.",
+        items: [
+          { title: "Surfacing Insights", desc: "Surfaces information and assists documentation right when decisions are made, without overwhelming the user." },
+          { title: "Supporting Decisions", desc: "Provides actionable suggestions while keeping human experts firmly in control." },
+          { title: "Transparency & Governance", desc: "Transparency, accountability, and appropriate human oversight are part of the product from the beginning." }
+        ]
+      },
+      ecosystem: {
+        number: "06 & 07",
+        title: "One Company. One Philosophy.",
+        headline: "Curenium is the beginning, not the whole story.",
+        subtext: "Healthcare is where we're proving the philosophy. The same thinking extends into other complex workflows:",
+        products: [
+          { name: "Curenium", desc: "Clinical and healthcare infrastructure", tag: "Healthcare" },
+          { name: "Plannorium Sign", desc: "Agreements, signatures, and verified consent", tag: "Agreements" },
+          { name: "Plannorium Identity", desc: "Trusted, sovereign identity infrastructure", tag: "Identity" },
+          { name: "Aenex", desc: "Intelligent infrastructure for organisations and teams", tag: "Operations" },
+          { name: "Fabrin", desc: "Connected end-to-end commerce, supply, and production flow", tag: "Commerce" }
+        ],
+        filterTitle: "The Plannorium Filter",
+        filterDesc: "Plannorium isn't a collection of unrelated software products. We're building an ecosystem around a common idea: Make complex work feel simple. Every product must answer four questions:",
+        questions: [
+          "Is it simpler?",
+          "Is it more connected?",
+          "Does it remove friction?",
+          "Does it help people do meaningful work better?"
+        ],
+        filterVerdict: "If the answer is no, we shouldn't build it."
+      },
+      commitments: {
+        number: "08",
+        title: "The Plannorium Way",
+        items: [
+          { rule: "Value Immediately", desc: "We don't want to overwhelm people with features. We want them to understand the value immediately." },
+          { rule: "Show, Don't Tell", desc: "We don't want to tell people that our technology is revolutionary. We want to show them." },
+          { rule: "Purposeful Intelligence", desc: "We don't want AI everywhere. We want intelligence where it actually matters." },
+          { rule: "Better Infrastructure", desc: "We don't want more software. We want better infrastructure." }
+        ]
+      },
+      threeActs: {
+        number: "09",
+        title: "The Story in Three Acts",
+        acts: [
+          {
+            act: "01",
+            title: "The World Is Too Complex",
+            titleLine1: "The World Is",
+            titleLine2: "Too Complex",
+            desc: "Important work is buried beneath fragmented systems, disconnected data, and friction."
+          },
+          {
+            act: "02",
+            title: "We Believe It Can Be Simpler",
+            titleLine1: "We Believe It",
+            titleLine2: "Can Be Simpler",
+            desc: "Technology should connect the pieces, reduce the noise, and help people focus on what matters."
+          },
+          {
+            act: "03",
+            title: "We're Building That Infrastructure",
+            titleLine1: "We're Building",
+            titleLine2: "That Infrastructure",
+            desc: "Plannorium is building that infrastructure, and Curenium is where the story begins."
+          }
+        ]
+      },
+      closing: {
+        number: "10",
+        tagline: "The Closing",
+        headline: "Build less noise. Build what matters.",
+        subtext: "Plannorium is building infrastructure for a simpler way to work. It starts with healthcare. It starts with Curenium. But it doesn't end there. Because whether we're helping a clinician coordinate care, a business execute an agreement, or an organisation manage its knowledge and identity, the ambition remains the same:",
+        pillars: [
+          "Less complexity.",
+          "More clarity.",
+          "Better work."
+        ],
+        ctaEcosystem: "Explore Ecosystem",
+        ctaRoadmap: "View Roadmap",
+        ctaManifesto: "Read Manifesto"
       }
     },
 
@@ -170,18 +313,18 @@ export const translations = {
       backToEcosystem: "Home",
       tagline: "Our Vision",
       title: "Building",
-      titleAccent: "Connected Tools",
-      titleSuffix: "for Real Work.",
-      description: "Plannorium brings healthcare, commerce, documents, and identity into one product family that works together.",
+      titleAccent: "Connected Infrastructure",
+      titleSuffix: "where Complexity is Unavoidable.",
+      description: "Plannorium exists to build the infrastructure that makes important work simpler, more connected, and more intelligent. We are proving the philosophy in healthcare and expanding across complex workflows.",
       northStar: {
         title: "Our Direction",
-        text1: "Our goal is to reduce the number of disconnected systems that teams rely on every day.",
-        text2: "When tools share identity and information, people spend less time moving data around and more time doing useful work."
+        text1: "The problem isn't a lack of software; it's that software often creates more complexity than it removes. We build for environments where people shouldn't spend their day managing fragmented systems.",
+        text2: "When infrastructure works quietly in the background, professionals can focus their full attention on what actually matters."
       },
       pillars: [
-        { title: "Data Where It Belongs", desc: "Infrastructure should respect local data requirements without limiting how organizations grow." },
-        { title: "Useful Automation", desc: "Automation should remove repetitive steps and leave important decisions with people." },
-        { title: "User-Controlled Identity", desc: "A secure Plannorium ID gives each person consistent control over access to their data." }
+        { title: "Infrastructure Over Noise", desc: "We don't want more software. We build cohesive, reliable infrastructure that connects fragmented systems." },
+        { title: "AI That Assists The Work", desc: "AI shouldn't exist simply because it's possible. It exists to assist documentation and surface insights while keeping humans in control." },
+        { title: "User-Controlled Identity", desc: "A secure Plannorium ID gives each person consistent control over access to their data and workflows." }
       ],
       roadmapTitle: "2030 Roadmap",
       milestones: [
@@ -194,15 +337,15 @@ export const translations = {
       backToEcosystem: "Home",
       title: "The",
       titleAccent: "Manifesto.",
-      quote: "Software should reduce the work around the work.",
-      text1: "Plannorium started with a practical problem: teams lose time when important information is spread across tabs, spreadsheets, and systems that do not communicate.",
-      text2: "We build focused products that share the right context, keep people in control, and make routine work easier to complete.",
+      quote: "Build less noise. Build what matters.",
+      text1: "The world has more software than ever, yet important work still feels fragmented. Teams spend precious hours managing technology instead of doing the work that matters.",
+      text2: "At Plannorium, we believe technology should reduce complexity, not add to it. We build infrastructure that connects the pieces, works quietly in the background, and makes complex work feel simple.",
       values: [
-        { title: "Clear by Default", desc: "A good interface makes the next action obvious and removes anything that gets in the way." },
-        { title: "Privacy Built In", desc: "Every product should protect sensitive information from the start." },
-        { title: "Work That Flows", desc: "People should be able to move between tasks without re-entering the same information." }
+        { title: "Reduce the Noise", desc: "We don't overwhelm people with features. Technology should be clear, intuitive, and get out of the way." },
+        { title: "AI That Assists, Not Replaces", desc: "AI should assist the work, not become the work. Transparency, accountability, and appropriate human oversight are built in." },
+        { title: "Connected Infrastructure", desc: "Not a collection of unrelated apps, but a unified ecosystem where information flows without friction." }
       ],
-      footerQuote: "Build useful tools. Make them work together."
+      footerQuote: "Less complexity. More clarity. Better work."
     },
     compliance: {
       backToEcosystem: "Home",
@@ -512,13 +655,13 @@ export const translations = {
       },
       philosophy: {
         tagline: "Our Philosophy",
-        line1: "Legacy systems are",
-        line1Accent: "FRAGMENTED.",
-        line2: "Growing organizations deserve",
-        line2Accent: "CONNECTED SYSTEMS.",
-        line3: "We build the digital instruments",
-        line3Accent: "THAT POWER PROGRESS.",
-        subtext: "We build practical software that helps teams share information, make decisions, and keep work moving."
+        line1: "Technology should reduce complexity,",
+        line1Accent: "NOT ADD TO IT.",
+        line2: "We build the infrastructure",
+        line2Accent: "THAT MAKES WORK SIMPLE.",
+        line3: "Less noise, more clarity,",
+        line3Accent: "BETTER WORK.",
+        subtext: "Plannorium exists to build the infrastructure that makes important work simpler, more connected, and more intelligent."
       },
       protocol: {
         tagline: "How It Connects",
@@ -563,6 +706,7 @@ export const translations = {
     navigation: {
       brand: "بلانوريوم",
       links: {
+        about: "من نحن",
         philosophy: "فلسفتنا",
         products: "منتجاتنا",
         protocol: "كيف تترابط",
@@ -621,13 +765,13 @@ export const translations = {
       tagline: "خارطة الطريق",
       title: "ما يأتي",
       titleAccent: "بعد ذلك.",
-      description: "ما أنجزناه، وما نعمل عليه الآن، وما يأتي بعد ذلك.",
+      description: "ما أنجزناه، وما نعمل عليه الآن، وما يأتي بعد ذلك، لهندسة بنية تحتية تجعل العمل المعقد يبدو بسيطاً.",
       items: [
-        "2025: تأسيس بلانوريوم.",
-        "سبتمبر 2026: إطلاق Plannorium Sign للجمهور.",
-        "سبتمبر 2026: بدء البرنامج التجريبي لكورينيوم.",
-        "أوائل نوفمبر 2026: إطلاق أينكس للجمهور.",
-        "المستقبل: أدوات أكثر ترابطاً لعمليات الرعاية الصحية والأعمال.",
+        "2025: تأسيس بلانوريوم، وضع الأساس لبنية تحتية أبسط وأكثر ترابطاً.",
+        "سبتمبر 2026: إطلاق Plannorium Sign للجمهور، بنية تحتية موثوقة للاتفاقيات والموافقات.",
+        "سبتمبر 2026: بدء البرنامج التجريبي لكورينيوم، منصة سريرية منسقة بالذكاء الاصطناعي لتقليل الضجيج الطبي.",
+        "أوائل نوفمبر 2026: إطلاق أينكس للجمهور، مساحة عمل ذكية لإدارة المعرفة المؤسسية.",
+        "المستقبل: المزيد من الأدوات المترابطة للرعاية الصحية والأعمال، لتقليل الضجيج وبناء ما يهم.",
       ],
 
       phase: "مرحلة",
@@ -695,6 +839,7 @@ export const translations = {
         legal: "قانوني"
       },
       companyLinks: {
+        about: "من نحن",
         vision: "الرؤية",
         manifesto: "البيان",
         ecosystem: "المنظومة",
@@ -706,6 +851,147 @@ export const translations = {
         terms: "الشروط",
         compliance: "الامتثال",
         security: "الأمان"
+      }
+    },
+
+    about: {
+      backToHome: "العودة للرئيسية",
+      tagline: "قصة علامتنا التجارية",
+      hero: {
+        title: "نؤمن بأن التكنولوجيا يجب أن تجعل",
+        titleAccent: "العمل المعقد يبدو بسيطاً.",
+        subtext: "توجد بلانوريوم لبناء البنية التحتية التي تجعل العمل المهم أكثر بساطة وترابطاً وذكاءً. نحن نبني لقطاعات يكون فيها التعقيد أمراً لا مفر منه، لكن تجربة إدارة ذلك التعقيد لا يجب أن تكون كذلك."
+      },
+      stats: [
+        { value: "01 معيار", label: "تقليل الضجيج، لا الإضافة إليه" },
+        { value: "05 منتجات", label: "مترابطة عبر منظومة رقمية موحدة" },
+        { value: "100%", label: "إشراف بشري كامل وشفافية مطلقة" }
+      ],
+      problem: {
+        number: "01",
+        title: "المشكلة",
+        headline: "يمتلك العالم برمجيات أكثر من أي وقت مضى. ومع ذلك، لا يزال العمل المهم يبدو مجزأً.",
+        desc1: "يتنقل الناس بين أنظمة مختلفة. تدفن المعلومات. تصبح الاتصالات مشوشة ومزعجة. تقضي الفرق وقتاً في إدارة التكنولوجيا بدلاً من إنجاز العمل الحقيقي المهم.",
+        desc2: "في البيئات الحساسة والمنظمة، يصبح هذا الأمر أكثر خطورة وتأثيراً. المشكلة ليست نقصاً في التكنولوجيا؛ بل أن التكنولوجيا غالباً ما تخلق تعقيداً يفوق ما تزيله.",
+        points: [
+          { title: "سير عمل مجزأ", desc: "معرفة حيوية محاصرة داخل تطبيقات معزولة وعلامات تبويب غير مترابطة." },
+          { title: "ضجيج الاتصال", desc: "محادثات وتنبيهات وقرارات منفصلة تماماً عن السياق التشغيلي الفعلي." },
+          { title: "الإرهاق الإدراكي", desc: "قضاء ساعات طويلة في إدارة الأدوات بدلاً من خدمة المرضى أو العملاء أو المنظمات." }
+        ]
+      },
+      belief: {
+        number: "02",
+        title: "ما نؤمن به",
+        headline: "في بلانوريوم، نؤمن بأنه يجب أن تكون هناك طريقة أفضل.",
+        desc: "يجب أن تقلل التكنولوجيا من التعقيد، لا أن تضيف إليه. يجب أن تبدو واضحة ومترابطة، وأن تعمل بهدوء في الخلفية بينما يركز الناس على ما يهم حقاً.",
+        standard: "هذا هو المعيار الذي نبني من أجله."
+      },
+      healthcare: {
+        number: "03",
+        title: "من أين نبدأ: الرعاية الصحية",
+        headline: "إثبات فلسفتنا حيث تكون الرهانات في أعلى مستوياتها.",
+        desc1: "تعد الرعاية الصحية أحد أوضح الأمثلة على هذه المشكلة. يعتمد الأطباء والممرضون والإداريون والمختبرات والصيدليات والمرضى جميعاً على انتقال المعلومات بين الأشخاص والأنظمة.",
+        desc2: "في كثير من الأحيان، تتشتت هذه المعلومات عبر مسارات عمل مفككة. كثرة الأنظمة لا تعني بالضرورة رعاية أفضل؛ ما تحتاجه الرعاية الصحية حقاً هو بنية تحتية أفضل. وهنا تبدأ كورينيوم."
+      },
+      curenium: {
+        number: "04",
+        title: "تعرف على كورينيوم",
+        badge: "منصتنا السريرية الرائدة",
+        headline: "تقليل الضجيج. لا الإضافة إليه.",
+        subtext: "كورينيوم هي خطوتنا الكبرى الأولى نحو بنية تحتية سريرية أكثر بساطة. منصة سريرية منسقة بالذكاء الاصطناعي مصممة للجمع بين الاتصال والتعاون ومسارات العمل الصحية معاً.",
+        callout: "الهدف ليس إجبار ممارسي الرعاية الصحية على تعلم نظام معقد آخر، بل جعل العمل نفسه يبدو أبسط وأوضح.",
+        items: [
+          "الاتصال السريري",
+          "معلومات المريض",
+          "تنسيق الرعاية",
+          "المواعيد والجداول",
+          "سير العمليات التشغيلية",
+          "العمل المدعوم بالذكاء الاصطناعي"
+        ]
+      },
+      ai: {
+        number: "05",
+        title: "ذكاء اصطناعي يعمل معك",
+        headline: "يجب أن يساعد الذكاء الاصطناعي العمل، لا أن يتحول هو إلى العمل.",
+        subtext: "لا ينبغي للذكاء الاصطناعي أن يوجد لمجرد أنه ممكن، بل يجب أن يوجد لأنه يجعل عمل شخص ما أفضل وأكثر دقة.",
+        items: [
+          { title: "إظهار الرؤى بدقة", desc: "استخراج المعلومات السريرية والتشغيلية ذات الصلة في اللحظة التي يتم فيها اتخاذ القرارات دون إغراق المستخدم." },
+          { title: "دعم القرارات العملية", desc: "تقديم اقتراحات قابلة للتنفيذ مع إبقاء الخبراء البشريين مسيطرين تماماً على القرارات." },
+          { title: "الشفافية والمساءلة", desc: "مبني مع إسناد واضح ومساءلة دقيقة وإشراف بشري ملائم كجزء أصيل من المنتج منذ البداية." }
+        ]
+      },
+      ecosystem: {
+        number: "06 & 07",
+        title: "شركة واحدة. فلسفة واحدة.",
+        headline: "كورينيوم هي البداية، وليست القصة بأكملها.",
+        subtext: "الرعاية الصحية هي المكان الذي نثبت فيه فلسفتنا، والتفكير ذاته يمتد إلى بيئات أخرى معقدة عبر منظومتنا:",
+        products: [
+          { name: "كورينيوم", desc: "البنية التحتية السريرية والرعاية الصحية", tag: "رعاية صحية" },
+          { name: "بلانوريوم ساين", desc: "الاتفاقيات والتوقيعات والموافقات القانونية الموثوقة", tag: "الموافقات" },
+          { name: "بلانوريوم آيدنتيتي", desc: "بنية تحتية موثوقة للهوية الرقمية والخصوصية السيادية", tag: "الهوية" },
+          { name: "أينكس", desc: "مساحة عمل ذكية ومعرفة المؤسسات والفرق", tag: "العمليات" },
+          { name: "فابرين", desc: "تدفق التجارة والإنتاج وسلسلة التوريد المتكاملة", tag: "التجارة" }
+        ],
+        filterTitle: "معيار بلانوريوم",
+        filterDesc: "بلانوريوم ليست مجموعة عشوائية من منتجات البرمجيات غير المترابطة. نحن نبني منظومة متكاملة حول فكرة واحدة: جعل العمل المعقد بسيطاً. يجب على كل منتج نبنيه أن يجيب على أربعة أسئلة:",
+        questions: [
+          "هل هو أبسط؟",
+          "هل هو أكثر ترابطاً؟",
+          "هل يزيل الاحتكاك والتعقيد؟",
+          "هل يساعد الناس على أداء عمل ذي معنى بشكل أفضل؟"
+        ],
+        filterVerdict: "إذا كانت الإجابة لا، فلن نقوم ببنائه."
+      },
+      commitments: {
+        number: "08",
+        title: "طريقة بلانوريوم",
+        items: [
+          { rule: "قيمة فورية", desc: "لا نريد إرباك الناس بالميزات الكثيرة؛ نريدهم أن يدركوا القيمة الحقيقية فوراً." },
+          { rule: "إثبات بالفعل لا القول", desc: "لا نريد أن نخبر الناس بأن تقنيتنا ثورية، بل نريد أن نثبت ذلك لهم عملياً." },
+          { rule: "ذكاء هادف حيث يهم", desc: "لا نريد الذكاء الاصطناعي في كل زاوية، بل نريد الذكاء حيث يحدث فرقاً جوهرياً." },
+          { rule: "بنية تحتية أفضل", desc: "لا نريد المزيد من البرمجيات؛ بل نريد بنية تحتية أفضل وأكثر متانة." }
+        ]
+      },
+      threeActs: {
+        number: "09",
+        title: "القصة في ثلاثة فصول",
+        acts: [
+          {
+            act: "01",
+            title: "العالم أصبح شديد التعقيد",
+            titleLine1: "العالم أصبح",
+            titleLine2: "شديد التعقيد",
+            desc: "العمل المهم مدفون تحت أنظمة مجزأة، ومعلومات مفككة، واحتكاكات غير ضرورية."
+          },
+          {
+            act: "02",
+            title: "نؤمن بأنه يمكن أن يكون أبسط",
+            titleLine1: "نؤمن بأنه",
+            titleLine2: "يمكن أن يكون أبسط",
+            desc: "يجب على التكنولوجيا ربط الأجزاء، وتقليل الضوضاء، ومساعدة الناس على التركيز على ما يهم."
+          },
+          {
+            act: "03",
+            title: "نحن نبني تلك البنية التحتية",
+            titleLine1: "نحن نبني",
+            titleLine2: "تلك البنية التحتية",
+            desc: "تبني بلانوريوم تلك البنية التحتية، ومنصة كورينيوم هي حيث تبدأ القصة."
+          }
+        ]
+      },
+      closing: {
+        number: "10",
+        tagline: "الختام",
+        headline: "ابنِ ضجيجاً أقل. ابنِ ما يهم حقاً.",
+        subtext: "تبني بلانوريوم بنية تحتية لطريقة أبسط في العمل. يبدأ الأمر بالرعاية الصحية وبكورينيوم، ولكن سواء كنا نساعد طبيباً في تنسيق الرعاية، أو شركة في توقيع اتفاقية، أو مؤسسة في إدارة معرفتها وهويتها، فإن طموحنا يظل ثابتاً:",
+        pillars: [
+          "تعقيد أقل.",
+          "وضوح أكبر.",
+          "عمل أفضل وأكثر إتقاناً."
+        ],
+        ctaEcosystem: "استكشاف المنظومة",
+        ctaRoadmap: "عرض خارطة الطريق",
+        ctaManifesto: "قراءة البيان"
       }
     },
 
@@ -725,18 +1011,18 @@ export const translations = {
       backToEcosystem: "الرئيسية",
       tagline: "رؤيتنا",
       title: "نبني",
-      titleAccent: "أدوات مترابطة",
-      titleSuffix: "للعمل الحقيقي.",
-      description: "تجمع بلانوريوم الرعاية الصحية والتجارة والمستندات والهوية في عائلة واحدة من المنتجات المترابطة.",
+      titleAccent: "بنية تحتية مترابطة",
+      titleSuffix: "حيث يكون التعقيد حتمياً.",
+      description: "توجد بلانوريوم لبناء البنية التحتية التي تجعل العمل المهم أكثر بساطة وترابطاً وذكاءً. نثبت فلسفتنا في الرعاية الصحية ونتوسع عبر كل سير عمل معقد.",
       northStar: {
         title: "اتجاهنا",
-        text1: "هدفنا هو تقليل عدد الأنظمة المنفصلة التي تعتمد عليها الفرق كل يوم.",
-        text2: "عندما تشترك الأدوات في الهوية والمعلومات، يقضي الناس وقتاً أقل في نقل البيانات ووقتاً أطول في العمل المفيد."
+        text1: "المشكلة ليست نقصاً في البرمجيات، بل أن البرمجيات غالباً ما تخلق تعقيداً أكثر مما تزيله. نحن نبني لبيئات لا ينبغي أن يقضي فيها الناس يومهم في إدارة أنظمة مجزأة.",
+        text2: "عندما تعمل البنية التحتية بهدوء في الخلفية، يمكن للمحترفين تركيز كامل اهتمامهم على ما يهم حقاً."
       },
       pillars: [
-        { title: "البيانات في مكانها الصحيح", desc: "يجب أن تحترم البنية التحتية متطلبات البيانات المحلية دون تقييد نمو المؤسسات." },
-        { title: "أتمتة مفيدة", desc: "يجب أن تزيل الأتمتة الخطوات المتكررة وتترك القرارات المهمة للناس." },
-        { title: "هوية يتحكم بها المستخدم", desc: "تمنح هوية بلانوريوم الآمنة كل شخص تحكماً ثابتاً في الوصول إلى بياناته." }
+        { title: "بنية تحتية تفوق الضجيج", desc: "لا نريد المزيد من البرمجيات؛ نحن نبني بنية تحتية متماسكة وموثوقة تربط الأنظمة المجزأة بسلاسة." },
+        { title: "ذكاء اصطناعي يساعد العمل", desc: "لا ينبغي للذكاء الاصطناعي أن يوجد لمجرد أنه ممكن، بل ليساعد في التوثيق واستخراج الرؤى مع إبقاء التحكم الكامل بيد الإنسان." },
+        { title: "هوية يتحكم بها المستخدم", desc: "تمنح هوية بلانوريوم الآمنة كل شخص تحكماً ثابتاً في الوصول إلى بياناته وسير عمله." }
       ],
       roadmapTitle: "خارطة طريق 2030",
       milestones: [
@@ -749,15 +1035,15 @@ export const translations = {
       backToEcosystem: "الرئيسية",
       title: "البيان",
       titleAccent: "بيان.",
-      quote: "يجب أن تقلل البرمجيات العمل المحيط بالعمل الأساسي.",
-      text1: "بدأت بلانوريوم من مشكلة عملية: تضيع الفرق وقتها عندما تتوزع المعلومات المهمة بين علامات التبويب والجداول والأنظمة التي لا تتواصل.",
-      text2: "نبني منتجات مركزة تشترك في السياق المناسب، وتبقي الناس مسيطرين، وتجعل العمل اليومي أسهل.",
+      quote: "ابنِ ضجيجاً أقل. ابنِ ما يهم حقاً.",
+      text1: "يمتلك العالم برمجيات أكثر من أي وقت مضى، ومع ذلك لا يزال العمل المهم يبدو مجزأً. تقضي الفرق ساعات ثمينة في إدارة التكنولوجيا بدلاً من إنجاز العمل الحقيقي المهم.",
+      text2: "في بلانوريوم، نؤمن بأن التكنولوجيا يجب أن تقلل التعقيد لا أن تزيد منه. نبني بنية تحتية تربط الأجزاء، وتعمل بهدوء في الخلفية، وتجعل العمل المعقد يبدو بسيطاً.",
       values: [
-        { title: "الوضوح أولاً", desc: "توضح الواجهة الجيدة الخطوة التالية وتزيل ما يعطل العمل." },
-        { title: "الخصوصية من البداية", desc: "يجب أن يحمي كل منتج المعلومات الحساسة منذ البداية." },
-        { title: "عمل يتدفق بسلاسة", desc: "يجب أن ينتقل الناس بين المهام دون إعادة إدخال المعلومات نفسها." }
+        { title: "تقليل الضجيج", desc: "لا نربك الناس بالميزات الكثيرة؛ يجب أن تكون التكنولوجيا واضحة وبديهية وتفسح المجال للإنجاز." },
+        { title: "ذكاء اصطناعي يعاون ولا يستبدل", desc: "يجب أن يساعد الذكاء الاصطناعي العمل لا أن يتحول هو إلى العمل. الشفافية والمساءلة والإشراف البشري أمور متأصلة من البداية." },
+        { title: "بنية تحتية مترابطة", desc: "ليست مجموعة من التطبيقات المنفصلة، بل منظومة موحدة تتدفق فيها المعلومات بسلاسة تامة." }
       ],
-      footerQuote: "نبني أدوات مفيدة ونجعلها تعمل معاً."
+      footerQuote: "تعقيد أقل. وضوح أكبر. عمل أفضل وأكثر إتقاناً."
     },
     compliance: {
       backToEcosystem: "الرئيسية",
@@ -1067,13 +1353,13 @@ export const translations = {
       },
       philosophy: {
         tagline: "فلسفتنا",
-        line1: "الأنظمة القديمة هي",
-        line1Accent: "مجزأة.",
-        line2: "المؤسسات النامية تستحق",
-        line2Accent: "أنظمة مترابطة.",
-        line3: "نحن نبني الأدوات الرقمية",
-        line3Accent: "التي تدفع بالتقدم.",
-        subtext: "نبني برمجيات عملية تساعد الفرق على مشاركة المعلومات واتخاذ القرارات واستمرار العمل."
+        line1: "يجب أن تقلل التكنولوجيا من التعقيد،",
+        line1Accent: "لا أن تضيف إليه.",
+        line2: "نحن نبني البنية التحتية",
+        line2Accent: "التي تجعل العمل بسيطاً.",
+        line3: "ضجيج أقل، وضوح أكبر،",
+        line3Accent: "وعمل أكثر إتقاناً.",
+        subtext: "توجد بلانوريوم لبناء البنية التحتية التي تجعل العمل المهم أكثر بساطة وترابطاً وذكاءً."
       },
       protocol: {
         tagline: "كيف تترابط",

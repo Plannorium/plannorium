@@ -5,26 +5,29 @@ import Link from "next/link";
 import { ArrowLeft, Target, Globe, Cpu, Users } from "lucide-react";
 import { motion } from "framer-motion";
 import { useLanguage } from "@/contexts/LanguageContext";
-
+import PremiumNavbar from "@/components/premium/PremiumNavbar";
+import PremiumFooter from "@/components/premium/PremiumFooter";
 
 export default function Vision() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
+  const isRtl = language === "ar";
   const visionT = (key: string) => t(`vision.${key}`);
 
   return (
-    <div className="min-h-screen bg-obsidian text-mercury/80 selection:bg-brand/30 selection:text-brand">
+    <div className="min-h-screen bg-obsidian text-mercury/80 selection:bg-brand/30 selection:text-brand overflow-x-hidden">
+      <PremiumNavbar />
       <div className="fixed inset-0 pointer-events-none z-0">
         <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_50%_0%,rgba(16,185,129,0.05)_0%,transparent_70%)]" />
       </div>
 
-      <div className="relative z-10 max-w-5xl mx-auto px-6 py-12 md:py-32">
+      <div className="relative z-10 max-w-5xl mx-auto px-6 pt-32 pb-12 md:pb-24">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           className="mb-24 text-left"
         >
           <Link href="/" className="inline-flex items-center gap-2 text-brand font-bold mb-12 hover:text-white transition-colors group">
-            <ArrowLeft size={16} className="group-hover:-translate-x-1 transition-transform" />
+            <ArrowLeft size={16} className={`${isRtl ? "rotate-180 group-hover:translate-x-1" : "group-hover:-translate-x-1"} transition-transform`} />
             {visionT("backToEcosystem")}
           </Link>
           <span className="text-brand font-bold tracking-[0.4em] uppercase text-xs mb-6 block">{visionT("tagline")}</span>
@@ -81,7 +84,7 @@ export default function Vision() {
            </div>
         </section>
       </div>
+      <PremiumFooter />
     </div>
-
   );
 }

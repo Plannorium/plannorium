@@ -5,19 +5,22 @@ import Link from "next/link";
 import { ArrowLeft, Quote, Feather, ShieldCheck, Zap } from "lucide-react";
 import { motion } from "framer-motion";
 import { useLanguage } from "@/contexts/LanguageContext";
-
+import PremiumNavbar from "@/components/premium/PremiumNavbar";
+import PremiumFooter from "@/components/premium/PremiumFooter";
 
 export default function Manifesto() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
+  const isRtl = language === "ar";
   const manifestoT = (key: string) => t(`manifesto.${key}`);
 
   return (
-    <div className="min-h-screen bg-obsidian text-mercury/80 selection:bg-brand/30 selection:text-brand">
+    <div className="min-h-screen bg-obsidian text-mercury/80 selection:bg-brand/30 selection:text-brand overflow-x-hidden">
+      <PremiumNavbar />
       <div className="fixed inset-0 pointer-events-none z-0">
         <div className="absolute inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-20 mix-blend-overlay" />
       </div>
 
-      <div className="relative z-10 max-w-4xl mx-auto px-6 py-12 md:py-32">
+      <div className="relative z-10 max-w-4xl mx-auto px-6 pt-32 pb-12 md:pb-24">
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -75,7 +78,7 @@ export default function Manifesto() {
           </section>
         </div>
       </div>
+      <PremiumFooter />
     </div>
-
   );
 }
