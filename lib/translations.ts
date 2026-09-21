@@ -94,6 +94,20 @@ export const translations = {
             instagram: "https://www.instagram.com/m_planner_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
           }
         },
+        {
+          name: "Gavin Hendriks",
+          role: "Chief Operations & Automation Engineer",
+          social: {
+            linkedin: "https://www.linkedin.com/in/gavin-hendriks/"
+          }
+        },
+        {
+          name: "Bolu Oyewale",
+          role: "Chief Technology Officer",
+          social: {
+            linkedin: "https://www.linkedin.com/in/boluoyewale/"
+          }
+        },
       ],
       supporting:
         "Leadership shaping Plannorium's product vision and long-term direction.",
@@ -794,6 +808,20 @@ export const translations = {
             linkedin: "https://www.linkedin.com/in/mustapha-shuaibu-91037a1b7/",
             // twitter: "https://x.com/_mussan_planner?s=21",
             instagram: "https://www.instagram.com/m_planner_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+          }
+        },
+        {
+          name: "غافن هندريكس",
+          role: "رئيس هندسة العمليات والأتمتة",
+          social: {
+            linkedin: "https://www.linkedin.com/in/gavin-hendriks/"
+          }
+        },
+        {
+          name: "بولو أوييوالي",
+          role: "الرئيس التنفيذي للتكنولوجيا",
+          social: {
+            linkedin: "https://www.linkedin.com/in/boluoyewale/"
           }
         },
       ],

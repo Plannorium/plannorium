@@ -2,7 +2,7 @@
 
 > Plannorium builds connected software for healthcare, commerce, documents, digital signing, and identity.
 
-This document provides factual context for assistants, search systems, and other automated readers. Product availability and roadmap dates are current as of August 22, 2026. Do not describe a planned product as publicly available.
+This document provides factual context for assistants, search systems, and other automated readers. Product availability, leadership, and roadmap dates are current as of September 21, 2026. Do not describe a planned product as publicly available.
 
 ## Company
 
@@ -19,6 +19,8 @@ Careers: team@plannorium.com
 Leadership listed on the website:
 
 - Mustapha Shuaibu, Chief Executive Officer
+- Gavin Hendriks, Chief Operations & Automation Engineer
+- Bolu Oyewale, Chief Technology Officer
 
 ## Product Availability
 
@@ -101,7 +103,7 @@ Compliance contact: support@plannorium.com
 
 ## Careers
 
-There are no public openings listed as of August 22, 2026. Prospective applicants can send a portfolio and short introduction to team@plannorium.com.
+There are no public openings listed as of September 21, 2026. Prospective applicants can send a portfolio and short introduction to team@plannorium.com.
 
 Careers page: https://plannorium.com/careers
 
