@@ -96,7 +96,7 @@ export const translations = {
         },
         {
           name: "Gavin Hendriks",
-          role: "COO",
+          role: "Chief Operating Officer",
           social: {
             linkedin: "https://www.linkedin.com/in/gavin-hendriks/"
           }
@@ -812,7 +812,7 @@ export const translations = {
         },
         {
           name: "غافن هندريكس",
-          role: "COO",
+          role: "الرئيس التنفيذي للعمليات",
           social: {
             linkedin: "https://www.linkedin.com/in/gavin-hendriks/"
           }
