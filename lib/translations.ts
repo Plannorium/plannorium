@@ -96,7 +96,7 @@ export const translations = {
         },
         {
           name: "Gavin Hendriks",
-          role: "Chief Operations & Automation Engineer",
+          role: "COO",
           social: {
             linkedin: "https://www.linkedin.com/in/gavin-hendriks/"
           }
@@ -812,7 +812,7 @@ export const translations = {
         },
         {
           name: "غافن هندريكس",
-          role: "رئيس هندسة العمليات والأتمتة",
+          role: "COO",
           social: {
             linkedin: "https://www.linkedin.com/in/gavin-hendriks/"
           }
