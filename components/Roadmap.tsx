@@ -93,13 +93,33 @@ export default function Roadmap() {
                     </p>
                     
                      <div className="mt-8 flex items-center gap-6">
-                       <div className="flex">
-                          <img 
-                            src="/planner.jpeg" 
-                            alt="Mustapha Shuaibu" 
-                            className={`w-10 h-10 rounded-full border-2 border-obsidian object-cover transition-all duration-300 ${index > 2 ? 'grayscale opacity-50' : 'grayscale hover:grayscale-0'}`}
-                          />
-                       </div>
+                        <div className="flex -space-x-2.5">
+                          {index === 0 ? (
+                            <img 
+                              src="/team-mustapha.png" 
+                              alt="Mustapha Shuaibu" 
+                              title="Mustapha Shuaibu"
+                              className="w-10 h-10 rounded-full border-2 border-obsidian object-cover transition-all duration-300 grayscale hover:grayscale-0 relative z-10"
+                            />
+                          ) : (
+                            [
+                              { name: "Mustapha Shuaibu", image: "/team-mustapha.png" },
+                              { name: "Gavin Hendriks", image: "/team-gavin.png" },
+                              { name: "Bolu Oyewale", image: "/team-bolu.png" },
+                            ].map((member, mIdx) => (
+                              <img 
+                                key={member.name}
+                                src={member.image} 
+                                alt={member.name} 
+                                title={member.name}
+                                className={`w-10 h-10 rounded-full border-2 border-obsidian object-cover transition-all duration-300 hover:scale-110 hover:z-30 relative ${
+                                  index > 2 ? 'grayscale opacity-60' : 'grayscale hover:grayscale-0'
+                                }`}
+                                style={{ zIndex: 10 - mIdx }}
+                              />
+                            ))
+                          )}
+                        </div>
                        {(index === 1 || index === 2) && (
                          <span className="text-xs font-bold text-brand animate-pulse uppercase tracking-widest">
                             {t("roadmap.researching")}
