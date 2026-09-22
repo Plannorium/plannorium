@@ -34,7 +34,7 @@ export default function PremiumHero() {
 
     // Parallax effect on scroll
     gsap.to(".hero-bg", {
-      yPercent: 30,
+      yPercent: 15,
       ease: "none",
       scrollTrigger: {
         trigger: containerRef.current,
@@ -48,7 +48,7 @@ export default function PremiumHero() {
   return (
     <section 
       ref={containerRef}
-      className="relative min-h-screen w-full flex items-center justify-center overflow-hidden bg-obsidian pt-20"
+      className="relative min-h-[680px] lg:min-h-screen max-h-[1200px] 2xl:max-h-[1400px] w-full flex items-center justify-center overflow-hidden bg-obsidian pt-20"
     >
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
@@ -58,10 +58,11 @@ export default function PremiumHero() {
           fill
           priority
           sizes="100vw"
-          className="hero-bg object-cover object-center scale-110"
+          className="hero-bg object-cover object-center scale-125"
         />
         <div className="absolute inset-0 bg-linear-to-b from-obsidian/75 via-obsidian/45 to-obsidian" />
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(10,10,11,0.3),rgba(10,10,11,0.72))]" />
+        <div className="absolute inset-x-0 bottom-0 h-48 bg-linear-to-t from-obsidian via-obsidian/80 to-transparent pointer-events-none" />
       </div>
 
       {/* Content */}

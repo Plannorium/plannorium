@@ -15,9 +15,9 @@ Plannorium Ltd is a UK-registered technology company (71-75 Shelton Street, Lond
 
 ## Products
 
-- [Curenium](https://curenium.plannorium.com): Healthcare operations software. The pilot starts in September 2026; it is not yet publicly available.
-- [Plannorium Sign](https://sign.plannorium.com): Digital signing with identity verification. Public launch is planned for September 2026.
-- [Aenex](https://aenex.plannorium.com): A structured workspace for documents, tables, and workflows. Public launch is planned for early November 2026.
+- [Curenium](https://curenium.plannorium.com): Healthcare operations software. The pilot starts in October 2026; it is not yet publicly available.
+- [Plannorium Sign](https://sign.plannorium.com): Digital signing with identity verification. Public launch is planned for October 2026.
+- [Aenex](https://aenex.plannorium.com): A structured workspace for documents, tables, and workflows. Public launch is planned for December 2026.
 - [Plannorium ID](https://id.plannorium.com): Secure identity and access across Plannorium products.
 - [Fabrin](https://fabrin.plannorium.com): End to end market flow tool connecting producers, wholesalers, distributors, tailors, and retailers. It is under development, with no public launch date announced.
 

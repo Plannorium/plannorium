@@ -80,7 +80,7 @@ export default function PremiumPhilosophy() {
     <section 
       id="philosophy"
       ref={containerRef}
-      className="relative py-40 bg-obsidian overflow-hidden"
+      className="relative py-28 md:py-36 2xl:py-44 bg-obsidian overflow-hidden"
     >
       {/* Background Texture */}
       <div className="absolute inset-0 opacity-10">
@@ -91,8 +91,11 @@ export default function PremiumPhilosophy() {
         <div className="absolute inset-0 bg-obsidian/80" />
       </div>
 
+      {/* Top transition blend from Hero */}
+      <div className="absolute inset-x-0 top-0 h-32 bg-linear-to-b from-obsidian via-obsidian/60 to-transparent pointer-events-none" />
+
       <div className="container relative z-10 px-6 mx-auto">
-        <div ref={textRef} className="max-w-4xl">
+        <div ref={textRef} className="max-w-4xl 2xl:max-w-5xl">
           <span className="inline-block text-brand font-bold tracking-[0.3em] uppercase text-xs mb-10 philosophy-line">
             {t("landing.philosophy.tagline")}
           </span>
@@ -101,7 +104,7 @@ export default function PremiumPhilosophy() {
             {manifesto.map((line, i) => (
               <div 
                 key={i} 
-                className={`philosophy-line text-4xl md:text-6xl lg:text-7xl font-display font-bold leading-tight ${
+                className={`philosophy-line text-4xl md:text-6xl lg:text-7xl 2xl:text-8xl font-display font-bold leading-tight ${
                   line.accent ? 'text-gradient-brand' : 'text-white'
                 }`}
               >
@@ -115,8 +118,8 @@ export default function PremiumPhilosophy() {
           </div>
 
 
-          <div className="mt-20 philosophy-line">
-             <p className="text-xl text-mercury/40 max-w-2xl leading-relaxed">
+          <div className="mt-16 md:mt-20 philosophy-line">
+             <p className="text-xl 2xl:text-2xl text-mercury/40 max-w-2xl 2xl:max-w-3xl leading-relaxed">
                {(t("landing.philosophy.subtext") as string).split(" ").map((word: string, i: number) => (
                  <motion.span
                     key={i}

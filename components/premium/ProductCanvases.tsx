@@ -20,8 +20,8 @@ export default function ProductCanvases() {
     {
       id: 'curenium',
       name: t("products.items.1.title"),
-      tagline: t("products.items.1.subtitle"),
-      description: t("products.items.1.subtitle"), // Reusing as tagline/desc are similar in current schema
+      tagline: t("landing.curenium.tagline"),
+      description: t("products.items.1.subtitle"),
       icon: <img src="/curenium-logo.png" alt="Curenium" className="w-6 h-6 object-contain" />,
       color: 'from-brand/20',
       mockup: <CureniumCanvas />,
@@ -38,7 +38,7 @@ export default function ProductCanvases() {
       color: 'from-brand/20',
       mockup: <EsignCanvas />,
       fullWidth: true,
-      status: "September",
+      status: "October",
       link: 'https://sign.plannorium.com'
     },
     {
@@ -67,8 +67,8 @@ export default function ProductCanvases() {
     },
     {
       id: 'fabrin',
-      name: t("products.items.0.title").replace(" (Coming Soon)", ""), // Handle previous edit
-      tagline: t("products.items.0.subtitle"),
+      name: t("products.items.0.title").replace(" (Coming Soon)", ""),
+      tagline: t("landing.fabrin.tagline"),
       description: t("products.items.0.subtitle"),
       icon: <img src="/fabrin-logo.png" alt="Fabrin" className="w-6 h-6 object-contain" />,
       color: 'from-brand/20',
@@ -131,9 +131,9 @@ export default function ProductCanvases() {
                     {product.status === "Coming Soon"
                       ? (language === 'ar' ? 'قريباً' : 'Coming Soon')
                       : product.status === "Pilot"
-                        ? (language === 'ar' ? 'البرنامج التجريبي في سبتمبر' : 'Pilot starts in September')
-                        : product.status === "September"
-                          ? (language === 'ar' ? 'الإطلاق في سبتمبر' : 'Launching in September')
+                        ? (language === 'ar' ? 'البرنامج التجريبي في أكتوبر' : 'Pilot starts in October')
+                        : product.status === "October"
+                          ? (language === 'ar' ? 'الإطلاق في أكتوبر' : 'Launching in October')
                           : (language === 'ar' ? 'نشط' : 'Active')}
                   </span>
                 </div>

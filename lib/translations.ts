@@ -66,9 +66,9 @@ export const translations = {
       description: "What we have built, what is in progress, and what comes next, engineering infrastructure that makes complex work feel simple.",
       items: [
         "2025: Plannorium established, building the foundation for simpler, connected infrastructure.",
-        "September 2026: Plannorium Sign launches publicly, trusted agreement and consent infrastructure.",
-        "September 2026: Curenium pilot starts, AI-orchestrated clinical platform reducing clinical noise.",
-        "Early November 2026: Aenex launches publicly, intelligent organizational and knowledge workspace.",
+        "Early October 2026: Plannorium Sign launches publicly, trusted agreement and consent infrastructure.",
+        "Early October 2026: Curenium pilot starts, AI-orchestrated clinical platform reducing clinical noise.",
+        "December 2026: Aenex launches publicly, intelligent organizational and knowledge workspace.",
         "Beyond: More connected tools for healthcare and business operations, building less noise and building what matters.",
       ],
       phase: "Phase",
@@ -579,7 +579,10 @@ export const translations = {
     },
 
     landing: {
-
+      curenium: {
+        tagline: "AI-Orchestrated Clinical Infrastructure",
+        description: "A unified healthcare operations platform for faster, safer, and more coordinated care through real-time communication and clear operational insight."
+      },
       esign: {
         productName: "Plannorium Sign",
         verifyTitle: "Identity Verification",
@@ -782,9 +785,9 @@ export const translations = {
       description: "ما أنجزناه، وما نعمل عليه الآن، وما يأتي بعد ذلك، لهندسة بنية تحتية تجعل العمل المعقد يبدو بسيطاً.",
       items: [
         "2025: تأسيس بلانوريوم، وضع الأساس لبنية تحتية أبسط وأكثر ترابطاً.",
-        "سبتمبر 2026: إطلاق Plannorium Sign للجمهور، بنية تحتية موثوقة للاتفاقيات والموافقات.",
-        "سبتمبر 2026: بدء البرنامج التجريبي لكورينيوم، منصة سريرية منسقة بالذكاء الاصطناعي لتقليل الضجيج الطبي.",
-        "أوائل نوفمبر 2026: إطلاق أينكس للجمهور، مساحة عمل ذكية لإدارة المعرفة المؤسسية.",
+        "أوائل أكتوبر 2026: إطلاق Plannorium Sign للجمهور، بنية تحتية موثوقة للاتفاقيات والموافقات.",
+        "أوائل أكتوبر 2026: بدء البرنامج التجريبي لكورينيوم، منصة سريرية منسقة بالذكاء الاصطناعي لتقليل الضجيج الطبي.",
+        "ديسمبر 2026: إطلاق أينكس للجمهور، مساحة عمل ذكية لإدارة المعرفة المؤسسية.",
         "المستقبل: المزيد من الأدوات المترابطة للرعاية الصحية والأعمال، لتقليل الضجيج وبناء ما يهم.",
       ],
 
@@ -1291,7 +1294,10 @@ export const translations = {
     },
 
     landing: {
-
+      curenium: {
+        tagline: "بنية تحتية سريرية موجهة بالذكاء الاصطناعي",
+        description: "منصة موحدة لعمليات الرعاية الصحية من أجل رعاية أسرع وأكثر أماناً وتنسيقاً عبر التواصل الفوري والرؤى التشغيلية الواضحة."
+      },
       esign: {
         productName: "Plannorium Sign",
         verifyTitle: "تحقق من الهوية",
