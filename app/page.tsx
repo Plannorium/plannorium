@@ -24,9 +24,7 @@ export default function Home() {
         <EcosystemProtocol />
         
         {/* Keeping some existing content if needed, but styled for premium vibe */}
-        <div className="bg-obsidian py-20">
-           <Roadmap />
-        </div>
+        <Roadmap />
         
         <Team />
       </main>

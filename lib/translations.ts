@@ -83,7 +83,9 @@ export const translations = {
       title: "Our Leadership",
       titleAccent: "The Team.",
       headline: "Meet",
-      tagline: "Leadership",
+      tagline: "Team",
+      leadershipHeading: "Leadership",
+      qaHeading: "Quality Assurance",
       leadership: [
         { 
           name: "Mustapha Shuaibu", 
@@ -109,8 +111,24 @@ export const translations = {
           }
         },
       ],
+      qa: [
+        {
+          name: "Ahmed Guettaf",
+          role: "QA Tester",
+          social: {
+            linkedin: "https://www.linkedin.com/in/ahmed-guettaf-919135248/"
+          }
+        },
+        {
+          name: "Lesedi Nthate",
+          role: "QA Tester",
+          social: {
+            linkedin: "https://www.linkedin.com/in/lesedi-n-5189ba16a/"
+          }
+        }
+      ],
       supporting:
-        "Leadership shaping Plannorium's product vision and long-term direction.",
+        "Leadership and specialists shaping Plannorium's product vision, engineering, and quality.",
     },
     testimonials: {
       title: "What Our Users Say",
@@ -802,7 +820,9 @@ export const translations = {
       title: "القيادة",
       titleAccent: "الفريق.",
       headline: "تعرف على",
-      tagline: "القيادة",
+      tagline: "الفريق",
+      leadershipHeading: "القيادة",
+      qaHeading: "ضمان الجودة والاختبار",
       leadership: [
         { 
           name: "مصطفى شعيبو", 
@@ -828,8 +848,24 @@ export const translations = {
           }
         },
       ],
+      qa: [
+        {
+          name: "أحمد قيطاف",
+          role: "مختبر جودة البرمجيات",
+          social: {
+            linkedin: "https://www.linkedin.com/in/ahmed-guettaf-919135248/"
+          }
+        },
+        {
+          name: "ليسيدي نثاتي",
+          role: "مختبرة جودة البرمجيات",
+          social: {
+            linkedin: "https://www.linkedin.com/in/lesedi-n-5189ba16a/"
+          }
+        }
+      ],
       supporting:
-        "يقود رؤية بلانوريوم ومنتجاتها على المدى الطويل.",
+        "القيادة والمتخصصون الذين يشكلون رؤية منتجات بلانوريوم وهندستها وجودتها.",
     },
     testimonials: {
       title: "ماذا يقول مستخدمونا",
