@@ -7,171 +7,171 @@ import { ArrowLeft, ArrowRight, Layers } from 'lucide-react';
 import { useLanguage } from "@/contexts/LanguageContext";
 import PremiumNavbar from '@/components/premium/PremiumNavbar';
 import PremiumFooter from '@/components/premium/PremiumFooter';
-import { CureniumCanvas, IdentityCanvas, FabrinCanvas, EsignCanvas, AenexCanvas } from '@/components/premium/Canvases';
+import { productMeta, productInfographics, type ProductStatus } from '@/components/premium/infographics';
+
+interface ProductCopy {
+  label: string;
+  product: string;
+  audience: string;
+  headline: string;
+  problem: string;
+  solution: string;
+}
+
+const StatusPill = ({ status, label }: { status: ProductStatus; label: string }) => (
+  <span className={`inline-flex items-center gap-2 text-[10px] uppercase tracking-widest font-bold px-3 py-1 rounded-full border ${
+    status === 'active'
+      ? 'border-brand/40 text-brand-light'
+      : 'border-brand/20 bg-brand/10 text-brand'
+  }`}>
+    {status === 'active' && <span className="w-1.5 h-1.5 rounded-full bg-brand animate-pulse" />}
+    {label}
+  </span>
+);
 
 export default function EcosystemPage() {
   const { t } = useLanguage();
 
-  const products = [
-    {
-      id: 'curenium',
-      name: 'Curenium',
-      tagline: t("products.items.1.subtitle"),
-      description: t("landing.howItWorks.step1Desc"),
-      icon: <img src="/curenium-logo.png" alt="Curenium" className="w-6 h-6 object-contain" />,
-      mockup: <CureniumCanvas />,
-      status: t("roadmap.upcoming"),
-      available: false,
-      link: 'https://curenium.plannorium.com'
-    },
-    {
-      id: 'esign',
-      name: 'Plannorium Sign',
-      tagline: t("landing.esign.drawDesc"),
-      description: t("landing.esign.verifyDesc"),
-      icon: <img src="/logo.png" alt="Plannorium Sign" className="w-6 h-6 object-contain" />,
-      mockup: <EsignCanvas />,
-      status: t("roadmap.upcoming"),
-      available: false,
-      link: 'https://sign.plannorium.com'
-    },
-    {
-      id: 'aenex',
-      name: 'Aenex',
-      tagline: t("landing.aenex.workspaceTitle"),
-      description: t("landing.aenex.workspaceDesc"),
-      icon: <img src="/Aenex--white.png" alt="Aenex" className="w-6 h-6 object-contain" />,
-      mockup: <AenexCanvas />,
-      status: t("roadmap.upcoming"),
-      available: false,
-      link: 'https://aenex.plannorium.com'
-    },
-    {
-      id: 'id',
-      name: 'Plannorium ID',
-      tagline: t("landing.dashboardCanvas.globalIdentity"),
-      description: t("landing.dashboardCanvas.passkeyDesc"),
-      icon: <img src="/logo.png" alt="Plannorium ID" className="w-6 h-6 object-contain" />,
-      mockup: <IdentityCanvas />,
-      status: t("roadmap.active"),
-      available: true,
-      link: 'https://id.plannorium.com'
-    },
-    {
-      id: 'fabrin',
-      name: 'Fabrin',
-      tagline: t("products.items.0.subtitle"),
-      description: t("landing.fabrin.description"),
-      icon: <img src="/fabrin-logo.png" alt="Fabrin" className="w-6 h-6 object-contain" />,
-      mockup: <FabrinCanvas />,
-      status: t("roadmap.researching"),
-      available: false,
-      link: 'https://fabrin.plannorium.com'
-    }
-  ];
-
   return (
-    <main className="bg-obsidian min-h-screen">
+    <main className="bg-obsidian min-h-screen overflow-x-hidden">
       <PremiumNavbar />
-      
-      {/* Hero Section */}
-      <section className="relative pt-32 pb-20 overflow-hidden">
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[500px] bg-brand/5 blur-[120px] rounded-full opacity-50" />
-        
-        <div className="container relative z-10 px-6 mx-auto">
-          <Link 
-            href="/" 
-            className="inline-flex items-center gap-2 text-mercury/40 hover:text-brand transition-colors mb-12 group"
-          >
-            <ArrowLeft size={16} className="group-hover:-translate-x-1 transition-transform" />
-            {t("ecosystem.backToHome")}
-          </Link>
 
-          <div className="max-w-4xl">
-            <span className="text-brand font-bold tracking-[0.3em] uppercase text-xs mb-6 block">
-              {t("ecosystem.tagline")}
-            </span>
-            <h1 className="text-5xl md:text-8xl font-display font-bold text-white mb-8 tracking-tighter">
+      {/* Hero */}
+      <section className="relative pt-32 pb-16 md:pb-20 overflow-hidden">
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[500px] bg-brand/5 blur-[120px] rounded-full opacity-50 pointer-events-none" />
+
+        <div className="container relative z-10 px-6 mx-auto">
+          {/* Return Home Navigation */}
+          <div className="mb-8 md:mb-10">
+            <Link
+              href="/"
+              className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/10 hover:border-brand/40 hover:bg-brand/[0.08] text-xs font-medium text-mercury/70 hover:text-white transition-[border-color,background-color,color,transform] duration-200 ease-out active:scale-[0.97] group"
+            >
+              <ArrowLeft size={13} className="text-brand transition-transform duration-200 ease-out group-hover:-translate-x-0.5 rtl:rotate-180" />
+              <span>{t("ecosystem.backToHome")}</span>
+            </Link>
+          </div>
+
+          <div className="max-w-4xl mb-14">
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-display font-bold text-white mb-8 tracking-tight md:tracking-[-0.03em] leading-[1.04]">
               {t("ecosystem.title")} <br />
               <span className="text-gradient-brand">{t("ecosystem.titleAccent")}</span>
             </h1>
-            <p className="text-xl md:text-2xl text-mercury/60 max-w-2xl leading-relaxed">
+            <p className="text-lg md:text-2xl text-mercury/60 max-w-2xl leading-relaxed">
               {t("ecosystem.description")}
             </p>
+          </div>
+
+          {/* Jump-to strip */}
+          <p className="text-[10px] uppercase tracking-widest font-bold text-mercury/40 mb-4">{t("ecosystem.jumpTo")}</p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+            {productMeta.map((meta) => (
+              <a
+                key={meta.key}
+                href={`#${meta.key}`}
+                className="group flex items-center gap-3 p-3 rounded-2xl glass-island hover:border-brand/40 transition-colors min-w-0"
+              >
+                <span className="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center shrink-0">
+                  <img src={meta.logo} alt="" className={meta.logoClass ?? "w-5 h-5 object-contain"} />
+                </span>
+                <span className="min-w-0">
+                  <span className="block text-sm font-bold text-white truncate">{t(`story.products.${meta.key}.product`)}</span>
+                  <span className="block text-[11px] text-mercury/50 truncate">{t(`story.industries.status.${meta.status}`)}</span>
+                </span>
+              </a>
+            ))}
           </div>
         </div>
       </section>
 
-      {/* Product List */}
-      <section className="py-20 relative pointer-events-none">
-        <div className="container relative z-10 px-6 mx-auto pointer-events-auto">
-          <div className="flex flex-col gap-32">
-            {products.map((product, index) => (
-              <motion.div 
-                key={product.id}
-                initial={{ opacity: 0, y: 50 }}
+      {/* Products */}
+      {productMeta.map((meta) => {
+        const copy = t(`story.products.${meta.key}`) as ProductCopy;
+        const Infographic = productInfographics[meta.key];
+        return (
+          <section key={meta.key} id={meta.key} className="relative py-20 md:py-28 border-t border-white/5 scroll-mt-24">
+            <div className="container px-6 mx-auto">
+              <motion.div
+                initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.8 }}
-                className={`grid lg:grid-cols-2 gap-20 items-center ${index % 2 !== 0 ? 'lg:flex-row-reverse' : ''}`}
+                viewport={{ once: true, margin: "-80px" }}
+                transition={{ duration: 0.7 }}
+                className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-end mb-12"
               >
-                <div className={index % 2 !== 0 ? 'lg:order-2' : ''}>
-                  <div className="inline-flex items-center px-3 py-1 rounded-full bg-brand/10 border border-brand/20 mb-8">
-                     <span className="text-[10px] font-bold text-brand uppercase tracking-widest">{product.status}</span>
+                <div className="min-w-0">
+                  <StatusPill status={meta.status} label={t(`story.industries.status.${meta.status}`)} />
+                  <div className="flex items-center gap-4 mt-6 mb-3">
+                    <span className="w-12 h-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center shrink-0">
+                      <img src={meta.logo} alt={copy.product} className={meta.logoClass ?? "w-6 h-6 object-contain"} />
+                    </span>
+                    <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold text-white truncate">{copy.product}</h2>
                   </div>
-                  
-                  <div className="flex items-center gap-4 mb-6">
-                    <div className="w-12 h-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center p-3">
-                      {product.icon}
-                    </div>
-                    <h2 className="text-4xl md:text-6xl font-display font-bold text-white">
-                      {product.name}
-                    </h2>
-                  </div>
-                  <p className="text-xl text-brand/80 font-bold mb-6">
-                    {product.tagline}
-                  </p>
-                  <p className="text-mercury/40 text-lg leading-relaxed mb-10 max-w-xl">
-                    {product.description}
-                  </p>
-                  
-                  {product.available && <div className="flex flex-wrap gap-4">
-                     <a 
-                       href={product.link} 
-                       target="_blank" 
-                       rel="noopener noreferrer"
-                       className="px-8 py-4 rounded-full bg-brand text-obsidian font-bold flex items-center gap-3 hover:bg-brand-light transition-all shadow-brand"
-                     >
-                        Visit Product
-                        <ArrowRight size={18} />
-                     </a>
-                  </div>}
+                  <p className="text-sm text-mercury/50 mb-6">{copy.audience}</p>
+                  <h3 className="text-2xl md:text-4xl font-display font-bold text-white leading-tight">
+                    {copy.headline}
+                  </h3>
+                  {meta.status === 'active' && (
+                    <a
+                      href={meta.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-8 inline-flex items-center gap-3 px-7 py-3.5 rounded-full bg-brand text-obsidian font-bold hover:bg-brand-light transition-all shadow-brand"
+                    >
+                      {t("story.industries.visit")} {copy.product}
+                      <ArrowRight size={18} className="rtl:rotate-180" />
+                    </a>
+                  )}
                 </div>
 
-                 <div className={`relative ${index % 2 !== 0 ? 'lg:order-1' : ''} w-full`}>
-                    <div className="relative min-h-[400px] flex items-center justify-center p-6 md:p-10 overflow-hidden rounded-[3rem] bg-zinc-900 border border-white/5 transition-all duration-700 group-hover:border-brand/50 group-hover:shadow-[0_40px_100px_rgba(0,0,0,0.8)] transform-gpu w-full">
-
-                      <div className="absolute inset-0 bg-brand/5 opacity-0 group-hover:opacity-100 transition-opacity duration-700 blur-3xl -z-10" />
-                      {product.mockup}
-                   </div>
+                <div className="grid sm:grid-cols-2 gap-4 min-w-0">
+                  <div className="rounded-3xl border border-white/5 bg-white/2 p-6">
+                    <span className="block text-[10px] uppercase tracking-widest font-bold text-mercury/40 mb-3">
+                      {t("ecosystem.today")}
+                    </span>
+                    <p className="text-mercury/60 leading-relaxed text-sm md:text-base">{copy.problem}</p>
+                  </div>
+                  <div className="rounded-3xl border border-brand/20 bg-brand/5 p-6">
+                    <span className="block text-[10px] uppercase tracking-widest font-bold text-brand mb-3">
+                      {t("ecosystem.withPlannorium")}
+                    </span>
+                    <p className="text-mercury/90 leading-relaxed text-sm md:text-base">{copy.solution}</p>
+                  </div>
                 </div>
               </motion.div>
-            ))}
+
+              <Infographic />
+            </div>
+          </section>
+        );
+      })}
+
+      {/* What comes next */}
+      <section className="relative py-28 md:py-40 border-t border-white/5 overflow-hidden">
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(16,185,129,0.1),transparent_60%)] pointer-events-none" />
+        <div className="container relative z-10 px-6 mx-auto text-center">
+          <div className="w-16 h-16 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-brand mb-8 mx-auto">
+            <Layers size={28} />
           </div>
-
-          {/* Future Modules Placeholder */}
-          <div className="mt-48 text-center border-t border-white/5 pt-48 pb-32">
-             <div className="w-20 h-20 rounded-3xl bg-white/5 border border-white/10 flex items-center justify-center text-brand mb-10 mx-auto">
-
-                <Layers size={32} />
-             </div>
-             <h3 className="text-3xl md:text-5xl font-display font-bold text-white mb-6">
-                {t("ecosystem.incomingModules")}
-             </h3>
-             <p className="text-mercury/40 text-lg max-w-xl mx-auto mb-12">
-                {t("ecosystem.incomingModulesDesc")}
-             </p>
-
+          <h2 className="text-3xl md:text-5xl font-display font-bold text-white mb-6">
+            {t("ecosystem.incomingModules")}
+          </h2>
+          <p className="text-mercury/50 text-lg max-w-xl mx-auto mb-10 leading-relaxed">
+            {t("ecosystem.incomingModulesDesc")}
+          </p>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <Link
+              href="/#journey"
+              className="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-brand text-obsidian font-bold hover:bg-brand-light transition-all shadow-brand"
+            >
+              {t("ecosystem.ctaRoadmap")}
+              <ArrowRight size={18} className="rtl:rotate-180" />
+            </Link>
+            <a
+              href="mailto:info@plannorium.com"
+              className="px-8 py-4 rounded-full border border-white/10 text-mercury font-bold hover:border-brand/40 hover:text-brand transition-colors"
+            >
+              {t("ecosystem.ctaContact")}
+            </a>
           </div>
         </div>
       </section>

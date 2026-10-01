@@ -89,12 +89,12 @@ export default function PremiumHero() {
           <Link href="/#products" className="group relative bg-brand hover:bg-brand-light text-obsidian px-10 py-5 rounded-full text-lg font-bold transition-all duration-300 shadow-brand flex items-center gap-3 cursor-pointer">
             {t("hero.ctaExplore")}
             <div className="w-8 h-8 rounded-full bg-obsidian/10 flex items-center justify-center group-hover:scale-110 transition-transform">
-               <ArrowRight size={15} />
+               <ArrowRight size={15} className="rtl:rotate-180" />
             </div>
           </Link>
 
           
-          <Link href="/#journey" className="text-mercury font-bold flex items-center gap-3 hover:text-brand transition-colors duration-300 cursor-pointer">
+          <Link href="/#how-it-works" className="text-mercury font-bold flex items-center gap-3 hover:text-brand transition-colors duration-300 cursor-pointer">
             <span className="w-12 h-12 rounded-full border border-white/10 flex items-center justify-center">
               <ArrowDown size={20} />
             </span>

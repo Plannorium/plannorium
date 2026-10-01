@@ -52,7 +52,7 @@ export default function PremiumFooter() {
           {/* Brand Column */}
           <div className="sm:col-span-2 md:col-span-3 lg:col-span-1">
             <Link href="/" className="flex items-center gap-2 mb-6">
-              <img src="/logo.png" alt="P" className="w-8 h-8 object-contain" />
+              <img src="/logo.png" alt="Plannorium" className="w-8 h-8 object-contain" />
               <span className="text-2xl font-display font-bold text-white tracking-tight">
                 {t("footer.brand")}
               </span>
@@ -161,14 +161,14 @@ export default function PremiumFooter() {
                 className="flex items-center gap-2.5 text-mercury/60 hover:text-brand transition-colors text-xs"
               >
                 <Mail size={14} className="text-brand shrink-0" />
-                <span className="truncate">support@plannorium.com</span>
+                <span className="truncate" dir="ltr">support@plannorium.com</span>
               </a>
               <a
                 href="mailto:info@plannorium.com"
                 className="flex items-center gap-2.5 text-mercury/60 hover:text-brand transition-colors text-xs"
               >
                 <Mail size={14} className="text-brand/70 shrink-0" />
-                <span className="truncate">info@plannorium.com</span>
+                <span className="truncate" dir="ltr">info@plannorium.com</span>
               </a>
             </div>
 
@@ -179,9 +179,9 @@ export default function PremiumFooter() {
                   <p className="font-semibold text-white/80">
                     {t("footer.legalName")}
                   </p>
-                  <p>71-75 Shelton Street</p>
-                  <p>London, WC2H 9JQ</p>
-                  <p>United Kingdom</p>
+                  {((t("footer.addressLines") as string[]) || []).map((line) => (
+                    <p key={line}>{line}</p>
+                  ))}
                 </div>
               </div>
             </div>

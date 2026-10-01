@@ -93,14 +93,15 @@ export default function Team() {
 
       <div className="max-w-7xl mx-auto px-6 md:px-10 relative z-10 w-full">
         {/* Header Section */}
-        <div className="grid lg:grid-cols-2 gap-12 items-end mb-24">
+        <div className="grid lg:grid-cols-12 gap-8 lg:gap-16 items-start mb-14 md:mb-16">
           <motion.div
+            className="lg:col-span-7"
             initial={shouldReduceMotion ? false : { opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <h2 className="text-5xl md:text-7xl font-display font-bold text-white mb-6 leading-tight">
+            <h2 className="text-4xl md:text-5xl lg:text-6xl font-display font-bold text-white tracking-tight leading-[1.08]">
               {t("team.headline")} <br />
               <span className="text-gradient-brand">
                 {t("team.titleAccent")}
@@ -109,13 +110,13 @@ export default function Team() {
           </motion.div>
 
           <motion.div
+            className="lg:col-span-5 lg:pt-3"
             initial={shouldReduceMotion ? false : { opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.2 }}
             viewport={{ once: true }}
-            className="lg:pb-4"
           >
-            <p className="text-xl text-mercury/40 max-w-lg leading-relaxed">
+            <p className="text-lg md:text-xl text-mercury/60 max-w-lg leading-relaxed font-normal">
               {t("team.supporting")}
             </p>
           </motion.div>
@@ -123,9 +124,13 @@ export default function Team() {
 
         {/* Leadership Section */}
         <div className="mb-20">
-          <h3 className="text-white/30 font-bold uppercase tracking-[0.35em] text-xs mb-12 text-center">
-            {t("team.leadershipHeading") || "Leadership"}
-          </h3>
+          <div className="flex items-center justify-center gap-4 mb-8 md:mb-10">
+            <div className="h-px w-12 md:w-16 bg-gradient-to-r from-transparent to-white/15" />
+            <h3 className="text-white/50 font-bold uppercase tracking-[0.25em] text-xs text-center">
+              {t("team.leadershipHeading") || "Leadership"}
+            </h3>
+            <div className="h-px w-12 md:w-16 bg-gradient-to-l from-transparent to-white/15" />
+          </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 max-w-7xl mx-auto">
             {leadership.map((member, index) => (
               <article
@@ -163,7 +168,7 @@ export default function Team() {
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label={`${member.name} on LinkedIn`}
-                          className="w-11 h-11 rounded-full bg-white/10 backdrop-blur-md border border-white/15 flex items-center justify-center text-white/80 hover:bg-brand hover:border-brand hover:text-obsidian active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-obsidian transition-all motion-reduce:transition-none"
+                          className="w-11 h-11 rounded-full bg-white/10 backdrop-blur-md border border-white/15 flex items-center justify-center text-white/80 hover:bg-brand hover:border-brand hover:text-obsidian active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-obsidian transition-[transform,background-color,border-color,color] duration-160 ease-out motion-reduce:transition-none"
                         >
                           <Linkedin size={20} />
                         </a>
@@ -174,7 +179,7 @@ export default function Team() {
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label={`${member.name} on X`}
-                          className="w-11 h-11 rounded-full bg-white/10 backdrop-blur-md border border-white/15 flex items-center justify-center text-white/80 hover:bg-brand hover:border-brand hover:text-obsidian active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-obsidian transition-all motion-reduce:transition-none"
+                          className="w-11 h-11 rounded-full bg-white/10 backdrop-blur-md border border-white/15 flex items-center justify-center text-white/80 hover:bg-brand hover:border-brand hover:text-obsidian active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-obsidian transition-[transform,background-color,border-color,color] duration-160 ease-out motion-reduce:transition-none"
                         >
                           <Twitter size={20} />
                         </a>
@@ -185,7 +190,7 @@ export default function Team() {
                           target="_blank"
                           rel="noopener noreferrer"
                           aria-label={`${member.name} on Instagram`}
-                          className="w-11 h-11 rounded-full bg-white/10 backdrop-blur-md border border-white/15 flex items-center justify-center text-white/80 hover:bg-brand hover:border-brand hover:text-obsidian active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-obsidian transition-all motion-reduce:transition-none"
+                          className="w-11 h-11 rounded-full bg-white/10 backdrop-blur-md border border-white/15 flex items-center justify-center text-white/80 hover:bg-brand hover:border-brand hover:text-obsidian active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-obsidian transition-[transform,background-color,border-color,color] duration-160 ease-out motion-reduce:transition-none"
                         >
                           <Instagram size={20} />
                         </a>
@@ -200,16 +205,17 @@ export default function Team() {
 
         {/* Quality Assurance Section */}
         {qaTeam.length > 0 && (
-          <div className="mt-24 md:mt-32">
-            <div className="flex items-center justify-center gap-4 mb-12">
-              <div className="h-px w-12 bg-white/10" />
-              <h3 className="text-white/30 font-bold uppercase tracking-[0.35em] text-xs text-center">
+          <div className="mt-16 md:mt-24">
+            <div className="flex items-center justify-center gap-4 mb-8 md:mb-10">
+              <div className="h-px w-12 md:w-16 bg-gradient-to-r from-transparent to-white/15" />
+              <h3 className="text-white/50 font-bold uppercase tracking-[0.25em] text-xs text-center">
                 {t("team.qaHeading") || "Quality Assurance"}
               </h3>
-              <div className="h-px w-12 bg-white/10" />
+              <div className="h-px w-12 md:w-16 bg-gradient-to-l from-transparent to-white/15" />
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 lg:gap-8 max-w-4xl mx-auto">
+            {/* Each QA card is 90% of a leadership card's width (leadership: 3 columns, same gaps) */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 mx-auto w-[90%] md:w-[calc((100%_-_3rem)/3*1.8_+_1.5rem)] lg:w-[calc((100%_-_4rem)/3*1.8_+_2rem)]">
               {qaTeam.map((member, index) => (
                 <article
                   key={member.name}
@@ -221,7 +227,7 @@ export default function Team() {
                         src={qaImages[index] || "/placeholder.png"}
                         alt={member.name}
                         fill
-                        sizes="(min-width: 640px) 50vw, 100vw"
+                        sizes="(min-width: 768px) 30vw, 90vw"
                         className={`w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.025] motion-reduce:transform-none motion-reduce:transition-none ${
                           index === 0 ? "object-top" : "object-center"
                         }`}
@@ -249,7 +255,7 @@ export default function Team() {
                               target="_blank"
                               rel="noopener noreferrer"
                               aria-label={`${member.name} on LinkedIn`}
-                              className="w-11 h-11 rounded-full bg-white/10 backdrop-blur-md border border-white/15 flex items-center justify-center text-white/80 hover:bg-brand hover:border-brand hover:text-obsidian active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-obsidian transition-all motion-reduce:transition-none"
+                              className="w-11 h-11 rounded-full bg-white/10 backdrop-blur-md border border-white/15 flex items-center justify-center text-white/80 hover:bg-brand hover:border-brand hover:text-obsidian active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-obsidian transition-[transform,background-color,border-color,color] duration-160 ease-out motion-reduce:transition-none"
                             >
                               <Linkedin size={20} />
                             </a>

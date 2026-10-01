@@ -50,8 +50,8 @@ export default function PremiumNavbar() {
 
   const navLinks = [
     { name: t("navigation.links.about") || "About", href: "/about" },
-    { name: t("navigation.links.philosophy"), href: "/#philosophy" },
-    { name: t("navigation.links.products"), href: "/#products" },
+    { name: t("navigation.links.howItWorks"), href: "/#how-it-works" },
+    { name: t("navigation.links.industries"), href: "/#products" },
     { name: t("navigation.links.roadmap"), href: "/#journey" },
     { name: t("navigation.links.team"), href: "/#team" },
     { name: t("navigation.links.blog") || "Blog", href: "/blog" },

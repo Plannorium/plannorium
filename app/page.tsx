@@ -2,9 +2,12 @@
 
 import PremiumNavbar from '@/components/premium/PremiumNavbar';
 import PremiumHero from '@/components/premium/PremiumHero';
-import ProductCanvases from '@/components/premium/ProductCanvases';
+import ProblemStatement from '@/components/premium/ProblemStatement';
+import FourPillars from '@/components/premium/FourPillars';
+import IndustryTabs from '@/components/premium/IndustryTabs';
+import ConnectedIdentity from '@/components/premium/ConnectedIdentity';
 import PremiumPhilosophy from '@/components/premium/PremiumPhilosophy';
-import EcosystemProtocol from '@/components/premium/EcosystemProtocol';
+import ClosingCTA from '@/components/premium/ClosingCTA';
 import PremiumFooter from '@/components/premium/PremiumFooter';
 import Roadmap from '@/components/Roadmap';
 import Team from '@/components/Team';
@@ -18,15 +21,16 @@ export default function Home() {
       <PremiumNavbar />
       
       <main>
+        {/* Story: problem → how we help → industries → one account → mission */}
         <PremiumHero />
+        <ProblemStatement />
+        <FourPillars />
+        <IndustryTabs />
+        <ConnectedIdentity />
         <PremiumPhilosophy />
-        <ProductCanvases />
-        <EcosystemProtocol />
-        
-        {/* Keeping some existing content if needed, but styled for premium vibe */}
         <Roadmap />
-        
         <Team />
+        <ClosingCTA />
       </main>
       
       <PremiumFooter />

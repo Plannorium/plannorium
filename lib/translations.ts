@@ -7,6 +7,8 @@ export const translations = {
         philosophy: "Philosophy",
         products: "Products",
         protocol: "How It Connects",
+        industries: "Industries",
+        howItWorks: "How It Works",
         roadmap: "Roadmap",
         team: "Team",
         blog: "Blogs"
@@ -15,11 +17,11 @@ export const translations = {
     },
 
     hero: {
-      headline: "TOOLS THAT WORK",
-      headlineAccent: "TOGETHER.",
-      subtext: "One connected place to run healthcare, commerce, documents, and identity across teams and borders.",
-      ctaExplore: "Explore Ecosystem",
-      ctaShowcase: "See Our Roadmap"
+      headline: "COMPLEX WORK,",
+      headlineAccent: "MADE SIMPLE.",
+      subtext: "Industries built on complex work are held together by scattered tools and expert know-how. Plannorium is bringing it all into one connected system anyone on your team can use from day one.",
+      ctaExplore: "Explore Products",
+      ctaShowcase: "See How It Works"
     },
 
 
@@ -66,10 +68,10 @@ export const translations = {
       description: "What we have built, what is in progress, and what comes next, engineering infrastructure that makes complex work feel simple.",
       items: [
         "2025: Plannorium established, building the foundation for simpler, connected infrastructure.",
-        "Early October 2026: Plannorium Sign launches publicly, trusted agreement and consent infrastructure.",
-        "Early October 2026: Curenium pilot starts, AI-orchestrated clinical platform reducing clinical noise.",
-        "December 2026: Aenex launches publicly, intelligent organizational and knowledge workspace.",
-        "Beyond: More connected tools for healthcare and business operations, building less noise and building what matters.",
+        "October 2026: Curenium launches, a clinical operations platform that cuts the noise for care teams.",
+        "Q4 2026: Plannorium Sign launches publicly, trusted agreement and consent infrastructure.",
+        "Q4 2026: Aenex launches publicly, an organised workspace for team knowledge.",
+        "Beyond: Connected tools for more industries that run on complex work, with less noise and more of what matters.",
       ],
       phase: "Phase",
       completed: "Completed",
@@ -81,8 +83,8 @@ export const translations = {
 
     team: {
       title: "Our Leadership",
-      titleAccent: "The Team.",
-      headline: "Meet",
+      titleAccent: "complex work simple.",
+      headline: "The people making",
       tagline: "Team",
       leadershipHeading: "Leadership",
       qaHeading: "Quality Assurance",
@@ -151,7 +153,8 @@ export const translations = {
     footer: {
       brand: "Plannorium",
       legalName: "Plannorium Ltd",
-      tagline: "Connected software for healthcare and business teams working across borders.",
+      tagline: "Making complex work simple, for every team that does it.",
+      addressLines: ["71-75 Shelton Street", "London, WC2H 9JQ", "United Kingdom"],
       linksTitle: "Links",
       contactTitle: "Connect",
       email: "support@plannorium.com",
@@ -330,12 +333,17 @@ export const translations = {
     },
 
     ecosystem: {
-      title: "Connected",
-      titleAccent: "Products.",
-      tagline: "Product Suite",
-      description: "Five products that share data and identity, so teams can move between tasks without starting over.",
-      incomingModules: "What Comes Next",
-      incomingModulesDesc: "We are developing more tools where they solve a clear customer need.",
+      title: "One philosophy.",
+      titleAccent: "Five connected products.",
+      tagline: "The Ecosystem",
+      description: "Each Plannorium product makes one kind of complex work simple, and all of them share a single account. Curenium leads the way in healthcare, with the rest following through Q4 2026.",
+      jumpTo: "Jump to a product",
+      today: "Today",
+      withPlannorium: "With Plannorium",
+      incomingModules: "More industries, same philosophy.",
+      incomingModulesDesc: "We only build a new product when it makes a kind of complex work clearly simpler. Follow the roadmap to see what comes next.",
+      ctaRoadmap: "View Roadmap",
+      ctaContact: "Talk to Us",
 
       backToHome: "Return Home",
       visionTitle: "The Vision",
@@ -596,6 +604,210 @@ export const translations = {
       publishedOn: "Published on"
     },
 
+    story: {
+      problem: {
+        tagline: "The Problem",
+        title: "There's software for everything.",
+        titleAccent: "That's the problem.",
+        body: "Teams doing complex work juggle email, spreadsheets, chat and a dozen specialist systems. Each one solves a piece. None of them make the work simpler, and the know-how stays in a few experts' heads.",
+        symptoms: [
+          "Information typed in twice",
+          "Steps only experts understand",
+          "Hours lost between tools"
+        ],
+        tools: ["Email", "Spreadsheets", "Group chats", "Paper forms", "Legacy systems", "Shared drives"]
+      },
+      pillars: {
+        tagline: "How Plannorium Helps",
+        title: "One system.",
+        titleAccent: "Simple for everyone.",
+        items: [
+          {
+            title: "From fragmented tools to one connected system",
+            desc: "We're bringing messages, documents, chats and sheets into one place, so information is captured once and used everywhere."
+          },
+          {
+            title: "Built for industries that do complex work",
+            desc: "We're starting with healthcare and building outward, shaping every tool around how the work actually runs, not the other way around."
+          },
+          {
+            title: "Intelligent tools that reduce complexity",
+            desc: "Smart automation takes on the busywork: repeating steps, organising information and guiding new users through what to do next."
+          },
+          {
+            title: "More time for what matters",
+            desc: "Less time chasing updates and switching apps. More time for the people you serve and the work itself."
+          }
+        ],
+        ui: {
+          industries: ["Healthcare", "Supply Chain", "Operations", "Enterprise"],
+          now: "Now",
+          next: "Next",
+          progress: "Turn work into progress",
+          actions: ["Automate", "Organise", "Collaborate", "Stay in control"],
+          days: ["Mon", "Tue", "Wed", "Thu", "Fri"],
+          focus: "Focus on what matters"
+        }
+      },
+      industries: {
+        tagline: "Where We're Starting",
+        title: "Starting with healthcare.",
+        titleAccent: "Built to go further.",
+        subtitle: "Healthcare is the first industry we're simplifying. The tools we build along the way, for agreements, team knowledge and commerce, are designed to carry into every industry that runs on complex work.",
+        today: "Today",
+        withPlannorium: "With Plannorium",
+        visit: "Visit",
+        status: {
+          october: "Launching in October",
+          q4: "Coming in Q4",
+          active: "Live"
+        },
+      },
+      products: {
+        curenium: {
+          label: "Healthcare",
+          product: "Curenium",
+          audience: "For hospitals, clinics and care teams",
+          headline: "Calmer wards, clearer care.",
+          problem: "Care teams switch between records, rosters, pagers and paperwork while patients wait.",
+          solution: "Curenium puts team updates, patient notes, beds and bookings in one view, so every nurse and doctor knows what needs attention next.",
+          items: [
+            "Keeps your team in sync",
+            "Cuts documentation time",
+            "Streamlines hospital operations",
+            "Makes care easier to reach for patients"
+          ],
+          ui: {
+            messages: ["Patient in 4B moved to recovery", "Lab results are back for Bed 2", "Handover notes updated"],
+            noteTabs: ["Notes", "Vitals", "Labs", "Medications"],
+            noteStatus: "Note saved to record",
+            patient: "Amina Yusuf · 54",
+            bed: "Bed 3A",
+            available: "Available",
+            depts: ["Lab", "Pharmacy", "Billing"],
+            book: "Book a consultation",
+            chooseDate: "Choose a date",
+            chooseDoctor: "Select a doctor",
+            bookNow: "Book now",
+            confirmed: "Confirmed"
+          }
+        },
+        id: {
+          label: "Identity",
+          product: "Plannorium ID",
+          audience: "For everyone who uses Plannorium",
+          headline: "One secure account for everything.",
+          problem: "Every new tool means another password to remember, another login to manage and another place your data lives.",
+          solution: "Plannorium ID gives each person one passkey-protected account that works across every Plannorium product, with full control over sessions and access.",
+          items: [
+            "One login for every product",
+            "Passkeys instead of passwords",
+            "See every active session",
+            "Decide who gets access"
+          ],
+          ui: {
+            continueWith: "Continue with Plannorium ID",
+            passkey: "Passkey verified",
+            useBiometrics: "Use your fingerprint or face",
+            sessions: ["MacBook Pro · London", "iPhone · Abuja", "Windows · Riyadh"],
+            thisDevice: "This device",
+            signOut: "Sign out",
+            apps: ["Curenium", "Plannorium Sign", "Aenex"],
+            access: "Access"
+          }
+        },
+        sign: {
+          label: "Agreements",
+          product: "Plannorium Sign",
+          audience: "For any team that signs contracts and consent forms",
+          headline: "Agreements, signed and settled.",
+          problem: "Contracts wait on printers, scanners and long email chains, with no clear record of who signed what.",
+          solution: "Plannorium Sign verifies every signer, collects signatures in minutes and keeps a clear record of each step.",
+          items: [
+            "Verify every signer",
+            "Sign in minutes, on any device",
+            "Everyone signs in the right order",
+            "A clear record of every step"
+          ],
+          ui: {
+            verified: "Identity verified",
+            checks: ["Email", "Phone", "ID document"],
+            document: "Service Agreement.pdf",
+            signHere: "Sign here",
+            signers: ["You", "Legal team", "Client"],
+            done: "Signed",
+            waiting: "Waiting",
+            trail: ["Sent", "Viewed", "Signed", "Completed"]
+          }
+        },
+        aenex: {
+          label: "Team Knowledge",
+          product: "Aenex",
+          audience: "For teams whose know-how lives in too many places",
+          headline: "Your team's knowledge, organised.",
+          problem: "Docs, notes and processes live in too many places, and new hires don't know where to start.",
+          solution: "Aenex will bring documents, tables and workflows into one structured workspace anyone can find their way around.",
+          items: [
+            "Docs, tables and notes together",
+            "Find anything in seconds",
+            "Turn processes into checklists",
+            "New hires know where to start"
+          ],
+          ui: {
+            workspace: "Team workspace",
+            pages: ["Onboarding", "Policies", "Procedures", "Meeting notes"],
+            search: "leave policy",
+            results: ["Leave and time off policy", "Requesting leave: checklist"],
+            checklist: "Monthly stock check",
+            tasks: ["Count inventory", "Log differences", "Send report"],
+            startHere: "Start here",
+            welcome: ["Read the team handbook", "Set up your accounts", "Meet your buddy"]
+          }
+        },
+        fabrin: {
+          label: "Commerce",
+          product: "Fabrin",
+          audience: "For brands, makers, wholesalers and retailers",
+          headline: "From producer to buyer, in one flow.",
+          problem: "Orders, catalogs and production updates are scattered across chat threads, notebooks and spreadsheets.",
+          solution: "Fabrin will connect brands, producers, distributors and retailers, so every order is tracked from the first message to final delivery.",
+          items: [
+            "Orders captured from the first message",
+            "Share your catalog in one tap",
+            "Track production stage by stage",
+            "Every party in one flow"
+          ],
+          ui: {
+            message: "Can I get 40 pieces by Friday?",
+            order: "Order #1042 · 40 pcs",
+            catalog: "Spring catalog",
+            sent: "Sent",
+            stages: ["Cutting", "Sewing", "Finishing", "Delivery"],
+            parties: ["Brand", "Maker", "Distributor", "Retailer"]
+          }
+        }
+      },
+      connected: {
+        tagline: "One Account",
+        title: "One login.",
+        titleAccent: "Every tool.",
+        subtitle: "Plannorium ID ties everything together. Sign in once, and your identity, permissions and data move with you across every product.",
+        points: [
+          "Sign in once with a passkey",
+          "Enter information once, use it everywhere",
+          "See and control who has access"
+        ],
+        cta: "Get your Plannorium ID",
+        nodes: ["Healthcare", "Commerce", "Knowledge", "Agreements"]
+      },
+      closing: {
+        title: "Complex work,",
+        titleAccent: "made simple.",
+        subtitle: "Start with the tool your team needs today. Everything else connects when you're ready.",
+        ctaPrimary: "Explore Products",
+        ctaSecondary: "Talk to Us"
+      }
+    },
     landing: {
       curenium: {
         tagline: "AI-Orchestrated Clinical Infrastructure",
@@ -696,7 +908,7 @@ export const translations = {
         line2Accent: "THAT MAKES WORK SIMPLE.",
         line3: "Less noise, more clarity,",
         line3Accent: "BETTER WORK.",
-        subtext: "Plannorium exists to build the infrastructure that makes important work simpler, more connected, and more intelligent."
+        subtext: "Our mission: put the expertise behind complex work within reach of every team, everywhere, so it is shared by everyone instead of held by a few."
       },
       protocol: {
         tagline: "How It Connects",
@@ -745,6 +957,8 @@ export const translations = {
         philosophy: "فلسفتنا",
         products: "منتجاتنا",
         protocol: "كيف تترابط",
+        industries: "القطاعات",
+        howItWorks: "كيف نعمل",
         roadmap: "خارطة الطريق",
         team: "الفريق",
         blog: "المدونات"
@@ -753,11 +967,11 @@ export const translations = {
     },
 
     hero: {
-      headline: "أدوات تعمل",
-      headlineAccent: "معاً.",
-      subtext: "مكان مترابط واحد لإدارة الرعاية الصحية والتجارة والمستندات والهوية عبر الفرق والحدود.",
-      ctaExplore: "استكشاف المنظومة",
-      ctaShowcase: "عرض خارطة الطريق"
+      headline: "العمل المعقّد،",
+      headlineAccent: "أصبح بسيطاً.",
+      subtext: "تعتمد القطاعات ذات العمل المعقّد على أدوات متفرقة وخبرة محصورة لدى قلة. تعمل بلانوريوم على جمع كل ذلك في نظام مترابط واحد يستطيع أي فرد في فريقك استخدامه من اليوم الأول.",
+      ctaExplore: "استكشاف المنتجات",
+      ctaShowcase: "شاهد كيف نعمل"
     },
 
     products: {
@@ -803,10 +1017,10 @@ export const translations = {
       description: "ما أنجزناه، وما نعمل عليه الآن، وما يأتي بعد ذلك، لهندسة بنية تحتية تجعل العمل المعقد يبدو بسيطاً.",
       items: [
         "2025: تأسيس بلانوريوم، وضع الأساس لبنية تحتية أبسط وأكثر ترابطاً.",
-        "أوائل أكتوبر 2026: إطلاق Plannorium Sign للجمهور، بنية تحتية موثوقة للاتفاقيات والموافقات.",
-        "أوائل أكتوبر 2026: بدء البرنامج التجريبي لكورينيوم، منصة سريرية منسقة بالذكاء الاصطناعي لتقليل الضجيج الطبي.",
-        "ديسمبر 2026: إطلاق أينكس للجمهور، مساحة عمل ذكية لإدارة المعرفة المؤسسية.",
-        "المستقبل: المزيد من الأدوات المترابطة للرعاية الصحية والأعمال، لتقليل الضجيج وبناء ما يهم.",
+        "أكتوبر 2026: إطلاق كورينيوم، منصة للعمليات السريرية تخفف الضجيج عن فرق الرعاية.",
+        "الربع الرابع 2026: إطلاق Plannorium Sign للجمهور، بنية تحتية موثوقة للاتفاقيات والموافقات.",
+        "الربع الرابع 2026: إطلاق أينكس للجمهور، مساحة عمل منظمة لمعرفة الفريق.",
+        "المستقبل: أدوات مترابطة لمزيد من القطاعات التي تقوم على عمل معقّد، بضجيج أقل وتركيز أكبر على ما يهم.",
       ],
 
       phase: "مرحلة",
@@ -818,8 +1032,8 @@ export const translations = {
     },
     team: {
       title: "القيادة",
-      titleAccent: "الفريق.",
-      headline: "تعرف على",
+      titleAccent: "العمل المعقّد بسيطاً.",
+      headline: "الفريق الذي يجعل",
       tagline: "الفريق",
       leadershipHeading: "القيادة",
       qaHeading: "ضمان الجودة والاختبار",
@@ -884,7 +1098,8 @@ export const translations = {
     footer: {
       brand: "بلانوريوم",
       legalName: "شركة بلانوريوم المحدودة (Plannorium Ltd)",
-      tagline: "برمجيات مترابطة لفرق الرعاية الصحية والأعمال التي تعمل عبر الحدود.",
+      tagline: "نجعل العمل المعقّد بسيطاً، لكل فريق يقوم به.",
+      addressLines: ["71-75 شارع شيلتون", "لندن، WC2H 9JQ", "المملكة المتحدة"],
       linksTitle: "روابط",
       contactTitle: "اتصل بنا",
       email: "support@plannorium.com",
@@ -1063,12 +1278,17 @@ export const translations = {
     },
 
     ecosystem: {
-      title: "منتجات",
-      titleAccent: "مترابطة.",
-      tagline: "مجموعة المنتجات",
-      description: "خمسة منتجات تشترك في البيانات والهوية، لتنتقل الفرق بين المهام دون البدء من جديد.",
-      incomingModules: "ما يأتي لاحقاً",
-      incomingModulesDesc: "نطور أدوات إضافية عندما تلبي حاجة واضحة لدى العملاء.",
+      title: "فلسفة واحدة.",
+      titleAccent: "خمسة منتجات مترابطة.",
+      tagline: "المنظومة",
+      description: "يبسّط كل منتج من منتجات بلانوريوم نوعاً من العمل المعقّد، وتتشارك جميعها حساباً واحداً. يقود كورينيوم الطريق في الرعاية الصحية، وتتبعه بقية المنتجات خلال الربع الرابع من 2026.",
+      jumpTo: "انتقل إلى منتج",
+      today: "اليوم",
+      withPlannorium: "مع بلانوريوم",
+      incomingModules: "قطاعات أكثر، والفلسفة نفسها.",
+      incomingModulesDesc: "لا نبني منتجاً جديداً إلا إذا جعل نوعاً من العمل المعقّد أبسط بوضوح. تابع خارطة الطريق لترى ما يأتي لاحقاً.",
+      ctaRoadmap: "عرض خارطة الطريق",
+      ctaContact: "تواصل معنا",
 
       backToHome: "العودة للرئيسية",
       visionTitle: "الرؤية",
@@ -1329,6 +1549,210 @@ export const translations = {
       publishedOn: "نُشر في"
     },
 
+    story: {
+      problem: {
+        tagline: "المشكلة",
+        title: "هناك برنامج لكل شيء.",
+        titleAccent: "وهذه هي المشكلة.",
+        body: "تتنقّل الفرق التي تؤدي عملاً معقّداً بين البريد الإلكتروني وجداول البيانات والمحادثات وعشرات الأنظمة المتخصصة. كل أداة تحل جزءاً واحداً، ولا تجعل أيٌّ منها العمل أبسط، وتبقى المعرفة في أذهان قلة من الخبراء.",
+        symptoms: [
+          "معلومات تُدخل مرتين",
+          "خطوات لا يفهمها إلا الخبراء",
+          "ساعات تضيع بين الأدوات"
+        ],
+        tools: ["البريد الإلكتروني", "جداول البيانات", "المحادثات الجماعية", "النماذج الورقية", "الأنظمة القديمة", "المجلدات المشتركة"]
+      },
+      pillars: {
+        tagline: "كيف تساعد بلانوريوم",
+        title: "نظام واحد.",
+        titleAccent: "بسيط للجميع.",
+        items: [
+          {
+            title: "من أدوات متفرقة إلى نظام واحد مترابط",
+            desc: "نعمل على جمع الرسائل والمستندات والمحادثات والجداول في مكان واحد، لتُسجَّل المعلومة مرة واحدة وتُستخدم في كل مكان."
+          },
+          {
+            title: "مصمَّمة للقطاعات ذات العمل المعقّد",
+            desc: "نبدأ بالرعاية الصحية ونتوسع منها، ونصمم كل أداة وفق طريقة العمل الفعلية، لا العكس."
+          },
+          {
+            title: "أدوات ذكية تقلّل التعقيد",
+            desc: "تتولى الأتمتة الذكية المهام الروتينية: تكرار الخطوات وتنظيم المعلومات وإرشاد المستخدمين الجدد إلى الخطوة التالية."
+          },
+          {
+            title: "وقت أكثر لما يهم",
+            desc: "وقت أقل في ملاحقة التحديثات والتنقل بين التطبيقات، ووقت أكثر لمن تخدمهم وللعمل نفسه."
+          }
+        ],
+        ui: {
+          industries: ["الرعاية الصحية", "سلاسل الإمداد", "العمليات", "المؤسسات"],
+          now: "الآن",
+          next: "لاحقاً",
+          progress: "حوّل العمل إلى تقدّم",
+          actions: ["أتمتة", "تنظيم", "تعاون", "تحكّم كامل"],
+          days: ["الإثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة"],
+          focus: "ركّز على ما يهم"
+        }
+      },
+      industries: {
+        tagline: "من أين نبدأ",
+        title: "نبدأ بالرعاية الصحية.",
+        titleAccent: "ونمضي أبعد.",
+        subtitle: "الرعاية الصحية هي أول قطاع نعمل على تبسيطه. والأدوات التي نبنيها في الطريق، للاتفاقيات ومعرفة الفرق والتجارة، مصممة لتمتد إلى كل قطاع يقوم على عمل معقّد.",
+        today: "اليوم",
+        withPlannorium: "مع بلانوريوم",
+        visit: "زيارة",
+        status: {
+          october: "الإطلاق في أكتوبر",
+          q4: "قادم في الربع الرابع",
+          active: "متاح الآن"
+        },
+      },
+      products: {
+        curenium: {
+          label: "الرعاية الصحية",
+          product: "كورينيوم",
+          audience: "للمستشفيات والعيادات وفرق الرعاية",
+          headline: "أجنحة أهدأ، ورعاية أوضح.",
+          problem: "تتنقل فرق الرعاية بين السجلات وجداول المناوبات وأجهزة النداء والأوراق بينما ينتظر المرضى.",
+          solution: "يجمع كورينيوم تحديثات الفريق وملاحظات المرضى والأسرّة والحجوزات في واجهة واحدة، ليعرف كل طبيب وممرض ما يحتاج إلى اهتمامه تالياً.",
+          items: [
+            "يُبقي فريقك على تواصل",
+            "يختصر وقت التوثيق",
+            "ينظّم عمليات المستشفى",
+            "يجعل الرعاية أقرب إلى المرضى"
+          ],
+          ui: {
+            messages: ["نُقل مريض الغرفة 4B إلى الإفاقة", "نتائج المختبر جاهزة للسرير 2", "تم تحديث ملاحظات التسليم"],
+            noteTabs: ["الملاحظات", "العلامات الحيوية", "المختبر", "الأدوية"],
+            noteStatus: "حُفظت الملاحظة في السجل",
+            patient: "أمينة يوسف · 54",
+            bed: "السرير 3A",
+            available: "متاح",
+            depts: ["المختبر", "الصيدلية", "الفوترة"],
+            book: "احجز استشارة",
+            chooseDate: "اختر موعداً",
+            chooseDoctor: "اختر طبيباً",
+            bookNow: "احجز الآن",
+            confirmed: "تم التأكيد"
+          }
+        },
+        id: {
+          label: "الهوية",
+          product: "بلانوريوم ID",
+          audience: "لكل من يستخدم بلانوريوم",
+          headline: "حساب آمن واحد لكل شيء.",
+          problem: "كل أداة جديدة تعني كلمة مرور أخرى تتذكرها، وتسجيل دخول آخر تديره، ومكاناً آخر تُحفظ فيه بياناتك.",
+          solution: "تمنح بلانوريوم ID كل شخص حساباً واحداً محمياً بمفتاح مرور يعمل عبر جميع منتجات بلانوريوم، مع تحكم كامل في الجلسات والصلاحيات.",
+          items: [
+            "تسجيل دخول واحد لكل المنتجات",
+            "مفاتيح مرور بدلاً من كلمات المرور",
+            "اطّلع على كل جلسة نشطة",
+            "قرّر من يملك الوصول"
+          ],
+          ui: {
+            continueWith: "المتابعة باستخدام بلانوريوم ID",
+            passkey: "تم التحقق بمفتاح المرور",
+            useBiometrics: "استخدم بصمتك أو وجهك",
+            sessions: ["MacBook Pro · لندن", "iPhone · أبوجا", "Windows · الرياض"],
+            thisDevice: "هذا الجهاز",
+            signOut: "تسجيل الخروج",
+            apps: ["كورينيوم", "Plannorium Sign", "أينكس"],
+            access: "الوصول"
+          }
+        },
+        sign: {
+          label: "الاتفاقيات",
+          product: "Plannorium Sign",
+          audience: "لأي فريق يوقّع العقود ونماذج الموافقة",
+          headline: "اتفاقيات موقَّعة ومنجزة.",
+          problem: "تنتظر العقود الطابعات والماسحات وسلاسل البريد الطويلة، دون سجل واضح لمن وقّع على ماذا.",
+          solution: "يتحقق Plannorium Sign من كل موقّع، ويجمع التواقيع خلال دقائق، ويحتفظ بسجل واضح لكل خطوة.",
+          items: [
+            "تحقّق من كل موقّع",
+            "وقّع خلال دقائق، من أي جهاز",
+            "يوقّع الجميع بالترتيب الصحيح",
+            "سجل واضح لكل خطوة"
+          ],
+          ui: {
+            verified: "تم التحقق من الهوية",
+            checks: ["البريد الإلكتروني", "الهاتف", "وثيقة الهوية"],
+            document: "اتفاقية الخدمة.pdf",
+            signHere: "وقّع هنا",
+            signers: ["أنت", "الفريق القانوني", "العميل"],
+            done: "تم التوقيع",
+            waiting: "بانتظار التوقيع",
+            trail: ["أُرسل", "شوهد", "وُقّع", "اكتمل"]
+          }
+        },
+        aenex: {
+          label: "معرفة الفريق",
+          product: "أينكس",
+          audience: "للفرق التي تتوزع خبرتها في أماكن كثيرة",
+          headline: "معرفة فريقك، منظَّمة.",
+          problem: "تتوزع المستندات والملاحظات والإجراءات في أماكن كثيرة، ولا يعرف الموظفون الجدد من أين يبدؤون.",
+          solution: "سيجمع أينكس المستندات والجداول وسير العمل في مساحة عمل منظمة يسهل على أي شخص التنقل فيها.",
+          items: [
+            "المستندات والجداول والملاحظات معاً",
+            "اعثر على أي شيء في ثوانٍ",
+            "حوّل الإجراءات إلى قوائم مهام",
+            "يعرف الموظفون الجدد من أين يبدؤون"
+          ],
+          ui: {
+            workspace: "مساحة عمل الفريق",
+            pages: ["التهيئة", "السياسات", "الإجراءات", "ملاحظات الاجتماعات"],
+            search: "سياسة الإجازات",
+            results: ["سياسة الإجازات والغياب", "طلب إجازة: قائمة المهام"],
+            checklist: "جرد المخزون الشهري",
+            tasks: ["عدّ المخزون", "تسجيل الفروقات", "إرسال التقرير"],
+            startHere: "ابدأ من هنا",
+            welcome: ["اقرأ دليل الفريق", "جهّز حساباتك", "تعرّف على زميلك المرشد"]
+          }
+        },
+        fabrin: {
+          label: "التجارة",
+          product: "فابرين",
+          audience: "للعلامات التجارية والصنّاع وتجار الجملة والتجزئة",
+          headline: "من المنتج إلى المشتري، في مسار واحد.",
+          problem: "تتبعثر الطلبات والكتالوجات وتحديثات الإنتاج بين المحادثات والدفاتر وجداول البيانات.",
+          solution: "سيربط فابرين العلامات التجارية والمنتجين والموزعين وتجار التجزئة، ليُتابَع كل طلب من الرسالة الأولى حتى التسليم النهائي.",
+          items: [
+            "تُسجَّل الطلبات من الرسالة الأولى",
+            "شارك الكتالوج بلمسة واحدة",
+            "تابع الإنتاج مرحلة بمرحلة",
+            "كل الأطراف في مسار واحد"
+          ],
+          ui: {
+            message: "هل يمكنني الحصول على 40 قطعة بحلول الجمعة؟",
+            order: "طلب #1042 · 40 قطعة",
+            catalog: "كتالوج الربيع",
+            sent: "أُرسل",
+            stages: ["القص", "الخياطة", "التشطيب", "التسليم"],
+            parties: ["العلامة التجارية", "الصانع", "الموزع", "تاجر التجزئة"]
+          }
+        }
+      },
+      connected: {
+        tagline: "حساب واحد",
+        title: "تسجيل دخول واحد.",
+        titleAccent: "لكل الأدوات.",
+        subtitle: "تربط بلانوريوم ID كل شيء معاً. سجّل الدخول مرة واحدة، وتنتقل هويتك وصلاحياتك وبياناتك معك عبر جميع المنتجات.",
+        points: [
+          "سجّل الدخول مرة واحدة بمفتاح مرور",
+          "أدخل المعلومة مرة واحدة واستخدمها في كل مكان",
+          "اطّلع على من يملك الوصول وتحكّم فيه"
+        ],
+        cta: "احصل على بلانوريوم ID",
+        nodes: ["الرعاية الصحية", "التجارة", "المعرفة", "الاتفاقيات"]
+      },
+      closing: {
+        title: "العمل المعقّد،",
+        titleAccent: "أصبح بسيطاً.",
+        subtitle: "ابدأ بالأداة التي يحتاجها فريقك اليوم، وكل ما عداها يترابط عندما تكون مستعداً.",
+        ctaPrimary: "استكشاف المنتجات",
+        ctaSecondary: "تواصل معنا"
+      }
+    },
     landing: {
       curenium: {
         tagline: "بنية تحتية سريرية موجهة بالذكاء الاصطناعي",
@@ -1429,7 +1853,7 @@ export const translations = {
         line2Accent: "التي تجعل العمل بسيطاً.",
         line3: "ضجيج أقل، وضوح أكبر،",
         line3Accent: "وعمل أكثر إتقاناً.",
-        subtext: "توجد بلانوريوم لبناء البنية التحتية التي تجعل العمل المهم أكثر بساطة وترابطاً وذكاءً."
+        subtext: "مهمتنا: أن نضع الخبرة التي يقوم عليها العمل المعقّد في متناول كل فريق وفي كل مكان، لتكون مشتركة بين الجميع بدلاً من أن تبقى حكراً على قلة."
       },
       protocol: {
         tagline: "كيف تترابط",
