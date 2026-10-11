@@ -6,7 +6,7 @@ import { ArrowRight, Check } from 'lucide-react';
 import { useLanguage } from "@/contexts/LanguageContext";
 
 const nodes: { name: string; logo: string; logoClass?: string; x: number; y: number }[] = [
-  { name: 'Curenium', logo: '/curenium-logo.png', x: 50, y: 10 },
+  { name: 'Curenium', logo: '/curenium-mark.svg', x: 50, y: 10 },
   { name: 'Fabrin', logo: '/fabrin-logo.png', logoClass: 'h-4 w-auto my-1.5 brightness-0 invert', x: 85, y: 50 },
   { name: 'Aenex', logo: '/Aenex--white.png', x: 50, y: 90 },
   { name: 'Plannorium Sign', logo: '/logo.png', x: 15, y: 50 },

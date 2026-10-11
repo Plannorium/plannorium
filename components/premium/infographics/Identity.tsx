@@ -7,7 +7,7 @@ import { Bar, HighlightGrid, Surface, useProductCopy } from "./shared";
 
 /* 1. One login: a sign-in card that unlocks every product */
 const LoginVisual = ({ label }: { label: string }) => {
-  const logos = ['/curenium-logo.png', '/logo.png', '/Aenex--white.png'];
+  const logos = ['/curenium-mark.svg', '/logo.png', '/Aenex--white.png'];
   return (
     <div className="w-full max-w-[270px] mx-auto">
       <Surface className="p-4">
@@ -97,7 +97,7 @@ const SessionsVisual = ({ sessions, thisDevice, signOut }: { sessions: string[];
 
 /* 4. Access: per-app switches */
 const AccessVisual = ({ apps, access }: { apps: string[]; access: string }) => {
-  const logos = ['/curenium-logo.png', '/logo.png', '/Aenex--white.png'];
+  const logos = ['/curenium-mark.svg', '/logo.png', '/Aenex--white.png'];
   return (
     <Surface className="w-full max-w-[270px] mx-auto p-4">
       <p className="text-[10px] uppercase tracking-widest font-bold text-mercury/40 mb-3">{access}</p>

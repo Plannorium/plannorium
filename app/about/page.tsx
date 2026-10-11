@@ -38,8 +38,8 @@ export default function AboutPage() {
   const closingPillars = (t("about.closing.pillars") as string[]) || [];
 
   const productIcons: Record<string, any> = {
-    "Curenium": "/curenium-logo.png",
-    "كورينيوم": "/curenium-logo.png",
+    "Curenium": "/curenium-mark.svg",
+    "كورينيوم": "/curenium-mark.svg",
     "Plannorium Sign": "/logo.png",
     "بلانوريوم ساين": "/logo.png",
     "Plannorium Identity": "/logo.png",
@@ -234,7 +234,7 @@ export default function AboutPage() {
                 <div className="flex items-center gap-4">
                   <div className="w-14 h-14 rounded-2xl bg-white/5 border border-white/10 p-3 flex items-center justify-center">
                     <img
-                      src="/curenium-logo.png"
+                      src="/curenium-mark.svg"
                       alt="Curenium"
                       className="w-full h-full object-contain"
                     />
