@@ -1,5 +1,7 @@
 "use client";
 
+import PlannoriumWordmark from "@/components/brand/PlannoriumWordmark";
+import { SignWordmark } from "@/components/brand/SignMark";
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -96,11 +98,11 @@ export default function IndustryTabs() {
               <div className="relative z-10">
                 <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
                   <div className="flex items-center gap-4">
-                    <div className="w-12 h-12 rounded-2xl bg-white/5 flex items-center justify-center border border-white/10">
+                    <div hidden={meta.key === "id" || meta.key === "sign"} className={meta.key === "id" || meta.key === "sign" ? "hidden" : "w-12 h-12 rounded-2xl bg-white/5 flex items-center justify-center border border-white/10"}>
                       <img src={meta.logo} alt={copy.product} className={meta.logoClass ?? "w-6 h-6 object-contain"} />
                     </div>
                     <div>
-                      <h3 className="text-2xl font-display font-bold text-white">{copy.product}</h3>
+                      <h3 className="text-2xl font-display font-bold text-white">{meta.key === "id" ? <PlannoriumWordmark suffix="ID" /> : meta.key === "sign" ? <SignWordmark /> : copy.product}</h3>
                       <p className="text-sm text-mercury/50">{copy.audience}</p>
                     </div>
                   </div>

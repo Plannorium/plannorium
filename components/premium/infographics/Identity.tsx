@@ -1,5 +1,6 @@
 "use client";
 
+import { PlannoriumBrandText } from "@/components/brand/PlannoriumWordmark";
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Check, Fingerprint, Laptop, Smartphone, Monitor, LogOut } from 'lucide-react';
@@ -7,16 +8,16 @@ import { Bar, HighlightGrid, Surface, useProductCopy } from "./shared";
 
 /* 1. One login: a sign-in card that unlocks every product */
 const LoginVisual = ({ label }: { label: string }) => {
-  const logos = ['/curenium-mark.svg', '/logo.png', '/Aenex--white.png'];
+  const logos = ['/curenium-mark.svg', '/sign-mark.svg', '/Aenex--white.png'];
   return (
     <div className="w-full max-w-[270px] mx-auto">
       <Surface className="p-4">
-        <img src="/logo.png" alt="" className="w-8 h-8 mx-auto mb-3" />
+        <img src="/plannorium-icon.png" alt="" className="w-8 h-8 mx-auto mb-3" />
         <Bar w="60%" className="mx-auto mb-1.5" />
         <Bar w="40%" className="mx-auto mb-4" />
         <div className="flex items-center justify-center gap-2 rounded-xl bg-brand text-obsidian text-[11px] font-bold px-3 py-2.5">
-          <img src="/logo.png" alt="" className="w-4 h-4 brightness-0" />
-          <span className="truncate">{label}</span>
+
+          <span className="truncate"><PlannoriumBrandText text={label} /></span>
         </div>
       </Surface>
       <div className="flex justify-center gap-3 mt-3">
@@ -97,7 +98,7 @@ const SessionsVisual = ({ sessions, thisDevice, signOut }: { sessions: string[];
 
 /* 4. Access: per-app switches */
 const AccessVisual = ({ apps, access }: { apps: string[]; access: string }) => {
-  const logos = ['/curenium-mark.svg', '/logo.png', '/Aenex--white.png'];
+  const logos = ['/curenium-mark.svg', '/sign-mark.svg', '/Aenex--white.png'];
   return (
     <Surface className="w-full max-w-[270px] mx-auto p-4">
       <p className="text-[10px] uppercase tracking-widest font-bold text-mercury/40 mb-3">{access}</p>

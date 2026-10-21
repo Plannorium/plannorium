@@ -40,10 +40,10 @@ export default function AboutPage() {
   const productIcons: Record<string, any> = {
     "Curenium": "/curenium-mark.svg",
     "كورينيوم": "/curenium-mark.svg",
-    "Plannorium Sign": "/logo.png",
-    "بلانوريوم ساين": "/logo.png",
-    "Plannorium Identity": "/logo.png",
-    "بلانوريوم آيدنتيتي": "/logo.png",
+    "Plannorium Sign": "/sign-mark.svg",
+    "بلانوريوم ساين": "/sign-mark.svg",
+    "Plannorium Identity": "/plannorium-icon.png",
+    "بلانوريوم آيدنتيتي": "/plannorium-icon.png",
     "Aenex": "/Aenex--white.png",
     "أينكس": "/Aenex--white.png",
     "Fabrin": "/fabrin-logo.png",
@@ -372,7 +372,7 @@ export default function AboutPage() {
             {/* Ecosystem Products List */}
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
               {ecosystemProducts.map((p, i) => {
-                const logoSrc = productIcons[p.name] || "/logo.png";
+                const logoSrc = productIcons[p.name] || "/plannorium-icon.png";
                 return (
                   <div
                     key={i}

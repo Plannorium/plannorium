@@ -1,5 +1,7 @@
 "use client";
 
+import PlannoriumWordmark from "@/components/brand/PlannoriumWordmark";
+
 import React from "react";
 import Link from "next/link";
 import { useLanguage } from "@/contexts/LanguageContext";
@@ -52,10 +54,7 @@ export default function PremiumFooter() {
           {/* Brand Column */}
           <div className="sm:col-span-2 md:col-span-3 lg:col-span-1">
             <Link href="/" className="flex items-center gap-2 mb-6">
-              <img src="/logo.png" alt="Plannorium" className="w-8 h-8 object-contain" />
-              <span className="text-2xl font-display font-bold text-white tracking-tight">
-                {t("footer.brand")}
-              </span>
+              <PlannoriumWordmark className="text-2xl font-display font-bold text-white tracking-tight" />
             </Link>
             <p className="text-mercury/40 text-sm leading-relaxed mb-6 max-w-xs">
               {t("footer.tagline")}

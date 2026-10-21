@@ -1,5 +1,7 @@
 "use client";
 
+import PlannoriumWordmark from "@/components/brand/PlannoriumWordmark";
+
 import React, { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useLanguage } from "@/contexts/LanguageContext";
@@ -65,14 +67,7 @@ export default function PremiumNavbar() {
       >
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2 group">
-          <img
-            src="/logo.png"
-            alt="Plannorium"
-            className="w-8 h-8 object-contain group-hover:scale-110 transition-transform duration-500"
-          />
-          <span className="text-xl font-display font-bold tracking-tight text-white uppercase">
-            {t("navigation.brand")}
-          </span>
+          <PlannoriumWordmark className="text-2xl font-display font-bold text-white tracking-tight" />
         </Link>
 
         {/* Desktop Links */}

@@ -55,7 +55,7 @@ const ConnectVisual = () => {
         <animate attributeName="opacity" values="0.9;0.3;0.9" dur="3.2s" repeatCount="indefinite" />
       </circle>
       <rect x="206" y="63" width="84" height="84" rx="22" fill="#0f1f19" stroke="rgba(16,185,129,0.45)" />
-      <image href="/logo.png" x="226" y="83" width="44" height="44" />
+      <image href="/plannorium-icon.png" x="226" y="83" width="44" height="44" />
     </svg>
   );
 };

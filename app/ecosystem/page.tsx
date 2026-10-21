@@ -1,5 +1,7 @@
 "use client";
 
+import PlannoriumWordmark from "@/components/brand/PlannoriumWordmark";
+import { SignWordmark } from "@/components/brand/SignMark";
 import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
@@ -101,10 +103,10 @@ export default function EcosystemPage() {
                 <div className="min-w-0">
                   <StatusPill status={meta.status} label={t(`story.industries.status.${meta.status}`)} />
                   <div className="flex items-center gap-4 mt-6 mb-3">
-                    <span className="w-12 h-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center shrink-0">
+                    <span className={meta.key === "id" || meta.key === "sign" ? "hidden" : "w-12 h-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center shrink-0"}>
                       <img src={meta.logo} alt={copy.product} className={meta.logoClass ?? "w-6 h-6 object-contain"} />
                     </span>
-                    <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold text-white truncate">{copy.product}</h2>
+                    <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold text-white truncate">{meta.key === "id" ? <PlannoriumWordmark suffix="ID" /> : meta.key === "sign" ? <SignWordmark /> : copy.product}</h2>
                   </div>
                   <p className="text-sm text-mercury/50 mb-6">{copy.audience}</p>
                   <h3 className="text-2xl md:text-4xl font-display font-bold text-white leading-tight">

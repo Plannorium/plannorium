@@ -31,7 +31,7 @@ Product URL: https://curenium.plannorium.com
 
 ### Plannorium Sign
 
-Plannorium Sign supports digital signing, signer identity verification, biometric binding, and contract records. Its public launch is planned for October 2026. Until that launch, do not describe it as publicly available.
+Plannorium Sign supports digital signing, signer identity verification, audit records of administrative actions, and contract records. Its public launch is planned for October 2026. Until that launch, do not describe it as publicly available.
 
 Product URL: https://sign.plannorium.com
 
@@ -43,7 +43,7 @@ Product URL: https://aenex.plannorium.com
 
 ### Plannorium ID
 
-Plannorium ID provides secure identity and access across the Plannorium product family, including biometric and passkey-based protection.
+Plannorium ID provides secure identity and access across the Plannorium product family, including passkey sign-in.
 
 Product URL: https://id.plannorium.com
 

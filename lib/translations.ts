@@ -455,7 +455,7 @@ export const translations = {
       description: "Plannorium uses encryption, access controls, audit records, and monitoring to protect data across its products.",
       features: [
         { title: "AES-256 Encryption", desc: "Sensitive data is encrypted at rest, with secure transport protection while it moves between systems." },
-        { title: "Biometric Binding", desc: "Multi-factor authentication is integrated directly into document signing and clinical access." },
+        { title: "Passkey sign-in", desc: "Passkey sign-in protects access across Plannorium products." },
         { title: "Zero Knowledge", desc: "We design our systems so that sensitive data is only accessible to authorized end-users." },
         { title: "Intrusion Detection", desc: "Automated monitoring flags suspicious activity for review and response." },
         { title: "Resilient Hosting", desc: "Redundant infrastructure helps services remain available when individual systems fail." },
@@ -556,7 +556,7 @@ export const translations = {
         jurisdiction: "Primary Jurisdiction: United Kingdom.",
         text2: "While our principal legal base is in the United Kingdom, Plannorium serves customers across markets, with an initial focus on the MEA and MENA regions. We respect applicable local business laws, data sovereignty requirements, and regulations in each territory where our services are offered.",
         address: "71-75 Shelton Street, London, WC2H 9JQ, United Kingdom",
-        reg: "Registration: UK-PLN-OS-2026",
+        reg: "Data hosted in the EU and UK; UK GDPR is our primary framework",
         globalReach: "Global Reach"
       },
       content: {
@@ -811,7 +811,7 @@ export const translations = {
         verifyTitle: "Identity Verification",
         verifyDesc: "Secure multi-factor proofing before document access.",
         drawTitle: "Visual Signature",
-        drawDesc: "Draw or upload your legal signature with biometric binding.",
+        drawDesc: "Draw or upload your signature with a clear record of each step.",
         statusSigning: "Signing...",
         statusVerified: "Verified",
         completed: "Contract Executed",
@@ -832,7 +832,7 @@ export const translations = {
         globalIdentity: "Global Identity",
         securityScore: "Security Score",
         passkeyProtection: "Passkey Protection",
-        passkeyDesc: "Your digital identity is secured with biometric hardware level protection.",
+        passkeyDesc: "Protect your digital identity with passkey sign-in.",
         activeSessions: "Active Sessions",
         verifiedDevices: "Verified Devices",
         oauthApps: "OAuth Apps",
@@ -870,7 +870,7 @@ export const translations = {
         portableTitle: "Portable Identity",
         portableDesc: "Your secure credentials travel with you across all Plannorium ecosystem products.",
         securityTitle: "Strong Protection",
-        securityDesc: "Protected with end-to-end encryption and multi-factor biometric authentication."
+        securityDesc: "Encrypted in transit and at rest. Passkey sign-in."
       },
       fabrin: {
         title: "Commerce Ecosystem",
@@ -918,7 +918,7 @@ export const translations = {
             title: "Digital Signing",
             product: "Plannorium Sign",
             desc: "Teams can verify signers, execute contracts, and keep a clear record of every step.",
-            feature: "Biometric Signing"
+            feature: "Recorded signatures"
           },
           {
             title: "Shared Knowledge",
@@ -1393,7 +1393,7 @@ export const translations = {
       description: "تستخدم بلانوريوم التشفير وضوابط الوصول وسجلات التدقيق والمراقبة لحماية البيانات عبر منتجاتها.",
       features: [
         { title: "تشفير AES-256", desc: "البيانات المخزنة والمتحركة محمية بأعلى معايير البروتوكولات التشفيرية." },
-        { title: "الارتباط البيومتري", desc: "المصادقة متعددة العوامل مدمجة مباشرة في توقيع المستندات والوصول السريري." },
+        { title: "تسجيل الدخول بمفتاح مرور", desc: "تحمي مفاتيح المرور الوصول إلى منتجات بلانوريوم." },
         { title: "المعرفة الصفرية", desc: "نحن نصمم أنظمتنا بحيث لا يمكن الوصول إلى البيانات الحساسة إلا للمستخدمين المصرح لهم." },
         { title: "كشف التسلل", desc: "ترصد المراقبة الآلية النشاط المشبوه للمراجعة والاستجابة." },
         { title: "استضافة مرنة", desc: "تساعد البنية التحتية الاحتياطية في استمرار الخدمات عند تعطل نظام منفرد." },
@@ -1494,7 +1494,7 @@ export const translations = {
         jurisdiction: "الولاية القضائية الأساسية: المملكة المتحدة.",
         text2: "بينما تقع قاعدتنا القانونية الرئيسية في المملكة المتحدة، تعمل بلانوريوم كطبقة تنسيق موزعة عالمياً، مع التركيز بشكل أساسي على منطقتي الشرق الأوسط وأفريقيا. نحن نحترم ونلتزم بدقة بقوانين الأعمال المحلية، وتفويضات سيادة البيانات، واللوائح الصناعية لكل منطقة يتم فيها نشر خدماتنا.",
         address: "71-75 شارع شيلتون، لندن، WC2H 9JQ، المملكة المتحدة",
-        reg: "التسجيل: UK-PLN-OS-2026",
+        reg: "تُستضاف البيانات في الاتحاد الأوروبي والمملكة المتحدة؛ وإطارنا الأساسي هو UK GDPR",
         globalReach: "التوافق العالمي"
       },
       content: {
@@ -1749,7 +1749,7 @@ export const translations = {
         verifyTitle: "تحقق من الهوية",
         verifyDesc: "توثيق آمن متعدد العوامل قبل الوصول إلى المستند.",
         drawTitle: "التوقيع المرئي",
-        drawDesc: "ارسم أو ارفع توقيعك القانوني مع ربط بيومتري.",
+        drawDesc: "ارسم توقيعك أو ارفعه مع سجل واضح لكل خطوة.",
         statusSigning: "جاري التوقيع...",
         statusVerified: "تم التحقق",
         completed: "تم تنفيذ العقد",
@@ -1770,7 +1770,7 @@ export const translations = {
         globalIdentity: "الهوية العالمية",
         securityScore: "مستوى الأمان",
         passkeyProtection: "حماية مفتاح المرور",
-        passkeyDesc: "هويتك الرقمية مؤمنة بحماية بيومترية على مستوى الأجهزة.",
+        passkeyDesc: "احمِ هويتك الرقمية بتسجيل الدخول بمفتاح مرور.",
         activeSessions: "الجلسات النشطة",
         verifiedDevices: "الأجهزة الموثقة",
         oauthApps: "تطبيقات الربط",
@@ -1808,7 +1808,7 @@ export const translations = {
         portableTitle: "الهوية المحمولة",
         portableDesc: "تنتقل بيانات اعتمادك الآمنة معك عبر جميع منتجات منظومة بلانوريوم.",
         securityTitle: "حماية قوية",
-        securityDesc: "محمي بتشفير طرفي ومصادقة بيومترية متعددة العوامل."
+        securityDesc: "مشفّر أثناء النقل والتخزين. تسجيل الدخول بمفتاح مرور."
       },
       fabrin: {
         title: "منظومة التجارة",
@@ -1856,7 +1856,7 @@ export const translations = {
             title: "التوقيع الرقمي",
             product: "Plannorium Sign",
             desc: "يمكن للفرق التحقق من الموقعين وتنفيذ العقود والاحتفاظ بسجل واضح لكل خطوة.",
-            feature: "توقيع بيومتري"
+            feature: "تواقيع مسجلة"
           },
           {
             title: "المعرفة المشتركة",
