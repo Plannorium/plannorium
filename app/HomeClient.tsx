@@ -17,9 +17,9 @@ export default function Home() {
     <div className="relative min-h-screen bg-obsidian selection:bg-brand selection:text-obsidian overflow-x-hidden">
       {/* Global Noise Overlay */}
       <div className="noise-overlay" />
-      
+
       <PremiumNavbar />
-      
+
       <main>
         {/* Story: problem → how we help → industries → one account → mission */}
         <PremiumHero />
@@ -32,7 +32,7 @@ export default function Home() {
         <Team />
         <ClosingCTA />
       </main>
-      
+
       <PremiumFooter />
     </div>
   );
