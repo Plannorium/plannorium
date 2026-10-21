@@ -20,7 +20,6 @@ type TeamMember = {
 const leadershipImages = [
   "/team-mustapha.png",
   "/team-gavin.png",
-  "/team-bolu.png",
 ];
 
 const qaImages = ["/Ahmed-guettaf-upscaled.png", "/lesedi.jpg"];
@@ -131,7 +130,7 @@ export default function Team() {
             </h3>
             <div className="h-px w-12 md:w-16 bg-gradient-to-l from-transparent to-white/15" />
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8 max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 max-w-4xl mx-auto">
             {leadership.map((member, index) => (
               <article
                 key={member.name}
@@ -143,7 +142,7 @@ export default function Team() {
                       src={leadershipImages[index]}
                       alt={member.name}
                       fill
-                      sizes="(min-width: 768px) 33vw, 100vw"
+                      sizes="(min-width: 768px) 50vw, 100vw"
                       className="w-full h-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.025] motion-reduce:transform-none motion-reduce:transition-none"
                     />
                     <div className="absolute inset-0 bg-linear-to-t from-obsidian via-obsidian/20 to-transparent opacity-95" />

@@ -105,13 +105,6 @@ export const translations = {
             linkedin: "https://www.linkedin.com/in/gavin-hendriks/"
           }
         },
-        {
-          name: "Bolu Oyewale",
-          role: "Chief Technology Officer",
-          social: {
-            linkedin: "https://www.linkedin.com/in/boluoyewale/"
-          }
-        },
       ],
       qa: [
         {
@@ -1052,13 +1045,6 @@ export const translations = {
           role: "الرئيس التنفيذي للعمليات",
           social: {
             linkedin: "https://www.linkedin.com/in/gavin-hendriks/"
-          }
-        },
-        {
-          name: "بولو أوييوالي",
-          role: "الرئيس التنفيذي للتكنولوجيا",
-          social: {
-            linkedin: "https://www.linkedin.com/in/boluoyewale/"
           }
         },
       ],
