@@ -125,24 +125,6 @@ export const translations = {
       supporting:
         "Leadership and specialists shaping Plannorium's product vision, engineering, and quality.",
     },
-    testimonials: {
-      title: "What Our Users Say",
-      items: [
-        {
-          quote: "Fabrin changed how I prototype. It is faster and more eco-friendly!",
-          author: "Creative Designer",
-        },
-        {
-          quote:
-            "Curenium streamlined our operations, saving us hours every week.",
-          author: "Startup Founder",
-        },
-        {
-          quote: "Plannorium's tools are intuitive and powerful.",
-          author: "Tech Entrepreneur",
-        },
-      ],
-    },
     footer: {
       brand: "Plannorium",
       legalName: "Plannorium Ltd",
@@ -385,38 +367,38 @@ export const translations = {
       tagline: "Regulatory Framework",
       title: "Trust by",
       titleAccent: "Design.",
-      description: "Plannorium is registered in the United Kingdom and architected to comply with global data sovereignty standards, prioritizing the UK and MEA/MENA regions.",
+      description: "Plannorium builds its products around the data-protection and electronic-signature rules of the regions we operate in.",
       globalReach: "Global Reach",
       items: [
         {
           title: "Primary Jurisdiction",
           org: "GDPR, United Kingdom",
           desc: "Our core data governance is rooted in the United Kingdom and follows the UK GDPR framework for primary account services.",
-          status: "Registered"
+          status: "Primary framework"
         },
         {
-          title: "Global Data Sovereignty",
-          org: "GCC & International Standards",
-          desc: "We respect and implement the local health data residency and electronic transaction requirements of every country we operate in globally, starting with the UK and MEA/MENA.",
-          status: "Compliant"
+          title: "Data Location",
+          org: "Regional requirements",
+          desc: "Data is hosted in the EU and UK. Before going live in a new region, we review its data-residency and electronic-transaction rules with the customer.",
+          status: "Reviewed per region"
         },
         {
           title: "Clinical Governance",
-          org: "Global & Regional Health Acts",
-          desc: "Curenium follows strict clinical audit trails, ensuring patient records meet the specific medical privacy mandates of local Health Authorities.",
-          status: "Active"
+          org: "Health authority rules",
+          desc: "Curenium records who viewed or changed each patient record, and when, so care providers can meet the privacy rules of their health authorities.",
+          status: "Built in"
         },
         {
           title: "Contractual Validity",
           org: "Electronic Transaction Laws",
-          desc: "Plannorium Sign contracts are engineered to be fully enforceable under the Electronic Acts of our respective operating territories.",
-          status: "Certified"
+          desc: "Plannorium Sign is designed to meet the electronic-signature laws of the regions we operate in. It verifies each signer and keeps a record of every step.",
+          status: "By design"
         }
       ],
       protocols: [
-        { title: "Data Residency", desc: "We ensure that sensitive clinical and commercial data resides within the prescribed geographic territory of the region it serves." },
-        { title: "Audit Readiness", desc: "Plannorium provides transparent audit logs and reporting tools to help your enterprise meet regulatory scrutiny instantly." },
-        { title: "SSO Integration", desc: "Unified identity management prevents unauthorized access and ensures clear privilege hierarchy across all apps." }
+        { title: "Where Data Lives", desc: "Customer data is hosted in the EU and UK, and customers receive the full list of providers that process it." },
+        { title: "Audit Readiness", desc: "Plannorium keeps audit records and reports that help your organisation answer regulators and auditors." },
+        { title: "One Sign-in", desc: "One Plannorium ID across products, with roles that control who can see what." }
       ],
       footerText: "Request formal compliance documentation",
       footerEmail: "support@plannorium.com"
@@ -456,10 +438,10 @@ export const translations = {
       features: [
         { title: "AES-256 Encryption", desc: "Sensitive data is encrypted at rest, with secure transport protection while it moves between systems." },
         { title: "Passkey sign-in", desc: "Passkey sign-in protects access across Plannorium products." },
-        { title: "Zero Knowledge", desc: "We design our systems so that sensitive data is only accessible to authorized end-users." },
-        { title: "Intrusion Detection", desc: "Automated monitoring flags suspicious activity for review and response." },
+        { title: "Least-Privilege Access", desc: "Access is limited by role, so people only see the data their work needs." },
+        { title: "Monitoring and Alerts", desc: "Errors and outages raise alerts for our team, day and night." },
         { title: "Resilient Hosting", desc: "Redundant infrastructure helps services remain available when individual systems fail." },
-        { title: "TLS 1.3 Protocol", desc: "All communications are forced through the latest, most secure transport layer protocols." }
+        { title: "Encrypted Connections", desc: "All traffic travels over HTTPS with modern TLS." }
       ],
       infrastructure: {
         title: "Hardened Infrastructure",
@@ -469,8 +451,8 @@ export const translations = {
         permsDesc: "RBAC (Role-Based Access Control) ensures that staff only see the data they need, precisely when they need it."
       },
       footer: {
-        monitoring: "Live Security Monitoring",
-        systemsStatus: "All Systems Operational."
+        monitoring: "Continuous Monitoring",
+        systemsStatus: "Uptime and errors are monitored around the clock."
       }
     },
     privacy: {
@@ -883,7 +865,7 @@ export const translations = {
         },
         aiAssistant: {
           title: "Cura",
-          suggestion: "Review needed: Ward B vitals match a pattern associated with early sepsis.",
+          suggestion: "Review needed: Ward B vitals are 2 hours overdue.",
           action: "Review Care Plan",
           referral: "Request Specialist Review",
           status: "Reviewing Live Vitals...",
@@ -1090,20 +1072,6 @@ export const translations = {
       ],
       supporting:
         "القيادة والمتخصصون الذين يشكلون رؤية منتجات بلانوريوم وهندستها وجودتها.",
-    },
-    testimonials: {
-      title: "ماذا يقول مستخدمونا",
-      items: [
-        {
-          quote: "غير فابرين طريقة نمذجتي. أصبح العمل أسرع وأكثر صداقة للبيئة!",
-          author: "مصمم إبداعي",
-        },
-        {
-          quote: "بسط كورينيوم عملياتنا، مما وفر لنا ساعات كل أسبوع.",
-          author: "مؤسس شركة ناشئة",
-        },
-        { quote: "أدوات بلانوريوم بديهية وقوية.", author: "رائد أعمال تقني" },
-      ],
     },
     footer: {
       brand: "بلانوريوم",
@@ -1347,38 +1315,38 @@ export const translations = {
       tagline: "الإطار التنظيمي",
       title: "الثقة عبر",
       titleAccent: "التصميم.",
-      description: "بلانوريوم مسجلة في المملكة المتحدة ومصممة للامتثال لمعايير الحوكمة السريرية وسيادة البيانات المتنوعة عالمياً، مع إعطاء الأولوية لمنطقتي الشرق الأوسط وأفريقيا.",
+      description: "تبني بلانوريوم منتجاتها وفق قواعد حماية البيانات والتوقيع الإلكتروني في المناطق التي نعمل فيها.",
       globalReach: "التوافق العالمي",
       items: [
         { 
           title: "الولاية القضائية الأساسية", 
           org: "GDPR، المملكة المتحدة", 
           desc: "حوكمة البيانات الأساسية لدينا متجذرة في المملكة المتحدة، مع الالتزام الصارم بإطار UK GDPR لجميع عمليات تنسيق الحسابات الأساسية.",
-          status: "مسجل"
+          status: "الإطار الأساسي"
         },
         { 
-          title: "السيادة العالمية للبيانات", 
-          org: "المعايير الدولية ودول مجلس التعاون الخليجي", 
-          desc: "نحن نحترم وننفذ متطلبات إقامة البيانات الصحية المحلية والمعاملات الإلكترونية لكل بلد نعمل فيه عالمياً، بدءاً من المملكة المتحدة ومنطقة الشرق الأوسط وأفريقيا.",
-          status: "متوافق"
+          title: "موقع البيانات", 
+          org: "المتطلبات الإقليمية", 
+          desc: "تُستضاف البيانات في الاتحاد الأوروبي والمملكة المتحدة. وقبل الإطلاق في أي منطقة جديدة، نراجع مع العميل قواعد إقامة البيانات والمعاملات الإلكترونية فيها.",
+          status: "مراجعة لكل منطقة"
         },
         { 
           title: "الحوكمة السريرية", 
-          org: "قوانين الصحة العالمية والإقليمية", 
-          desc: "يتبع كورينيوم مسارات تدقيق سريري صارمة، مما يضمن تلبية سجلات المرضى لتفويضات الخصوصية الطبية المحددة للسلطات الصحية المحلية.",
-          status: "نشط"
+          org: "قواعد السلطات الصحية", 
+          desc: "يسجّل كورينيوم من اطّلع على كل سجل مريض أو عدّله ومتى، ليتمكن مقدمو الرعاية من الالتزام بقواعد الخصوصية لدى سلطاتهم الصحية.",
+          status: "مدمج"
         },
         { 
           title: "الصلاحية التعاقدية", 
           org: "قوانين المعاملات الإلكترونية", 
-          desc: "تم تصميم عقود Plannorium Sign لتكون قابلة للتنفيذ بالكامل بموجب القوانين الإلكترونية للأقاليم التشغيلية المعنية.",
-          status: "معتمد"
+          desc: "صُمّم Plannorium Sign ليتوافق مع قوانين التوقيع الإلكتروني في المناطق التي نعمل فيها، فهو يتحقق من هوية كل موقّع ويحتفظ بسجل لكل خطوة.",
+          status: "بالتصميم"
         }
       ],
       protocols: [
-        { title: "إقامة البيانات", desc: "نحن نضمن أن البيانات السريرية والتجارية الحساسة تقيم داخل الإقليم الجغرافي المحدد للمنطقة التي تخدمها." },
-        { title: "جاهزية التدقيق", desc: "توفر بلانوريوم سجلات تدقيق شفافة وأدوات إعداد تقارير لمساعدة مؤسستك في تلبية الرقابة التنظيمية على الفور." },
-        { title: "تكامل SSO", desc: "تمنع إدارة الهوية الموحدة الوصول غير المصرح به وتضمن تسلسلاً هرمياً واضحاً للامتيازات عبر جميع التطبيقات." }
+        { title: "أين تُحفظ البيانات", desc: "تُستضاف بيانات العملاء في الاتحاد الأوروبي والمملكة المتحدة، ويحصل العملاء على القائمة الكاملة بمزودي الخدمات الذين يعالجونها." },
+        { title: "جاهزية التدقيق", desc: "تحتفظ بلانوريوم بسجلات تدقيق وتقارير تساعد مؤسستك على الرد على الجهات التنظيمية والمدققين." },
+        { title: "تسجيل دخول موحّد", desc: "حساب Plannorium ID واحد عبر جميع المنتجات، مع أدوار تحدد من يمكنه الاطلاع على ماذا." }
       ],
       footerText: "اطلب وثائق الامتثال الرسمية",
       footerEmail: "support@plannorium.com"
@@ -1416,12 +1384,12 @@ export const translations = {
       titleAccent: "في كل طبقة.",
       description: "تستخدم بلانوريوم التشفير وضوابط الوصول وسجلات التدقيق والمراقبة لحماية البيانات عبر منتجاتها.",
       features: [
-        { title: "تشفير AES-256", desc: "البيانات المخزنة والمتحركة محمية بأعلى معايير البروتوكولات التشفيرية." },
+        { title: "تشفير AES-256", desc: "تُشفَّر البيانات الحساسة أثناء التخزين، وتُحمى أثناء انتقالها بين الأنظمة." },
         { title: "تسجيل الدخول بمفتاح مرور", desc: "تحمي مفاتيح المرور الوصول إلى منتجات بلانوريوم." },
-        { title: "المعرفة الصفرية", desc: "نحن نصمم أنظمتنا بحيث لا يمكن الوصول إلى البيانات الحساسة إلا للمستخدمين المصرح لهم." },
-        { title: "كشف التسلل", desc: "ترصد المراقبة الآلية النشاط المشبوه للمراجعة والاستجابة." },
+        { title: "أقل قدر من الصلاحيات", desc: "يُقيَّد الوصول حسب الدور، فلا يرى كل شخص إلا البيانات التي يحتاجها عمله." },
+        { title: "المراقبة والتنبيهات", desc: "تُطلق الأخطاء والأعطال تنبيهات لفريقنا ليلاً ونهاراً." },
         { title: "استضافة مرنة", desc: "تساعد البنية التحتية الاحتياطية في استمرار الخدمات عند تعطل نظام منفرد." },
-        { title: "بروتوكول TLS 1.3", desc: "يتم إجبار جميع الاتصالات من خلال أحدث بروتوكولات طبقة النقل وأكثرها أماناً." }
+        { title: "اتصالات مشفّرة", desc: "تنتقل جميع البيانات عبر HTTPS باستخدام بروتوكول TLS حديث." }
       ],
       infrastructure: {
         title: "بنية تحتية محصنة",
@@ -1431,8 +1399,8 @@ export const translations = {
         permsDesc: "تضمن ميزة RBAC (الكم في الوصول القائم على الأدوار) أن يرى الموظفون البيانات التي يحتاجونها فقط، وبالضبط عندما يحتاجون إليها."
       },
       footer: {
-        monitoring: "مراقبة أمنية حية",
-        systemsStatus: "جميع الأنظمة تعمل بكفاءة."
+        monitoring: "مراقبة مستمرة",
+        systemsStatus: "تتم مراقبة توفر الخدمة والأخطاء على مدار الساعة."
       }
     },
     privacy: {
@@ -1845,7 +1813,7 @@ export const translations = {
         },
         aiAssistant: {
           title: "كيورا",
-          suggestion: "تحتاج إلى مراجعة: تتوافق مؤشرات الجناح ب مع نمط مرتبط ببداية تعفن الدم.",
+          suggestion: "تحتاج إلى مراجعة: قياسات العلامات الحيوية في الجناح ب متأخرة ساعتين.",
           action: "مراجعة خطة الرعاية",
           referral: "طلب مراجعة أخصائي",
           status: "مراجعة المؤشرات الحيوية...",
