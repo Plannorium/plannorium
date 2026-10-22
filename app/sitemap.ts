@@ -1,39 +1,7 @@
-import { MetadataRoute } from "next";
-
+import type { MetadataRoute } from "next";
+import { SITE_URL } from "@/lib/seo";
+import { getAllPosts } from "@/utils/markdown";
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://plannorium.com';
-  const staticPages = [
-    '',
-    '/ecosystem',
-    '/vision',
-    '/manifesto',
-    '/careers',
-    '/blog',
-    '/security',
-    '/compliance',
-    '/privacy',
-    '/terms',
-  ];
-  const blogPosts = [
-    'why-hospitals-stuck-fragmented-systems-2026',
-    'dtac-readiness-checklist',
-    'best-hipaa-compliant-embedded-e-signature-api-healthcare-saas',
-    'plannorium-sign-vs-docusign-vs-dropbox-sign-vs-pandadoc-2026-comparison',
-    'multi-party-consent-gcc',
-  ];
-
-  return [
-    ...staticPages.map((path) => ({
-      url: `${baseUrl}${path}`,
-      lastModified: new Date(),
-      changeFrequency: path === '' ? 'monthly' as const : 'yearly' as const,
-      priority: path === '' ? 1 : path === '/ecosystem' ? 0.9 : 0.7,
-    })),
-    ...blogPosts.map((slug) => ({
-      url: `${baseUrl}/blog/${slug}`,
-      lastModified: new Date(),
-      changeFrequency: 'yearly' as const,
-      priority: 0.6,
-    })),
-  ];
+  const pages = ["", "/about", "/ecosystem", "/vision", "/manifesto", "/careers", "/blog", "/security", "/compliance", "/privacy", "/terms"];
+  return [...pages.map(path => ({ url: SITE_URL + path })), ...getAllPosts().map(post => ({ url: `${SITE_URL}/blog/${post.slug}`, ...(post.date ? { lastModified: post.date } : {}) }))];
 }

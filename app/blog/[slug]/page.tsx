@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/seo";
 import { getPostBySlug, getAllPosts } from "@/utils/markdown";
 import { notFound } from "next/navigation";
 import BlogPostClient from "./BlogPostClient";
@@ -17,35 +18,9 @@ export async function generateMetadata({ params }: PageProps) {
   const { slug } = await params;
   const post = getPostBySlug(slug);
   
-  if (!post) {
-    return {
-      title: "Post Not Found | Plannorium",
-    };
-  }
-
-  return {
-    title: `${post.title} | Plannorium Blog`,
-    description: post.description,
-    openGraph: {
-      title: post.title,
-      description: post.description,
-      images: [
-        {
-          url: post.image,
-          width: 1200,
-          height: 630,
-          alt: post.title,
-        },
-      ],
-      type: "article",
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: post.title,
-      description: post.description,
-      images: [post.image],
-    },
-  };
+  if (!post) notFound();
+  const metadata = pageMetadata({ path: `/blog/${slug}`, title: post.title, description: post.description });
+  return { ...metadata, openGraph: { ...metadata.openGraph, type: "article", publishedTime: post.date || undefined } };
 }
 
 export default async function BlogPostPage({ params }: PageProps) {

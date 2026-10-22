@@ -1,12 +1,5 @@
-import { MetadataRoute } from 'next'
-
+import type { MetadataRoute } from "next";
+import { SITE_URL } from "@/lib/seo";
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://plannorium.com'
-  return {
-    rules: {
-      userAgent: '*',
-      allow: '/',
-    },
-    sitemap: `${baseUrl}/sitemap.xml`,
-  }
+ return { rules: { userAgent: "*", allow: "/", disallow: ["/api/", "/auth/", "/dashboard/", "/onboarding/"] }, sitemap: `${SITE_URL}/sitemap.xml` };
 }

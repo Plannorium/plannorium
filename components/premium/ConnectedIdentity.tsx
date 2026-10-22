@@ -1,5 +1,6 @@
 "use client";
 
+import PlannoriumWordmark from "@/components/brand/PlannoriumWordmark";
 import React from 'react';
 import { motion } from 'framer-motion';
 import { ArrowRight, Check } from 'lucide-react';
@@ -9,7 +10,7 @@ const nodes: { name: string; logo: string; logoClass?: string; x: number; y: num
   { name: 'Curenium', logo: '/curenium-mark.svg', x: 50, y: 10 },
   { name: 'Fabrin', logo: '/fabrin-logo.png', logoClass: 'h-4 w-auto my-1.5 brightness-0 invert', x: 85, y: 50 },
   { name: 'Aenex', logo: '/Aenex--white.png', x: 50, y: 90 },
-  { name: 'Plannorium Sign', logo: '/logo.png', x: 15, y: 50 },
+  { name: 'Plannorium Sign', logo: '/sign-mark.svg', x: 15, y: 50 },
 ];
 
 export default function ConnectedIdentity() {
@@ -84,8 +85,7 @@ export default function ConnectedIdentity() {
             <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
               <div className="absolute inset-0 rounded-[1.75rem] bg-brand/20 blur-2xl animate-pulse" />
               <div className="relative w-32 h-32 md:w-36 md:h-36 rounded-[1.75rem] bg-brand/10 border border-brand/40 flex flex-col items-center justify-center gap-2 shadow-brand">
-                <img src="/logo.png" alt="Plannorium ID" className="w-11 h-11 object-contain" />
-                <span className="text-xs font-bold text-white">Plannorium ID</span>
+                <PlannoriumWordmark suffix="ID" className="text-xs font-bold text-white" />
               </div>
             </div>
 
