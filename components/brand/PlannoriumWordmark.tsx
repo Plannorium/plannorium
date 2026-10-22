@@ -36,6 +36,7 @@ export function PlannoriumMark({ className }: { className?: string }) {
 export default function PlannoriumWordmark({ className, suffix }: { className?: string; suffix?: string }) {
   return (
     <span
+      dir="ltr"
       className={`inline-flex items-baseline ${className ?? ""}`}
       aria-label={suffix ? `Plannorium ${suffix}` : "Plannorium"}
     >

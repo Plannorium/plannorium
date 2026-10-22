@@ -18,7 +18,7 @@ const scatter = [
 ];
 
 export default function ProblemStatement() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const symptoms = (t("story.problem.symptoms") as string[]) || [];
   const tools = (t("story.problem.tools") as string[]) || [];
 
@@ -70,7 +70,7 @@ export default function ProblemStatement() {
                 <motion.div
                   key={tool}
                   className="absolute"
-                  style={{ top: pos.top, left: pos.left }}
+                  style={{ top: pos.top, insetInlineStart: pos.left }}
                   initial={{ opacity: 0, scale: 0.8 }}
                   whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true }}
@@ -79,7 +79,7 @@ export default function ProblemStatement() {
                   <motion.div
                     animate={{ y: [0, -8, 0] }}
                     transition={{ duration: 4 + i * 0.6, repeat: Infinity, ease: "easeInOut" }}
-                    style={{ rotate: pos.rotate }}
+                    style={{ rotate: language === "ar" ? -pos.rotate : pos.rotate }}
                     className="flex items-center gap-3 px-4 py-3 rounded-2xl bg-obsidian-light border border-white/10 shadow-premium whitespace-nowrap"
                   >
                     <Icon size={18} className="text-mercury/50" />

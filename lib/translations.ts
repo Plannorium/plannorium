@@ -598,10 +598,26 @@ export const translations = {
     },
 
     story: {
+      brand: {
+        heroEyebrow: "Built around the work that matters",
+        closingTitle: "Less complexity.",
+        closingAccent: "Better work.",
+        eyebrow: "One company. One philosophy.",
+        note: "The pieces, connected.",
+        title: "Important work is complex.",
+        titleAccent: "Using technology shouldn't be.",
+        body: "We build the infrastructure that connects the pieces, reduces the noise and gives people more room to do meaningful work. Healthcare is where we begin.",
+        principles: [
+          { title: "Clear by design", body: "Less to navigate. A clearer next step." },
+          { title: "Connected at the core", body: "People, information and work in context." },
+          { title: "Intelligent with purpose", body: "Useful assistance. People in control." }
+        ]
+      },
+
       problem: {
         tagline: "The Problem",
-        title: "There's software for everything.",
-        titleAccent: "That's the problem.",
+        title: "More software.",
+        titleAccent: "Still too much friction.",
         body: "Teams doing complex work juggle email, spreadsheets, chat and a dozen specialist systems. Each one solves a piece. None of them make the work simpler, and the know-how stays in a few experts' heads.",
         symptoms: [
           "Information typed in twice",
@@ -620,8 +636,8 @@ export const translations = {
             desc: "We're bringing messages, documents, chats and sheets into one place, so information is captured once and used everywhere."
           },
           {
-            title: "Built for industries that do complex work",
-            desc: "We're starting with healthcare and building outward, shaping every tool around how the work actually runs, not the other way around."
+            title: "Built around the work itself",
+            desc: "Healthcare, agreements, identity and shared knowledge. Each workflow has its own context, with the same care for clarity."
           },
           {
             title: "Intelligent tools that reduce complexity",
@@ -633,11 +649,19 @@ export const translations = {
           }
         ],
         ui: {
-          industries: ["Healthcare", "Supply Chain", "Operations", "Enterprise"],
-          now: "Now",
-          next: "Next",
+          sources: ["Email", "Documents", "Conversations", "Sheets"],
+          connected: "in context",
+          steps: ["Connect", "Apply", "Assist", "Focus"],
+          explore: "Select a source, a workflow or a step to see how the pieces fit together.",
+          workflows: [
+            { name: "Healthcare", detail: "Keep care coordination and the next action in view." },
+            { name: "Agreements", detail: "Bring signatures, consent and agreement records together." },
+            { name: "Identity", detail: "Manage access with one passkey-protected account." },
+            { name: "Team knowledge", detail: "Give documents, processes and shared knowledge a home." }
+          ],
+          actionStates: ["Information captured once.", "Related context, organised.", "Ready for people to review.", "A clear next action, with people in control."],
           progress: "Turn work into progress",
-          actions: ["Automate", "Organise", "Collaborate", "Stay in control"],
+          actions: ["Capture", "Organise", "Review", "Act"],
           days: ["Mon", "Tue", "Wed", "Thu", "Fri"],
           focus: "Focus on what matters"
         }
@@ -1536,10 +1560,26 @@ export const translations = {
     },
 
     story: {
+      brand: {
+        heroEyebrow: "نصمّم التقنية حول العمل المهم",
+        closingTitle: "تعقيد أقل.",
+        closingAccent: "وعمل أفضل.",
+        eyebrow: "شركة واحدة. فلسفة واحدة.",
+        note: "الأجزاء، مترابطة.",
+        title: "العمل المهم معقّد.",
+        titleAccent: "والتقنية يجب أن تجعله أبسط.",
+        body: "نبني البنية التي تربط الأجزاء وتقلّل الضجيج وتمنح الناس مساحة أكبر للعمل الهادف. والرعاية الصحية هي نقطة البداية.",
+        principles: [
+          { title: "وضوح في التصميم", body: "تنقّل أقل. وخطوة تالية أوضح." },
+          { title: "ترابط من الأساس", body: "الأشخاص والمعلومات والعمل في سياق واحد." },
+          { title: "ذكاء له غاية", body: "مساعدة مفيدة. والقرار بيد الناس." }
+        ]
+      },
+
       problem: {
         tagline: "المشكلة",
-        title: "هناك برنامج لكل شيء.",
-        titleAccent: "وهذه هي المشكلة.",
+        title: "برامج أكثر.",
+        titleAccent: "وعوائق لا تزال كثيرة.",
         body: "تتنقّل الفرق التي تؤدي عملاً معقّداً بين البريد الإلكتروني وجداول البيانات والمحادثات وعشرات الأنظمة المتخصصة. كل أداة تحل جزءاً واحداً، ولا تجعل أيٌّ منها العمل أبسط، وتبقى المعرفة في أذهان قلة من الخبراء.",
         symptoms: [
           "معلومات تُدخل مرتين",
@@ -1558,8 +1598,8 @@ export const translations = {
             desc: "نعمل على جمع الرسائل والمستندات والمحادثات والجداول في مكان واحد، لتُسجَّل المعلومة مرة واحدة وتُستخدم في كل مكان."
           },
           {
-            title: "مصمَّمة للقطاعات ذات العمل المعقّد",
-            desc: "نبدأ بالرعاية الصحية ونتوسع منها، ونصمم كل أداة وفق طريقة العمل الفعلية، لا العكس."
+            title: "مصمّمة حول العمل نفسه",
+            desc: "الرعاية الصحية والاتفاقيات والهوية والمعرفة المشتركة. لكل مسار عمل سياقه، والوضوح هو الأساس في جميعها."
           },
           {
             title: "أدوات ذكية تقلّل التعقيد",
@@ -1571,11 +1611,19 @@ export const translations = {
           }
         ],
         ui: {
-          industries: ["الرعاية الصحية", "سلاسل الإمداد", "العمليات", "المؤسسات"],
-          now: "الآن",
-          next: "لاحقاً",
+          sources: ["البريد", "المستندات", "المحادثات", "الجداول"],
+          connected: "في سياق واحد",
+          steps: ["ربط", "تطبيق", "مساعدة", "تركيز"],
+          explore: "اختر مصدراً أو مسار عمل أو خطوة لترى كيف تترابط الأجزاء.",
+          workflows: [
+            { name: "الرعاية الصحية", detail: "تنسيق الرعاية والخطوة التالية في صورة واضحة." },
+            { name: "الاتفاقيات", detail: "التواقيع والموافقات وسجلات الاتفاقيات معاً." },
+            { name: "الهوية", detail: "إدارة الوصول بحساب واحد محمي بمفتاح مرور." },
+            { name: "معرفة الفريق", detail: "مكان يجمع المستندات والإجراءات والمعرفة المشتركة." }
+          ],
+          actionStates: ["تسجيل المعلومة مرة واحدة.", "تنظيم المعلومات المرتبطة بسياقها.", "جاهزة للمراجعة البشرية.", "خطوة تالية واضحة، والقرار بيد الناس."],
           progress: "حوّل العمل إلى تقدّم",
-          actions: ["أتمتة", "تنظيم", "تعاون", "تحكّم كامل"],
+          actions: ["تسجيل", "تنظيم", "مراجعة", "إجراء"],
           days: ["الإثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة"],
           focus: "ركّز على ما يهم"
         }

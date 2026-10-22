@@ -1,9 +1,10 @@
 "use client";
 
+import BrandLink from "@/components/brand/BrandLink";
 import PlannoriumWordmark from "@/components/brand/PlannoriumWordmark";
 import React from 'react';
 import { motion } from 'framer-motion';
-import { ArrowRight, Check } from 'lucide-react';
+import { Check } from 'lucide-react';
 import { useLanguage } from "@/contexts/LanguageContext";
 
 const nodes: { name: string; logo: string; logoClass?: string; x: number; y: number }[] = [
@@ -50,15 +51,7 @@ export default function ConnectedIdentity() {
               ))}
             </ul>
 
-            <a
-              href="https://id.plannorium.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-white font-bold group/btn"
-            >
-              {t("story.connected.cta")}
-              <ArrowRight size={16} className="group-hover/btn:translate-x-2 transition-transform rtl:rotate-180" />
-            </a>
+            <BrandLink href="https://id.plannorium.com" target="_blank" rel="noopener noreferrer" variant="secondary">{t("story.connected.cta")}</BrandLink>
           </motion.div>
 
           {/* Hub diagram */}
