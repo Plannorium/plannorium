@@ -14,7 +14,6 @@ export default function PremiumHero() {
       </div>
       <div className="hero-content container relative z-10 px-5 lg:px-6 mx-auto text-center">
         <p className="brand-eyebrow mb-8 inline-flex items-center gap-3">
-          <span className="hero-keystone" aria-hidden="true"><i /><i /><i /></span>
           {t('story.brand.heroEyebrow')}
         </p>
         <h1 className="text-[2.75rem] md:text-7xl lg:text-8xl xl:text-[7rem] font-display font-bold text-white mb-8 tracking-tighter leading-[0.98]">
