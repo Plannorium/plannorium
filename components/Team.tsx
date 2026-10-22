@@ -4,8 +4,11 @@ import React, { useEffect, useRef } from "react";
 import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
 import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Linkedin, Twitter, Instagram } from "lucide-react";
+
+gsap.registerPlugin(ScrollTrigger);
 
 type TeamMember = {
   name: string;
@@ -136,7 +139,7 @@ export default function Team() {
                 key={member.name}
                 className="member-card group relative min-w-0 will-change-transform"
               >
-                <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-zinc-900 border border-white/10 shadow-[0_24px_70px_rgba(0,0,0,0.32)] transition-[transform,border-color,box-shadow] duration-300 ease-out group-hover:-translate-y-1.5 group-hover:border-white/20 group-hover:shadow-[0_30px_90px_rgba(0,0,0,0.45)] motion-reduce:transform-none motion-reduce:transition-none">
+                <div className="team-portrait relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-zinc-900 border border-white/10 shadow-[0_24px_70px_rgba(0,0,0,0.32)] transition-[transform,box-shadow] duration-300 ease-out group-hover:-translate-y-1.5 group-hover:shadow-[0_30px_90px_rgba(0,0,0,0.45)] motion-reduce:transform-none motion-reduce:transition-none">
                   <div className="absolute inset-0 bg-zinc-950">
                     <Image
                       src={leadershipImages[index]}
@@ -220,7 +223,7 @@ export default function Team() {
                   key={member.name}
                   className="member-card group relative min-w-0 will-change-transform"
                 >
-                  <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-zinc-900 border border-white/10 shadow-[0_24px_70px_rgba(0,0,0,0.32)] transition-[transform,border-color,box-shadow] duration-300 ease-out group-hover:-translate-y-1.5 group-hover:border-white/20 group-hover:shadow-[0_30px_90px_rgba(0,0,0,0.45)] motion-reduce:transform-none motion-reduce:transition-none">
+                  <div className="team-portrait relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-zinc-900 border border-white/10 shadow-[0_24px_70px_rgba(0,0,0,0.32)] transition-[transform,box-shadow] duration-300 ease-out group-hover:-translate-y-1.5 group-hover:shadow-[0_30px_90px_rgba(0,0,0,0.45)] motion-reduce:transform-none motion-reduce:transition-none">
                     <div className="absolute inset-0 bg-zinc-950">
                       <Image
                         src={qaImages[index] || "/placeholder.png"}

@@ -1,50 +1,21 @@
 "use client";
 
+import BrandLink from "@/components/brand/BrandLink";
 import PlannoriumWordmark from "@/components/brand/PlannoriumWordmark";
 
-import React, { useEffect, useRef, useState } from "react";
+import React, { useState } from "react";
 import Link from "next/link";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { gsap } from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-import { Menu, X, ArrowUpRight } from "lucide-react";
-import { motion } from "framer-motion";
+import { Menu, X } from "lucide-react";
+import { motion, useScroll, useMotionValueEvent } from "framer-motion";
 
-gsap.registerPlugin(ScrollTrigger);
 
 export default function PremiumNavbar() {
   const { t, language, setLanguage } = useLanguage();
-  const navRef = useRef<HTMLDivElement>(null);
+  const [isScrolled, setIsScrolled] = useState(false);
+  const { scrollY } = useScroll();
+  useMotionValueEvent(scrollY, "change", value => setIsScrolled(value > 50));
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-
-  useEffect(() => {
-    const nav = navRef.current;
-    if (!nav) return;
-
-    // Scroll animation for morphing effect
-    const animation = gsap.to(nav, {
-      top: "1rem",
-      backgroundColor: "rgba(10, 10, 11, 0.8)",
-      backdropFilter: "blur(16px)",
-      paddingLeft: "1.5rem",
-      paddingRight: "1.5rem",
-      maxWidth: "1200px",
-      borderRadius: "9999px",
-      border: "1px solid rgba(255, 255, 255, 0.1)",
-      boxShadow: "0 20px 40px rgba(0, 0, 0, 0.4)",
-      duration: 0.3,
-      scrollTrigger: {
-        trigger: "body",
-        start: "50px top",
-        toggleActions: "play none none reverse",
-      },
-    });
-
-    return () => {
-      animation.kill();
-      ScrollTrigger.getAll().forEach((t) => t.kill());
-    };
-  }, []);
 
   const toggleLanguage = () => {
     setLanguage(language === "en" ? "ar" : "en");
@@ -62,8 +33,8 @@ export default function PremiumNavbar() {
   return (
     <>
       <nav
-        ref={navRef}
-        className={`fixed top-0 left-1/2 -translate-x-1/2 w-full transition-all duration-500 ease-out px-6 py-6 flex items-center justify-between ${isMenuOpen ? "z-[300]" : "z-[100]"}`}
+        aria-label={language === "en" ? "Main navigation" : "التنقل الرئيسي"}
+        className={`brand-navbar ${isScrolled ? "brand-navbar-scrolled" : ""} ${isMenuOpen ? "z-[300]" : "z-[100]"}`}
       >
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2 group">
@@ -71,12 +42,12 @@ export default function PremiumNavbar() {
         </Link>
 
         {/* Desktop Links */}
-        <div className="hidden md:flex items-center gap-8">
+        <div className="hidden xl:flex items-center gap-6">
           {navLinks.map((link) => (
             <Link
               key={link.name}
               href={link.href}
-              className="text-sm font-medium text-mercury/60 hover:text-brand transition-colors duration-300"
+              className="text-sm font-medium text-mercury/75 hover:text-brand transition-colors duration-300"
             >
               {link.name}
             </Link>
@@ -88,23 +59,22 @@ export default function PremiumNavbar() {
           {/* Language Toggle */}
           <button
             onClick={toggleLanguage}
-            className="text-xs font-bold tracking-widest text-mercury/40 hover:text-brand transition-colors px-2 py-1 border border-white/5 hover:border-brand/30 rounded"
+            className="text-xs font-bold tracking-widest text-mercury/80 hover:text-brand transition-colors px-3 min-h-11 border border-white/15 hover:border-brand/40 rounded"
           >
             {language === "en" ? "AR" : "EN"}
           </button>
 
           {/* CTA */}
-          <Link
-            href="/ecosystem"
-            className="hidden sm:flex items-center gap-2 bg-brand hover:bg-brand-light text-obsidian px-5 py-2 rounded-full text-sm font-bold transition-all duration-300 shadow-brand hover:scale-105 active:scale-95 cursor-pointer"
-          >
+          <BrandLink href="/ecosystem" compact className="hidden sm:inline-flex">
             {language === "en" ? "Explore Ecosystem" : "استكشاف المنظومة"}
-            <ArrowUpRight size={16} />
-          </Link>
+          </BrandLink>
 
           {/* Mobile Toggle */}
           <button
-            className="md:hidden text-white relative z-[310]"
+            aria-label={isMenuOpen ? (language === "en" ? "Close menu" : "إغلاق القائمة") : (language === "en" ? "Open menu" : "فتح القائمة")}
+            aria-expanded={isMenuOpen}
+            aria-controls="company-menu"
+            className="xl:hidden text-white relative z-[310] min-w-11 min-h-11 grid place-items-center"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
           >
             {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
@@ -114,7 +84,7 @@ export default function PremiumNavbar() {
 
       {/* Mobile Menu Overlay */}
       {isMenuOpen && (
-        <div className="fixed inset-0 bg-obsidian/98 backdrop-blur-2xl z-[200] md:hidden overflow-y-auto">
+        <div id="company-menu" className="fixed inset-0 bg-obsidian/98 backdrop-blur-2xl z-[200] xl:hidden overflow-y-auto">
           <div className="min-h-screen py-20 px-6 flex flex-col items-center justify-center gap-8 relative">
             <div className="absolute inset-0 pointer-events-none overflow-hidden">
               <div className="absolute top-0 right-0 w-96 h-96 bg-brand/10 blur-[120px] rounded-full" />
@@ -144,13 +114,13 @@ export default function PremiumNavbar() {
               transition={{ delay: navLinks.length * 0.1 }}
               className="relative z-10"
             >
-              <Link
+              <BrandLink
                 href="/ecosystem"
                 onClick={() => setIsMenuOpen(false)}
-                className="mt-4 bg-brand text-obsidian px-8 py-4 rounded-full text-lg font-bold cursor-pointer"
+                className="mt-4"
               >
                 {language === "en" ? "Explore Ecosystem" : "استكشاف المنظومة"}
-              </Link>
+              </BrandLink>
             </motion.div>
           </div>
         </div>

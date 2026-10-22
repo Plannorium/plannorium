@@ -14,7 +14,7 @@ import Team from '@/components/Team';
 
 export default function Home() {
   return (
-    <div className="relative min-h-screen bg-obsidian selection:bg-brand selection:text-obsidian overflow-x-hidden">
+    <div className="relative min-h-screen bg-obsidian selection:bg-brand selection:text-obsidian overflow-x-clip">
       {/* Global Noise Overlay */}
       <div className="noise-overlay" />
 
@@ -24,10 +24,10 @@ export default function Home() {
         {/* Story: problem → how we help → industries → one account → mission */}
         <PremiumHero />
         <ProblemStatement />
+        <PremiumPhilosophy />
         <FourPillars />
         <IndustryTabs />
         <ConnectedIdentity />
-        <PremiumPhilosophy />
         <Roadmap />
         <Team />
         <ClosingCTA />

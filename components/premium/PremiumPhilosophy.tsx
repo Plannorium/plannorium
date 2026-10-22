@@ -1,141 +1,61 @@
 "use client";
 
-import React, { useEffect, useRef } from 'react';
-import { gsap } from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { useLanguage } from "@/contexts/LanguageContext";
-import { motion } from 'framer-motion';
+import { useEffect, useRef, useState } from 'react';
+import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
+import { PlannoriumMark } from '@/components/brand/PlannoriumWordmark';
+import { useLanguage } from '@/contexts/LanguageContext';
 
-gsap.registerPlugin(ScrollTrigger);
-
+/** A single story beat: the company mark opens into its name as the visitor scrolls. */
 export default function PremiumPhilosophy() {
   const { t } = useLanguage();
-  const containerRef = useRef<HTMLDivElement>(null);
-  const textRef = useRef<HTMLDivElement>(null);
+  const section = useRef<HTMLElement>(null);
+  const letters = useRef<HTMLSpanElement>(null);
+  const [letterWidth, setLetterWidth] = useState(0);
+  const reducedMotion = useReducedMotion();
+  const { scrollYProgress } = useScroll({ target: section, offset: ['start start', 'end end'] });
+  const markX = useTransform(scrollYProgress, [0.04, 0.5], [letterWidth / 2, 0]);
+  const reveal = useTransform(scrollYProgress, [0.12, 0.52], ['inset(0 100% 0 0)', 'inset(0 0% 0 0)']);
+  const letterX = useTransform(scrollYProgress, [0.12, 0.52], [-28, 0]);
+  const lineScale = useTransform(scrollYProgress, [0, 0.65], [0, 1]);
 
   useEffect(() => {
-    if (!textRef.current) return;
-
-    const lines = textRef.current.querySelectorAll('.philosophy-line');
-    
-    gsap.fromTo(lines, 
-      { 
-        y: 40, 
-        opacity: 0,
-        filter: 'blur(10px)'
-      },
-      {
-        y: 0,
-        opacity: 1,
-        filter: 'blur(0px)',
-        duration: 1.2,
-        stagger: 0.3,
-        scrollTrigger: {
-          trigger: containerRef.current,
-          start: "top 70%",
-          end: "bottom 20%",
-          toggleActions: "play none none reverse"
-        }
-      }
-    );
+    const element = letters.current;
+    if (!element) return;
+    const observer = new ResizeObserver(() => setLetterWidth(element.getBoundingClientRect().width));
+    observer.observe(element);
+    return () => observer.disconnect();
   }, []);
 
-  const Typewriter = ({ text, delay = 0, className = "" }: { text: string, delay?: number, className?: string }) => {
-    return (
-      <motion.span
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true }}
-        className={className}
-      >
-        {text.split("").map((char, i) => (
-          <motion.span
-            key={i}
-            variants={{
-              hidden: { opacity: 0 },
-              visible: { opacity: 1 }
-            }}
-            transition={{
-              duration: 0.01,
-              delay: delay + (i * 0.03)
-            }}
-          >
-            {char}
-          </motion.span>
-        ))}
-      </motion.span>
-    );
-  };
-
-  const manifesto = [
-    { text: t("landing.philosophy.line1"), accent: false, delay: 0.5 },
-    { text: t("landing.philosophy.line1Accent"), accent: true, delay: 1.2 },
-    { text: t("landing.philosophy.line2"), accent: false, delay: 2.0 },
-    { text: t("landing.philosophy.line2Accent"), accent: true, delay: 2.8 },
-    { text: t("landing.philosophy.line3"), accent: false, delay: 3.8 },
-    { text: t("landing.philosophy.line3Accent"), accent: true, delay: 4.5 }
-  ];
-
+  const principles = t('story.brand.principles') as { title: string; body: string }[];
   return (
-    <section 
-      id="philosophy"
-      ref={containerRef}
-      className="relative py-28 md:py-36 2xl:py-44 bg-obsidian overflow-hidden"
-    >
-      {/* Background Texture */}
-      <div className="absolute inset-0 opacity-10">
-        <div 
-          className="w-full h-full bg-cover bg-center"
-          style={{ backgroundImage: 'url("/manifesto-bg.png")' }}
-        />
-        <div className="absolute inset-0 bg-obsidian/80" />
-      </div>
-
-      {/* Top transition blend from Hero */}
-      <div className="absolute inset-x-0 top-0 h-32 bg-linear-to-b from-obsidian via-obsidian/60 to-transparent pointer-events-none" />
-
-      <div className="container relative z-10 px-6 mx-auto">
-        <div ref={textRef} className="max-w-4xl 2xl:max-w-5xl">
-          <span className="inline-block text-brand font-bold tracking-[0.3em] uppercase text-xs mb-10 philosophy-line">
-            {t("landing.philosophy.tagline")}
-          </span>
-          
-          <div className="flex flex-wrap gap-x-4 gap-y-2">
-            {manifesto.map((line, i) => (
-              <div 
-                key={i} 
-                className={`philosophy-line text-4xl md:text-6xl lg:text-7xl 2xl:text-8xl font-display font-bold leading-tight ${
-                  line.accent ? 'text-gradient-brand' : 'text-white'
-                }`}
-              >
-                {line.accent ? (
-                  <Typewriter text={line.text} delay={line.delay} />
-                ) : (
-                  line.text
-                )}
-              </div>
-            ))}
+    <section id="philosophy" ref={section} className={`brand-story ${reducedMotion ? 'brand-story-static' : ''}`} aria-labelledby="brand-belief">
+      <div className="brand-story-stage">
+        <div className="brand-story-inner">
+          <div className="brand-story-topline">
+            <span className="brand-eyebrow">{t('story.brand.eyebrow')}</span>
+            <span className="brand-story-note"><span />{t('story.brand.note')}</span>
           </div>
 
+          <div className="brand-reveal" dir="ltr" role="img" aria-label="Plannorium">
+            <motion.span className="brand-reveal-mark" style={reducedMotion ? undefined : { x: markX }}>
+              <PlannoriumMark />
+            </motion.span>
+            <motion.span ref={letters} aria-hidden="true" className="brand-reveal-letters" style={reducedMotion ? undefined : { clipPath: reveal, x: letterX }}>lannorium</motion.span>
+          </div>
 
-          <div className="mt-16 md:mt-20 philosophy-line">
-             <p className="text-xl 2xl:text-2xl text-mercury/40 max-w-2xl 2xl:max-w-3xl leading-relaxed">
-               {(t("landing.philosophy.subtext") as string).split(" ").map((word: string, i: number) => (
-                 <motion.span
-                    key={i}
-                    initial={{ opacity: 0, filter: 'blur(4px)' }}
-                    whileInView={{ opacity: 1, filter: 'blur(0px)' }}
-                    transition={{ duration: 0.4, delay: 0.5 + i * 0.03 }}
-                    className="inline-block mr-1.5"
-                 >
-                    {word}
-                 </motion.span>
-               ))}
-             </p>
+          <div className="brand-story-rule"><motion.span style={reducedMotion ? undefined : { scaleX: lineScale }} /></div>
+          <div className="brand-belief-row">
+            <h2 id="brand-belief">{t('story.brand.title')} <span>{t('story.brand.titleAccent')}</span></h2>
+            <p>{t('story.brand.body')}</p>
+          </div>
+          <div className="brand-principles">
+            {principles.map((principle, i) => <div className="brand-principle" key={principle.title}>
+              <span className={`brand-principle-bar brand-principle-bar-${i}`} aria-hidden="true" />
+              <div><h3>{principle.title}</h3><p>{principle.body}</p></div>
+            </div>)}
           </div>
         </div>
       </div>
     </section>
   );
 }
-

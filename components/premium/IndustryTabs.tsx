@@ -3,9 +3,8 @@
 import PlannoriumWordmark from "@/components/brand/PlannoriumWordmark";
 import { SignWordmark } from "@/components/brand/SignMark";
 import React, { useState } from 'react';
-import Link from 'next/link';
+import BrandLink from '@/components/brand/BrandLink';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowRight } from 'lucide-react';
 import { useLanguage } from "@/contexts/LanguageContext";
 import { productMeta, productInfographics } from './infographics';
 
@@ -74,7 +73,7 @@ export default function IndustryTabs() {
                     transition={{ type: "spring", stiffness: 400, damping: 35 }}
                   />
                 )}
-                <Icon size={16} className="relative" />
+                <Icon size={18} className="relative shrink-0" />
                 <span className="relative">{t(`story.products.${tab.key}.label`)}</span>
               </button>
             );
@@ -139,16 +138,7 @@ export default function IndustryTabs() {
         </AnimatePresence>
 
         <div className="mt-16 flex justify-center">
-          <Link
-            href="/ecosystem"
-            className="group relative px-10 py-5 rounded-full bg-white/5 border border-white/10 text-white font-bold text-lg overflow-hidden transition-all hover:border-brand/40"
-          >
-            <div className="absolute inset-0 bg-linear-to-r from-brand/10 to-transparent -translate-x-full group-hover:translate-x-0 transition-transform duration-500" />
-            <div className="relative flex items-center gap-3">
-              {t("products.ctaExploreMore")}
-              <ArrowRight size={20} className="group-hover:translate-x-2 transition-transform duration-300 rtl:rotate-180" />
-            </div>
-          </Link>
+          <BrandLink href="/ecosystem" variant="secondary">{t("products.ctaExploreMore")}</BrandLink>
         </div>
       </div>
     </section>

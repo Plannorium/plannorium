@@ -10,5 +10,5 @@ export function SignMark({ size = 32, className }: { size?: number; className?: 
   </svg>;
 }
 export function SignWordmark() {
-  return <span className="inline-flex items-center gap-[0.18em]" aria-label="Plannorium Sign"><SignMark /><span aria-hidden="true">Plannorium <span className="font-medium opacity-60">Sign</span></span></span>;
+  return <span dir="ltr" className="inline-flex items-center gap-[0.18em]" aria-label="Plannorium Sign"><SignMark /><span aria-hidden="true">Plannorium <span className="font-medium opacity-60">Sign</span></span></span>;
 }
