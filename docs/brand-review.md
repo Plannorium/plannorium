@@ -49,7 +49,7 @@ No certification claim was present in the UI copy. Existing blog discussion of h
 
 | Page | Title | Canonical |
 | --- | --- | --- |
-| / | Your vision, engineered &#124; Plannorium | https://plannorium.com |
+| / | Software that makes complex work simple &#124; Plannorium | https://plannorium.com |
 | /about | About us &#124; Plannorium | https://plannorium.com/about |
 | /blog | Insights and engineering &#124; Plannorium | https://plannorium.com/blog |
 | /careers | Careers &#124; Plannorium | https://plannorium.com/careers |
