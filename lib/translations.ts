@@ -91,7 +91,7 @@ export const translations = {
       supportHeading: "Support Engineering",
       crewHeading: "Quality & Support",
       support: [
-        { name: "Bigyan", role: "Support Engineer" },
+        { name: "Bigyan Subedi", role: "Support Engineer" },
       ],
       leadership: [
         { 
@@ -1044,7 +1044,7 @@ export const translations = {
       supportHeading: "هندسة الدعم",
       crewHeading: "الجودة والدعم",
       support: [
-        { name: "Bigyan", role: "مهندس دعم" },
+        { name: "بيجيان سوبيدي", role: "مهندس دعم" },
       ],
       leadership: [
         { 
