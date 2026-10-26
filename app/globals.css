@@ -221,10 +221,6 @@ html[dir="rtl"] .brand-story-rule > span { transform-origin: right; }
 .pillar-card:focus-within { border-color: #10b98160; }
 .pillar-card-step { display: flex; align-items: center; gap: 12px; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #9CA3AF; }
 .pillar-card-step > :first-child { color: #34D399; font-variant-numeric: tabular-nums; }
-.pillar-step-bars { display: flex; gap: 3px; margin-inline-start: auto; height: 17px; }
-.pillar-step-bars i { width: 3px; height: 17px; background: #e9e5dc80; border-radius: 1.5px; }
-.pillar-step-bars i:nth-child(2) { height: 12px; background: #10B981; }
-.pillar-step-bars i:nth-child(3) { height: 12px; border-radius: 1px 6px 6px 1px; }
 .pillar-visual { min-height: 280px; display: flex; align-items: center; padding-block: 20px; margin-block: 8px 24px; }
 .pillar-option { display: flex; align-items: center; gap: 10px; min-height: 44px; min-width: 0; padding: 8px 10px; border-radius: 6px; border: 1px solid #ffffff18; background: #1a1a1c; color: #b5bbc4; font-size: 12px; cursor: pointer; transition: background-color .2s, border-color .2s, color .2s; }
 .pillar-option:hover { border-color: #10b98160; color: #E9E5DC; }
@@ -238,7 +234,7 @@ html[dir="rtl"] .brand-story-rule > span { transform-origin: right; }
 .pillar-line { transition: stroke .25s; }
 .pillar-connect-sources { position: absolute; inset-inline-start: 0; top: 0; width: 44%; height: 210px; display: flex; flex-direction: column; justify-content: space-between; }
 .pillar-connect-sources .pillar-option { font-size: 11px; gap: 6px; padding-inline: 8px; overflow-wrap: anywhere; }
-.pillar-connect-hub { position: absolute; inset-inline-end: 0; top: 68px; display: grid; place-items: center; width: 72px; height: 72px; border: 1px solid #10b98160; border-radius: 4px 24px 24px 4px; background: #0B0B0C; font-size: 60px; color: #E9E5DC; }
+.pillar-connect-endpoint { position: absolute; inset-inline-end: calc(4% - 4px); top: 101px; width: 8px; height: 8px; border-radius: 50%; background: #34D399; box-shadow: 0 0 0 4px #10b98120; }
 .pillar-connect-caption { position: absolute; bottom: 0; inset-inline: 0; text-align: center; font-size: 11px; line-height: 1.4; color: #9CA3AF; }
 .pillar-workflows { width: 100%; padding: 8px; border: 1px solid #ffffff18; border-radius: 12px; background: #0B0B0C; }
 .pillar-workflows .pillar-option { border-color: transparent; background: transparent; }
@@ -258,7 +254,6 @@ html[dir="rtl"] .brand-story-rule > span { transform-origin: right; }
 .pillar-focus-marker { width: 4px; height: 20px; border-radius: 2px; background: #10B981; flex: none; }
 html[dir="rtl"] .pillar-card { border-radius: 28px 8px 8px 28px; }
 html[dir="rtl"] .pillar-card-step { letter-spacing: 0; }
-html[dir="rtl"] .pillar-connect-hub { border-radius: 24px 4px 4px 24px; }
 @media (prefers-reduced-motion: reduce) {
   .pillar-card, .pillar-option, .pillar-line, .pillar-action-track > span { transition: none; }
 }

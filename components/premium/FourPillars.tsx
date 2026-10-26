@@ -4,7 +4,6 @@ import { useState } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { Mail, FileText, MessageSquareText, Table2, FileSignature, Fingerprint, BookOpen, ChevronRight, Check, ListChecks, Users, ShieldCheck } from 'lucide-react';
 import HealthcareIcon from '@/components/brand/HealthcareIcon';
-import { PlannoriumMark } from '@/components/brand/PlannoriumWordmark';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 function ConnectVisual() {
@@ -16,13 +15,13 @@ function ConnectVisual() {
   return <div className="pillar-connect">
     <svg viewBox="0 0 300 210" preserveAspectRatio="none" className="pillar-connect-lines" aria-hidden="true">
       <g transform={language === 'ar' ? 'translate(300 0) scale(-1 1)' : undefined}>
-        {labels.map((label, i) => <motion.path key={`${label}-${selected === i}`} initial={reducedMotion || selected !== i ? false : { pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: .5 }} d={`M130 ${25 + i * 53} C185 ${25 + i * 53},185 105,300 105`} fill="none" stroke={selected === i ? '#10B981' : '#ffffff20'} strokeWidth={selected === i ? 2 : 1} className="pillar-line" />)}
+        {labels.map((label, i) => <motion.path key={`${label}-${selected === i}`} initial={reducedMotion || selected !== i ? false : { pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: .5 }} d={`M130 ${25 + i * 53} C185 ${25 + i * 53},185 105,288 105`} fill="none" stroke={selected === i ? '#10B981' : '#ffffff20'} strokeWidth={selected === i ? 2 : 1} className="pillar-line" />)}
       </g>
     </svg>
     <div className="pillar-connect-sources">
       {labels.map((label, i) => { const Icon = icons[i]; return <button key={label} type="button" aria-pressed={selected === i} className="pillar-option" onClick={() => setSelected(i)}><Icon size={16} /><span>{label}</span></button>; })}
     </div>
-    <div className="pillar-connect-hub"><PlannoriumMark /></div>
+    <span className="pillar-connect-endpoint" aria-hidden="true" />
     <p className="pillar-connect-caption" aria-live="polite">{labels[selected]}<span aria-hidden="true"> · </span>{t('story.pillars.ui.connected')}</p>
   </div>;
 }
@@ -94,7 +93,7 @@ export default function FourPillars() {
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 2xl:grid-cols-4 gap-6">
         {items.map((item, i) => <motion.article key={item.title} initial={reducedMotion ? false : { opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: .15 }} transition={{ duration: .45, delay: i * .06 }} className="pillar-card">
-          <div className="pillar-card-step"><span dir="ltr">0{i + 1}</span><span>{steps[i]}</span><span className="pillar-step-bars" aria-hidden="true"><i /><i /><i /></span></div>
+          <div className="pillar-card-step"><span dir="ltr">0{i + 1}</span><span>{steps[i]}</span></div>
           <div className="pillar-visual">{visuals[i]}</div>
           <h3 className="text-xl lg:text-2xl font-display font-semibold text-white leading-snug mb-3">{item.title}</h3>
           <p className="text-sm text-mercury/70 leading-relaxed">{item.desc}</p>
