@@ -221,10 +221,6 @@ html[dir="rtl"] .brand-story-rule > span { transform-origin: right; }
 .pillar-card:focus-within { border-color: #10b98160; }
 .pillar-card-step { display: flex; align-items: center; gap: 12px; font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #9CA3AF; }
 .pillar-card-step > :first-child { color: #34D399; font-variant-numeric: tabular-nums; }
-.pillar-step-bars { display: flex; gap: 3px; margin-inline-start: auto; height: 17px; }
-.pillar-step-bars i { width: 3px; height: 17px; background: #e9e5dc80; border-radius: 1.5px; }
-.pillar-step-bars i:nth-child(2) { height: 12px; background: #10B981; }
-.pillar-step-bars i:nth-child(3) { height: 12px; border-radius: 1px 6px 6px 1px; }
 .pillar-visual { min-height: 280px; display: flex; align-items: center; padding-block: 20px; margin-block: 8px 24px; }
 .pillar-option { display: flex; align-items: center; gap: 10px; min-height: 44px; min-width: 0; padding: 8px 10px; border-radius: 6px; border: 1px solid #ffffff18; background: #1a1a1c; color: #b5bbc4; font-size: 12px; cursor: pointer; transition: background-color .2s, border-color .2s, color .2s; }
 .pillar-option:hover { border-color: #10b98160; color: #E9E5DC; }

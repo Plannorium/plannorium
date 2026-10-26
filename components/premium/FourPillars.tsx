@@ -93,7 +93,7 @@ export default function FourPillars() {
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 2xl:grid-cols-4 gap-6">
         {items.map((item, i) => <motion.article key={item.title} initial={reducedMotion ? false : { opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: .15 }} transition={{ duration: .45, delay: i * .06 }} className="pillar-card">
-          <div className="pillar-card-step"><span dir="ltr">0{i + 1}</span><span>{steps[i]}</span><span className="pillar-step-bars" aria-hidden="true"><i /><i /><i /></span></div>
+          <div className="pillar-card-step"><span dir="ltr">0{i + 1}</span><span>{steps[i]}</span></div>
           <div className="pillar-visual">{visuals[i]}</div>
           <h3 className="text-xl lg:text-2xl font-display font-semibold text-white leading-snug mb-3">{item.title}</h3>
           <p className="text-sm text-mercury/70 leading-relaxed">{item.desc}</p>
