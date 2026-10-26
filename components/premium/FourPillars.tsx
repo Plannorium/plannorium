@@ -2,9 +2,9 @@
 
 import { useState } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
+import Image from 'next/image';
 import { Mail, FileText, MessageSquareText, Table2, FileSignature, Fingerprint, BookOpen, ChevronRight, Check, ListChecks, Users, ShieldCheck } from 'lucide-react';
 import HealthcareIcon from '@/components/brand/HealthcareIcon';
-import { PlannoriumMark } from '@/components/brand/PlannoriumWordmark';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 function ConnectVisual() {
@@ -22,7 +22,7 @@ function ConnectVisual() {
     <div className="pillar-connect-sources">
       {labels.map((label, i) => { const Icon = icons[i]; return <button key={label} type="button" aria-pressed={selected === i} className="pillar-option" onClick={() => setSelected(i)}><Icon size={16} /><span>{label}</span></button>; })}
     </div>
-    <div className="pillar-connect-hub"><PlannoriumMark /></div>
+    <div className="pillar-connect-hub"><Image src="/plannorium-mark.svg" alt="" aria-hidden="true" width={30} height={43} /></div>
     <p className="pillar-connect-caption" aria-live="polite">{labels[selected]}<span aria-hidden="true"> · </span>{t('story.pillars.ui.connected')}</p>
   </div>;
 }
