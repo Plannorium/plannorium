@@ -2,7 +2,6 @@
 
 import { useState } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
-import Image from 'next/image';
 import { Mail, FileText, MessageSquareText, Table2, FileSignature, Fingerprint, BookOpen, ChevronRight, Check, ListChecks, Users, ShieldCheck } from 'lucide-react';
 import HealthcareIcon from '@/components/brand/HealthcareIcon';
 import { useLanguage } from '@/contexts/LanguageContext';
@@ -16,13 +15,13 @@ function ConnectVisual() {
   return <div className="pillar-connect">
     <svg viewBox="0 0 300 210" preserveAspectRatio="none" className="pillar-connect-lines" aria-hidden="true">
       <g transform={language === 'ar' ? 'translate(300 0) scale(-1 1)' : undefined}>
-        {labels.map((label, i) => <motion.path key={`${label}-${selected === i}`} initial={reducedMotion || selected !== i ? false : { pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: .5 }} d={`M130 ${25 + i * 53} C185 ${25 + i * 53},185 105,300 105`} fill="none" stroke={selected === i ? '#10B981' : '#ffffff20'} strokeWidth={selected === i ? 2 : 1} className="pillar-line" />)}
+        {labels.map((label, i) => <motion.path key={`${label}-${selected === i}`} initial={reducedMotion || selected !== i ? false : { pathLength: 0 }} animate={{ pathLength: 1 }} transition={{ duration: .5 }} d={`M130 ${25 + i * 53} C185 ${25 + i * 53},185 105,288 105`} fill="none" stroke={selected === i ? '#10B981' : '#ffffff20'} strokeWidth={selected === i ? 2 : 1} className="pillar-line" />)}
       </g>
     </svg>
     <div className="pillar-connect-sources">
       {labels.map((label, i) => { const Icon = icons[i]; return <button key={label} type="button" aria-pressed={selected === i} className="pillar-option" onClick={() => setSelected(i)}><Icon size={16} /><span>{label}</span></button>; })}
     </div>
-    <div className="pillar-connect-hub"><Image src="/plannorium-mark.svg" alt="" aria-hidden="true" width={30} height={43} /></div>
+    <span className="pillar-connect-endpoint" aria-hidden="true" />
     <p className="pillar-connect-caption" aria-live="polite">{labels[selected]}<span aria-hidden="true"> · </span>{t('story.pillars.ui.connected')}</p>
   </div>;
 }
