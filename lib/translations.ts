@@ -88,6 +88,11 @@ export const translations = {
       tagline: "Team",
       leadershipHeading: "Leadership",
       qaHeading: "Quality Assurance",
+      supportHeading: "Support Engineering",
+      crewHeading: "Quality & Support",
+      support: [
+        { name: "Bigyan", role: "Support Engineer" },
+      ],
       leadership: [
         { 
           name: "Mustapha Shuaibu", 
@@ -1036,6 +1041,11 @@ export const translations = {
       tagline: "الفريق",
       leadershipHeading: "القيادة",
       qaHeading: "ضمان الجودة والاختبار",
+      supportHeading: "هندسة الدعم",
+      crewHeading: "الجودة والدعم",
+      support: [
+        { name: "Bigyan", role: "مهندس دعم" },
+      ],
       leadership: [
         { 
           name: "مصطفى شعيبو", 

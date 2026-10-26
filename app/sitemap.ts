@@ -11,10 +11,25 @@ function isoDate(date?: string): string | undefined {
   return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
 }
 
+// Public pages and the date their content last meaningfully changed (ISO).
+// Update a page's date when its content changes, so search engines recrawl it.
+const pages = [
+  { path: "", lastModified: "2026-10-26" },
+  { path: "/about", lastModified: "2026-10-21" },
+  { path: "/ecosystem", lastModified: "2026-10-21" },
+  { path: "/vision", lastModified: "2026-10-21" },
+  { path: "/manifesto", lastModified: "2026-10-21" },
+  { path: "/careers", lastModified: "2026-10-21" },
+  { path: "/blog", lastModified: "2026-10-21" },
+  { path: "/security", lastModified: "2026-10-21" },
+  { path: "/compliance", lastModified: "2026-10-21" },
+  { path: "/privacy", lastModified: "2026-10-21" },
+  { path: "/terms", lastModified: "2026-10-21" },
+];
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const pages = ["", "/about", "/ecosystem", "/vision", "/manifesto", "/careers", "/blog", "/security", "/compliance", "/privacy", "/terms"];
   return [
-    ...pages.map(path => ({ url: SITE_URL + path })),
+    ...pages.map(({ path, lastModified }) => ({ url: SITE_URL + path, lastModified })),
     ...getAllPosts().map(post => {
       const lastModified = isoDate(post.date);
       return { url: `${SITE_URL}/blog/${post.slug}`, ...(lastModified ? { lastModified } : {}) };
