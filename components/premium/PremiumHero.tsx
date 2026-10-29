@@ -13,6 +13,16 @@ export default function PremiumHero() {
         <div className="absolute inset-0 bg-linear-to-b from-obsidian/80 via-obsidian/65 to-obsidian" />
       </div>
       <div className="hero-content container relative z-10 px-5 lg:px-6 mx-auto text-center">
+        {/* Launch announcement (founder, 29 Oct): one line, one link to the product site. */}
+        <a
+          href="https://curenium.plannorium.com"
+          className="mb-6 inline-flex items-center gap-2 rounded-full border border-brand/40 bg-brand/10 px-4 py-2 text-sm text-white transition-colors hover:bg-brand/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+        >
+          <span className="h-1.5 w-1.5 rounded-full bg-brand" aria-hidden="true" />
+          <span>{t('hero.launch')}</span>
+          <span className="font-semibold text-brand">{t('hero.launchCta')} <span aria-hidden="true" className="inline-block rtl:rotate-180">→</span></span>
+        </a>
+        <br />
         <p className="brand-eyebrow mb-8 inline-flex items-center gap-3">
           {t('story.brand.heroEyebrow')}
         </p>

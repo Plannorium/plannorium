@@ -21,7 +21,9 @@ export const translations = {
       headlineAccent: "MADE SIMPLE.",
       subtext: "Industries built on complex work are held together by scattered tools and expert know-how. Plannorium is bringing it all into one connected system anyone on your team can use from day one.",
       ctaExplore: "Explore Products",
-      ctaShowcase: "See How It Works"
+      ctaShowcase: "See How It Works",
+      launch: "Curenium launches in November 2026",
+      launchCta: "Visit Curenium"
     },
 
 
@@ -43,7 +45,7 @@ export const translations = {
         {
           title: "Curenium",
           subtitle:
-            "A unified healthcare operations platform for faster, safer, and more coordinated care through real-time communication and clear operational insight.",
+            "Clinical software shaped to each care provider: care and operations in one platform for hospitals, clinics, pharmacies and specialty facilities. Launching November 2026.",
           cta: "Explore Curenium",
         },
       ],
@@ -68,7 +70,7 @@ export const translations = {
       description: "What we have built, what is in progress, and what comes next, engineering infrastructure that makes complex work feel simple.",
       items: [
         "2025: Plannorium established, building the foundation for simpler, connected infrastructure.",
-        "October 2026: Curenium launches, a clinical operations platform that cuts the noise for care teams.",
+        "November 2026: Curenium launches, clinical software shaped to each care provider: hospitals, clinics, pharmacies and specialty facilities.",
         "Q4 2026: Plannorium Sign launches publicly, trusted agreement and consent infrastructure.",
         "Q4 2026: Aenex launches publicly, an organised workspace for team knowledge.",
         "Beyond: Connected tools for more industries that run on complex work, with less noise and more of what matters.",
@@ -213,9 +215,9 @@ export const translations = {
       curenium: {
         number: "04",
         title: "Meet Curenium",
-        badge: "Flagship Clinical Platform",
+        badge: "Launching November 2026",
         headline: "Reduce the noise. Don't add to it.",
-        subtext: "Curenium is our first major step towards a simpler clinical infrastructure. An AI-orchestrated clinical platform designed to bring communication, collaboration, and healthcare workflows together.",
+        subtext: "Curenium is our first major step towards a simpler clinical infrastructure: one platform that brings communication, collaboration and care workflows together, configured for each care provider. AI assists the work; people stay in control.",
         callout: "The goal isn't to make healthcare workers learn another complicated system. The goal is to make the work itself feel simpler.",
         items: [
           "Clinical communication",
@@ -975,7 +977,9 @@ export const translations = {
       headlineAccent: "أصبح بسيطاً.",
       subtext: "تعتمد القطاعات ذات العمل المعقّد على أدوات متفرقة وخبرة محصورة لدى قلة. تعمل بلانوريوم على جمع كل ذلك في نظام مترابط واحد يستطيع أي فرد في فريقك استخدامه من اليوم الأول.",
       ctaExplore: "استكشاف المنتجات",
-      ctaShowcase: "شاهد كيف نعمل"
+      ctaShowcase: "شاهد كيف نعمل",
+      launch: "إطلاق كورينيوم في نوفمبر 2026",
+      launchCta: "زيارة كورينيوم"
     },
 
     products: {
@@ -996,7 +1000,7 @@ export const translations = {
         {
           title: "كورينيوم",
           subtitle:
-            "منصة موحدة لعمليات الرعاية الصحية تدعم رعاية أسرع وأكثر أماناً وتنسيقاً من خلال التواصل الفوري ورؤية تشغيلية واضحة.",
+            "برمجيات سريرية مصممة لكل مقدم رعاية: الرعاية والعمليات في منصة واحدة للمستشفيات والعيادات والصيدليات والمرافق المتخصصة. الإطلاق في نوفمبر 2026.",
           cta: "استكشف كورينيوم",
         },
       ],
@@ -1021,7 +1025,7 @@ export const translations = {
       description: "ما أنجزناه، وما نعمل عليه الآن، وما يأتي بعد ذلك، لهندسة بنية تحتية تجعل العمل المعقد يبدو بسيطاً.",
       items: [
         "2025: تأسيس بلانوريوم، وضع الأساس لبنية تحتية أبسط وأكثر ترابطاً.",
-        "أكتوبر 2026: إطلاق كورينيوم، منصة للعمليات السريرية تخفف الضجيج عن فرق الرعاية.",
+        "نوفمبر 2026: إطلاق كورينيوم، برمجيات سريرية مصممة لكل مقدم رعاية: المستشفيات والعيادات والصيدليات والمرافق المتخصصة.",
         "الربع الرابع 2026: إطلاق Plannorium Sign للجمهور، بنية تحتية موثوقة للاتفاقيات والموافقات.",
         "الربع الرابع 2026: إطلاق أينكس للجمهور، مساحة عمل منظمة لمعرفة الفريق.",
         "المستقبل: أدوات مترابطة لمزيد من القطاعات التي تقوم على عمل معقّد، بضجيج أقل وتركيز أكبر على ما يهم.",
@@ -1166,9 +1170,9 @@ export const translations = {
       curenium: {
         number: "04",
         title: "تعرف على كورينيوم",
-        badge: "منصتنا السريرية الرائدة",
+        badge: "الإطلاق في نوفمبر 2026",
         headline: "تقليل الضجيج. لا الإضافة إليه.",
-        subtext: "كورينيوم هي خطوتنا الكبرى الأولى نحو بنية تحتية سريرية أكثر بساطة. منصة سريرية منسقة بالذكاء الاصطناعي مصممة للجمع بين الاتصال والتعاون ومسارات العمل الصحية معاً.",
+        subtext: "كورينيوم هي خطوتنا الكبرى الأولى نحو بنية تحتية سريرية أكثر بساطة: منصة واحدة تجمع الاتصال والتعاون ومسارات الرعاية، مهيأة لكل مقدم رعاية. الذكاء الاصطناعي يساعد في العمل، ويبقى القرار للناس.",
         callout: "الهدف ليس إجبار ممارسي الرعاية الصحية على تعلم نظام معقد آخر، بل جعل العمل نفسه يبدو أبسط وأوضح.",
         items: [
           "الاتصال السريري",
