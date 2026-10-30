@@ -14,10 +14,14 @@ function isoDate(date?: string): string | undefined {
 // Public pages and the date their content last meaningfully changed (ISO).
 // Update a page's date when its content changes, so search engines recrawl it.
 const pages = [
-  { path: "", lastModified: "2026-10-26" },
-  { path: "/about", lastModified: "2026-10-21" },
+  { path: "", lastModified: "2026-10-30" },
+  { path: "/roadmap", lastModified: "2026-10-30" },
+  { path: "/team", lastModified: "2026-10-30" },
+  { path: "/industries", lastModified: "2026-10-30" },
+  { path: "/brand", lastModified: "2026-10-30" },
+  { path: "/about", lastModified: "2026-10-30" },
   { path: "/ecosystem", lastModified: "2026-10-21" },
-  { path: "/vision", lastModified: "2026-10-21" },
+  { path: "/vision", lastModified: "2026-10-30" },
   { path: "/manifesto", lastModified: "2026-10-21" },
   { path: "/careers", lastModified: "2026-10-21" },
   { path: "/blog", lastModified: "2026-10-21" },

@@ -1,5 +1,129 @@
 export const translations = {
   en: {
+    refresh: {
+      "flowTitle": "The work, connected.",
+      "flowBody": "Messages, documents, agreements and shared knowledge. A clearer path from information to action.",
+      "flowLabels": [
+            "Care coordination",
+            "Conversations",
+            "Documents",
+            "Agreements",
+            "Identity",
+            "Team knowledge",
+            "Scheduling",
+            "Commerce"
+      ],
+      "more": "Explore how we work",
+      "journey": "Explore Plannorium",
+      "journeyBody": "The people, principles and plans behind the products.",
+      "roadmap": "Roadmap",
+      "team": "Team",
+      "industries": "Industries",
+      "brand": "Design & brand story",
+      "company": "Company",
+      "roadmapTitle": "What we have built. What comes next.",
+      "roadmapBody": "Our full timeline, from the foundation to the products taking shape.",
+      "built": "Built",
+      "progress": "In progress",
+      "next": "Next",
+      "teamTitle": "The people behind the work.",
+      "industriesTitle": "Built around the work itself.",
+      "industriesBody": "Healthcare is where we begin. The same approach extends to agreements, team knowledge and commerce.",
+      "visionTitle": "Less noise. More meaningful work.",
+      "brandTitle": "Clarity is part of the design.",
+      "brandBody": "Our identity follows the same idea as our software: make complex work feel simple.",
+      "brandPrinciples": [
+            {
+                  "title": "The mark",
+                  "body": "The P is part of the Plannorium name. Its repeated bars give the identity a shared rhythm."
+            },
+            {
+                  "title": "Room to think",
+                  "body": "Warm neutral surfaces, clear typography and generous space put the work first."
+            },
+            {
+                  "title": "A clear next step",
+                  "body": "Emerald draws attention to the next action. A straight leading edge and rounded end give our buttons their shape."
+            }
+      ],
+      "latest": "Latest from our blog",
+      "viewBlog": "View blog",
+      "readBlog": "Read article",
+      "articleLanguage": "Articles in English",
+      "blogTitles": {
+            "best-hipaa-compliant-embedded-e-signature-api-healthcare-saas": "Choosing an embedded e-signature API for healthcare",
+            "plannorium-sign-vs-docusign-vs-dropbox-sign-vs-pandadoc-2026-comparison": "Comparing e-signature platforms in 2026",
+            "why-hospitals-stuck-fragmented-systems-2026": "Why hospitals still struggle with fragmented systems"
+      },
+      "contactTitle": "What would you like to discuss?",
+      "contactBody": "Choose the kind of inquiry, then tell us a little about what you need.",
+      "topics": [
+            {
+                  "id": "product",
+                  "title": "Products & pilots",
+                  "desc": "Discuss a product or a healthcare pilot."
+            },
+            {
+                  "id": "partnership",
+                  "title": "Partnerships",
+                  "desc": "Explore working with Plannorium."
+            },
+            {
+                  "id": "support",
+                  "title": "Support",
+                  "desc": "Get help with an account or product."
+            },
+            {
+                  "id": "careers",
+                  "title": "Careers",
+                  "desc": "Share your work and introduction."
+            },
+            {
+                  "id": "general",
+                  "title": "General inquiry",
+                  "desc": "Ask us anything else."
+            }
+      ],
+      "name": "Your name",
+      "email": "Your email",
+      "organization": "Organization (optional)",
+      "message": "How can we help?",
+      "prepare": "Prepare email",
+      "openEmail": "Open email draft",
+      "edit": "Edit details",
+      "emailNotice": "This opens your email app with your inquiry ready to review. Nothing is sent from this page.",
+      "ready": "Your inquiry is ready to review.",
+      "topic": "Inquiry",
+      "back": "Back to home",
+      "teamLink": "Meet the team"
+},
+    homeDraft: {
+      hero: "We make software that makes complex work simple.",
+      support: "Connected tools for healthcare, agreements, identity, team knowledge and commerce.",
+      productsAction: "See our products",
+      productsTitle: "A family of focused tools.",
+      productsIntro: "Each built for a different kind of work. Designed to connect.",
+      learnMore: "Learn more",
+      statuses: { november: "Launching November 2026", q4: "Q4 2026", development: "In development" },
+      connectsTitle: "One account. Across the family.",
+      connectsLine1: "Plannorium Identity is the shared account across our products.",
+      connectsLine2: "One place to manage your sign-in and access as the family grows.",
+      connectsDiagram: "Plannorium Identity connects Curenium, Sign, Aenex and Fabrin",
+      whyTitle: "Less to manage. More room to work.",
+      whyCopy: "Scattered tools make important work harder than it needs to be. We build connected software that reduces complexity, so teams can focus on the work that matters.",
+      visionAction: "Read our vision",
+      closingTitle: "Find the tool for your work.",
+      closingCopy: "Start with Curenium, launching in November 2026.",
+      contact: "Talk to us",
+      navigation: "Main navigation",
+      openMenu: "Open menu",
+      closeMenu: "Close menu",
+      skip: "Skip to content",
+      light: "Switch to light theme",
+      dark: "Switch to dark theme",
+      language: "العربية",
+      family: "The product family",
+    },
     navigation: {
       brand: "Plannorium",
       links: {
@@ -956,6 +1080,130 @@ export const translations = {
     }
   },
   ar: {
+    refresh: {
+      "flowTitle": "العمل، مترابطاً.",
+      "flowBody": "رسائل ومستندات واتفاقيات ومعرفة مشتركة. مسار أوضح من المعلومة إلى الإجراء.",
+      "flowLabels": [
+            "تنسيق الرعاية",
+            "المحادثات",
+            "المستندات",
+            "الاتفاقيات",
+            "الهوية",
+            "معرفة الفريق",
+            "المواعيد",
+            "التجارة"
+      ],
+      "more": "اكتشف كيف نعمل",
+      "journey": "اكتشف بلانوريوم",
+      "journeyBody": "الأشخاص والمبادئ والخطط وراء المنتجات.",
+      "roadmap": "خارطة الطريق",
+      "team": "الفريق",
+      "industries": "القطاعات",
+      "brand": "التصميم وقصة العلامة",
+      "company": "الشركة",
+      "roadmapTitle": "ما بنيناه. وما يأتي لاحقاً.",
+      "roadmapBody": "مسارنا الكامل، من التأسيس إلى المنتجات التي تتبلور.",
+      "built": "أُنجز",
+      "progress": "قيد التنفيذ",
+      "next": "لاحقاً",
+      "teamTitle": "الأشخاص وراء العمل.",
+      "industriesTitle": "مصمّم حول العمل نفسه.",
+      "industriesBody": "نبدأ بالرعاية الصحية. ويمتد النهج نفسه إلى الاتفاقيات ومعرفة الفريق والتجارة.",
+      "visionTitle": "ضجيج أقل. وعمل أكثر قيمة.",
+      "brandTitle": "الوضوح جزء من التصميم.",
+      "brandBody": "تتبع هويتنا فكرة برمجياتنا نفسها: جعل العمل المعقّد بسيطاً.",
+      "brandPrinciples": [
+            {
+                  "title": "العلامة",
+                  "body": "حرف P جزء من اسم بلانوريوم. وتمنح أعمدته المتكررة الهوية إيقاعاً مشتركاً."
+            },
+            {
+                  "title": "مساحة للتفكير",
+                  "body": "أسطح محايدة دافئة وخطوط واضحة ومساحات واسعة تضع العمل أولاً."
+            },
+            {
+                  "title": "خطوة تالية واضحة",
+                  "body": "يوجّه الأخضر الزمردي الانتباه إلى الإجراء التالي. وتمنح البداية المستقيمة والنهاية المستديرة أزرارنا شكلها."
+            }
+      ],
+      "latest": "أحدث مقالاتنا",
+      "viewBlog": "عرض المدونة",
+      "readBlog": "اقرأ المقال",
+      "articleLanguage": "المقالات باللغة الإنجليزية",
+      "blogTitles": {
+            "best-hipaa-compliant-embedded-e-signature-api-healthcare-saas": "اختيار واجهة توقيع إلكتروني مضمّنة للرعاية الصحية",
+            "plannorium-sign-vs-docusign-vs-dropbox-sign-vs-pandadoc-2026-comparison": "مقارنة منصات التوقيع الإلكتروني في 2026",
+            "why-hospitals-stuck-fragmented-systems-2026": "لماذا لا تزال المستشفيات تعاني من الأنظمة المتفرقة"
+      },
+      "contactTitle": "ما الذي تودّ مناقشته؟",
+      "contactBody": "اختر نوع الاستفسار، ثم أخبرنا قليلاً عمّا تحتاجه.",
+      "topics": [
+            {
+                  "id": "product",
+                  "title": "المنتجات والتجارب",
+                  "desc": "ناقش منتجاً أو تجربة في الرعاية الصحية."
+            },
+            {
+                  "id": "partnership",
+                  "title": "الشراكات",
+                  "desc": "استكشف فرص العمل مع بلانوريوم."
+            },
+            {
+                  "id": "support",
+                  "title": "الدعم",
+                  "desc": "احصل على مساعدة لحساب أو منتج."
+            },
+            {
+                  "id": "careers",
+                  "title": "العمل معنا",
+                  "desc": "شارك أعمالك ونبذة عنك."
+            },
+            {
+                  "id": "general",
+                  "title": "استفسار عام",
+                  "desc": "اطرح أي سؤال آخر."
+            }
+      ],
+      "name": "اسمك",
+      "email": "بريدك الإلكتروني",
+      "organization": "المؤسسة (اختياري)",
+      "message": "كيف يمكننا مساعدتك؟",
+      "prepare": "تجهيز البريد",
+      "openEmail": "فتح مسودة البريد",
+      "edit": "تعديل التفاصيل",
+      "emailNotice": "يفتح هذا تطبيق البريد مع استفسارك جاهزاً للمراجعة. لا يُرسل شيء من هذه الصفحة.",
+      "ready": "استفسارك جاهز للمراجعة.",
+      "topic": "الاستفسار",
+      "back": "العودة للرئيسية",
+      "teamLink": "تعرّف على الفريق"
+},
+    homeDraft: {
+      hero: "نصنع برمجيات تجعل العمل المعقّد بسيطاً.",
+      support: "أدوات مترابطة للرعاية الصحية والاتفاقيات والهوية ومعرفة الفريق والتجارة.",
+      productsAction: "اكتشف منتجاتنا",
+      productsTitle: "عائلة من الأدوات المتخصصة.",
+      productsIntro: "لكل نوع من العمل أداته. وجميعها مصممة لتترابط.",
+      learnMore: "اعرف المزيد",
+      statuses: { november: "الإطلاق في نوفمبر 2026", q4: "الربع الرابع من 2026", development: "قيد التطوير" },
+      connectsTitle: "حساب واحد. لكل العائلة.",
+      connectsLine1: "بلانوريوم آيدنتيتي هو الحساب المشترك عبر منتجاتنا.",
+      connectsLine2: "مكان واحد لإدارة تسجيل الدخول والوصول مع نمو عائلة المنتجات.",
+      connectsDiagram: "بلانوريوم آيدنتيتي يربط كورينيوم وساين وأينكس وفابرين",
+      whyTitle: "إدارة أقل. ومساحة أكبر للعمل.",
+      whyCopy: "تجعل الأدوات المتفرقة العمل المهم أصعب مما ينبغي. نبني برمجيات مترابطة تقلل التعقيد، لتركّز الفرق على العمل الذي يهمها.",
+      visionAction: "اقرأ رؤيتنا",
+      closingTitle: "اعثر على أداة تناسب عملك.",
+      closingCopy: "ابدأ بكورينيوم، الذي ينطلق في نوفمبر 2026.",
+      contact: "تواصل معنا",
+      navigation: "التنقل الرئيسي",
+      openMenu: "فتح القائمة",
+      closeMenu: "إغلاق القائمة",
+      skip: "انتقل إلى المحتوى",
+      light: "التبديل إلى المظهر الفاتح",
+      dark: "التبديل إلى المظهر الداكن",
+      language: "English",
+      family: "عائلة المنتجات",
+    },
     navigation: {
       brand: "بلانوريوم",
       links: {

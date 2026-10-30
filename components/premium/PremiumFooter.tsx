@@ -1,5 +1,7 @@
 "use client";
 
+import { QuietFooter } from "./QuietChrome";
+
 import PlannoriumWordmark from "@/components/brand/PlannoriumWordmark";
 
 import React from "react";
@@ -15,7 +17,7 @@ import {
   MapPin,
 } from "lucide-react";
 
-export default function PremiumFooter() {
+function StandardFooter() {
   const { t, language } = useLanguage();
 
   const productLinks = [
@@ -194,4 +196,8 @@ export default function PremiumFooter() {
       </div>
     </footer>
   );
+}
+
+export default function PremiumFooter({ quiet = false }: { quiet?: boolean }) {
+  return quiet ? <QuietFooter /> : <StandardFooter />;
 }

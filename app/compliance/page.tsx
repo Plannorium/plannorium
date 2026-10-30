@@ -46,7 +46,7 @@ export default function Compliance() {
         <div className="space-y-32">
           {/* Main Compliance Grid */}
           <div className="grid md:grid-cols-2 gap-8">
-             {((t("compliance.items") as any[]) || []).map((cert, i) => (
+             {((t("compliance.items")) || []).map((cert, i) => (
                <div key={i} className="glass-island p-10 rounded-[2.5rem] border border-white/5 relative group hover:border-brand/20 transition-all">
                   <div className="flex justify-between items-start mb-8">
                      <div className="p-3 bg-white/5 rounded-2xl border border-white/10 text-brand">
@@ -66,7 +66,7 @@ export default function Compliance() {
           {/* Detailed Protocols */}
           <section className="glass-island p-12 md:p-16 rounded-[3rem] border border-white/5">
              <div className="grid md:grid-cols-3 gap-12">
-                {((t("compliance.protocols") as any[]) || []).map((protocol, i) => {
+                {((t("compliance.protocols")) || []).map((protocol, i) => {
                   const icons = [Globe, FileSearch, CheckCircle2];
                   const Icon = icons[i] || Globe;
                   return (

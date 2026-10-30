@@ -119,7 +119,7 @@ export default function PrivacyPolicy() {
               </p>
 
               <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                  {((t("privacy.whyCollect.items") as any[]) || []).map((item, i) => (
+                  {((t("privacy.whyCollect.items")) || []).map((item, i) => (
                     <div key={i} className="p-6 bg-white/2 rounded-2xl border border-white/5">
                       <h4 className="text-brand font-bold text-sm mb-2">{item.title}</h4>
                       <p className="text-xs text-mercury/40 leading-relaxed">{item.desc}</p>
@@ -138,7 +138,7 @@ export default function PrivacyPolicy() {
                      {t("privacy.controls.text")}
                    </p>
                    <div className="space-y-4">
-                      {((t("privacy.controls.items") as any[]) || []).map((item, i) => (
+                      {((t("privacy.controls.items")) || []).map((item, i) => (
                         <div key={i} className="flex items-start gap-4">
                            <div className="w-6 h-6 rounded-full bg-brand/20 flex items-center justify-center text-brand text-xs font-black mt-1">✓</div>
                            <div>

@@ -1,5 +1,7 @@
 "use client";
 
+import { QuietNavbar } from "./QuietChrome";
+
 import BrandLink from "@/components/brand/BrandLink";
 import PlannoriumWordmark from "@/components/brand/PlannoriumWordmark";
 
@@ -10,7 +12,7 @@ import { Menu, X } from "lucide-react";
 import { motion, useScroll, useMotionValueEvent } from "framer-motion";
 
 
-export default function PremiumNavbar() {
+function StandardNavbar() {
   const { t, language, setLanguage } = useLanguage();
   const [isScrolled, setIsScrolled] = useState(false);
   const { scrollY } = useScroll();
@@ -23,10 +25,9 @@ export default function PremiumNavbar() {
 
   const navLinks = [
     { name: t("navigation.links.about") || "About", href: "/about" },
-    { name: t("navigation.links.howItWorks"), href: "/#how-it-works" },
-    { name: t("navigation.links.industries"), href: "/#products" },
-    { name: t("navigation.links.roadmap"), href: "/#journey" },
-    { name: t("navigation.links.team"), href: "/#team" },
+    { name: t("navigation.links.industries"), href: "/industries" },
+    { name: t("navigation.links.roadmap"), href: "/roadmap" },
+    { name: t("navigation.links.team"), href: "/team" },
     { name: t("navigation.links.blog") || "Blog", href: "/blog" },
   ];
 
@@ -127,4 +128,8 @@ export default function PremiumNavbar() {
       )}
     </>
   );
+}
+
+export default function PremiumNavbar({ quiet = false, light = false, toggleTheme = () => {} }: { quiet?: boolean; light?: boolean; toggleTheme?: () => void }) {
+  return quiet ? <QuietNavbar light={light} toggleTheme={toggleTheme} /> : <StandardNavbar />;
 }

@@ -1,5 +1,6 @@
 "use client";
 
+import type { ProductKey } from './products';
 import React from 'react';
 import { motion } from 'framer-motion';
 import { useLanguage } from "@/contexts/LanguageContext";
@@ -7,7 +8,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 export type ProductUi = Record<string, string | string[] | undefined>;
 
 /** Reads a product's four card titles and its mock-UI strings from translations. */
-export function useProductCopy(product: string) {
+export function useProductCopy(product: ProductKey) {
   const { t } = useLanguage();
   const items = (t(`story.products.${product}.items`) as string[]) || [];
   const ui = (t(`story.products.${product}.ui`) as ProductUi) || {};

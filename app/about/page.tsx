@@ -27,17 +27,17 @@ export default function AboutPage() {
   const { t, language } = useLanguage();
   const isRtl = language === "ar";
 
-  const stats = (t("about.stats") as any[]) || [];
-  const problemPoints = (t("about.problem.points") as any[]) || [];
+  const stats = (t("about.stats")) || [];
+  const problemPoints = (t("about.problem.points")) || [];
   const cureniumFacets = (t("about.curenium.items") as string[]) || [];
-  const aiItems = (t("about.ai.items") as any[]) || [];
-  const ecosystemProducts = (t("about.ecosystem.products") as any[]) || [];
+  const aiItems = (t("about.ai.items")) || [];
+  const ecosystemProducts = (t("about.ecosystem.products")) || [];
   const filterQuestions = (t("about.ecosystem.questions") as string[]) || [];
-  const commitments = (t("about.commitments.items") as any[]) || [];
-  const threeActs = (t("about.threeActs.acts") as any[]) || [];
+  const commitments = (t("about.commitments.items")) || [];
+  const threeActs = (t("about.threeActs.acts")) || [];
   const closingPillars = (t("about.closing.pillars") as string[]) || [];
 
-  const productIcons: Record<string, any> = {
+  const productIcons: Record<string, string> = {
     "Curenium": "/curenium-mark.svg",
     "كورينيوم": "/curenium-mark.svg",
     "Plannorium Sign": "/sign-mark.svg",
@@ -54,6 +54,7 @@ export default function AboutPage() {
     <div className="relative min-h-screen bg-obsidian text-mercury selection:bg-brand selection:text-obsidian overflow-x-hidden">
       <div className="noise-overlay" />
       <PremiumNavbar />
+      <div className="container mx-auto px-6 pt-28"><Link href="/team" className="brand-link brand-link-secondary brand-link-compact">{t("refresh.teamLink")}</Link></div>
 
       <main className="relative pt-32 pb-24">
         {/* Background glow effects */}
@@ -262,7 +263,7 @@ export default function AboutPage() {
 
               <div className="space-y-6 mb-10">
                 <h3 className="text-2xl md:text-4xl font-display font-bold text-white">
-                  "{t("about.curenium.headline")}"
+                  &ldquo;{t("about.curenium.headline")}&rdquo;
                 </h3>
                 <p className="text-lg text-mercury/70 leading-relaxed max-w-3xl">
                   {t("about.curenium.subtext")}
@@ -468,7 +469,7 @@ export default function AboutPage() {
                     </span>
                   </div>
                   <p className="text-lg font-display font-medium text-white leading-relaxed">
-                    "{c.desc}"
+                    &ldquo;{c.desc}&rdquo;
                   </p>
                 </div>
               ))}
