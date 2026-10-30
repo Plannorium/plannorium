@@ -40,7 +40,7 @@ export default function Security() {
         <div className="space-y-32">
           {/* Security Features */}
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-             {((t("security.features") as any[]) || []).map((feature, i) => {
+             {((t("security.features")) || []).map((feature, i) => {
                const icons = [Lock, Fingerprint, EyeOff, ShieldAlert, Server, Lock];
                const Icon = icons[i] || Lock;
                return (

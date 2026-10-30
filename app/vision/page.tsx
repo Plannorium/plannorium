@@ -54,7 +54,7 @@ export default function Vision() {
           </div>
 
           <div className="grid grid-cols-1 gap-6">
-             {((t("vision.pillars") as any[]) || []).map((pillar, i) => {
+             {((t("vision.pillars")) || []).map((pillar, i) => {
                const icons = [Globe, Cpu, Users];
                const Icon = icons[i] || Globe;
                return (
@@ -75,7 +75,7 @@ export default function Vision() {
         <section className="text-center py-20 border-t border-white/5">
            <h2 className="text-4xl font-display font-bold text-white mb-8">{visionT("roadmapTitle")}</h2>
            <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
-              {((t("vision.milestones") as any[]) || []).map((milestone, i) => (
+              {((t("vision.milestones")) || []).map((milestone, i) => (
                 <div key={i} className="relative">
                    <div className="text-6xl font-display font-bold text-brand/10 mb-4">{milestone.year}</div>
                    <p className="text-sm text-mercury/60 leading-relaxed">{milestone.goal}</p>

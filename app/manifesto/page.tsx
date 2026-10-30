@@ -55,7 +55,7 @@ export default function Manifesto() {
           </section>
 
           <div className="grid md:grid-cols-3 gap-8">
-             {((t("manifesto.values") as any[]) || []).map((value, i) => {
+             {((t("manifesto.values")) || []).map((value, i) => {
                const icons = [Feather, ShieldCheck, Zap];
                const Icon = icons[i] || Feather;
                return (
@@ -72,7 +72,7 @@ export default function Manifesto() {
 
           <section className="text-center py-20 border-t border-white/5">
             <p className="text-3xl font-display font-bold text-white mb-8 italic">
-              "{manifestoT("footerQuote")}"
+              &ldquo;{manifestoT("footerQuote")}&rdquo;
             </p>
             <div className="w-24 h-1 bg-brand mx-auto rounded-full" />
           </section>
