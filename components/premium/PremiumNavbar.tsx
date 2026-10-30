@@ -25,10 +25,9 @@ function StandardNavbar() {
 
   const navLinks = [
     { name: t("navigation.links.about") || "About", href: "/about" },
-    { name: t("navigation.links.howItWorks"), href: "/#how-it-works" },
-    { name: t("navigation.links.industries"), href: "/#products" },
-    { name: t("navigation.links.roadmap"), href: "/#journey" },
-    { name: t("navigation.links.team"), href: "/#team" },
+    { name: t("navigation.links.industries"), href: "/industries" },
+    { name: t("navigation.links.roadmap"), href: "/roadmap" },
+    { name: t("navigation.links.team"), href: "/team" },
     { name: t("navigation.links.blog") || "Blog", href: "/blog" },
   ];
 

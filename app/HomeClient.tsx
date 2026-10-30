@@ -1,47 +1,42 @@
 'use client';
 
-import { useState } from 'react';
 import Link from 'next/link';
-import Image from 'next/image';
+import { HeartPulse, MessagesSquare, Files, FileSignature, Fingerprint, BookOpen, CalendarDays, ShoppingBag, ArrowUpRight } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
-import PremiumNavbar from '@/components/premium/PremiumNavbar';
-import PremiumFooter from '@/components/premium/PremiumFooter';
 import BrandLink from '@/components/brand/BrandLink';
 import HomeProductMark, { homeProductLinks } from '@/components/premium/HomeProductMark';
-import './home.css';
+import SiteShell from '@/components/premium/SiteShell';
+import MeshBand from '@/components/premium/MeshBand';
+import InquiryContact from '@/components/premium/InquiryContact';
 
-type Product = { name: string; desc: string; tag: string };
-
-export default function Home() {
-  const { t } = useLanguage();
-  const [light, setLight] = useState(false);
-  const products = t('about.ecosystem.products') as Product[];
-  return <div className="quiet-home" data-theme={light ? 'light' : 'dark'}>
-    <PremiumNavbar quiet light={light} toggleTheme={() => setLight(!light)} />
-    <main id="main">
-      <section className="quiet-hero" aria-labelledby="home-title">
-        <a className="quiet-launch" href={homeProductLinks[0].href}>{t('hero.launch')}<span aria-hidden="true">↗</span></a>
-        <h1 id="home-title">{t('homeDraft.hero')}</h1>
-        <p className="quiet-support">{t('homeDraft.support')}</p>
-        <div className="quiet-actions"><BrandLink href="#products" compact>{t('homeDraft.productsAction')}</BrandLink><a className="quiet-text-link" href={homeProductLinks[0].href}>{t('hero.launchCta')}<span aria-hidden="true">↗</span></a></div>
-        <ul className="quiet-family" aria-label={t('homeDraft.family')}>{products.map((p, i) => <li key={homeProductLinks[i].key}><a href={`#product-${homeProductLinks[i].key}`}><HomeProductMark index={i} /><span>{p.name}</span></a></li>)}</ul>
-      </section>
-
-      <section id="products" className="quiet-products" aria-labelledby="products-title">
-        <div className="quiet-section-heading"><h2 id="products-title">{t('homeDraft.productsTitle')}</h2><p>{t('homeDraft.productsIntro')}</p></div>
-        <div className="quiet-product-grid">{products.map((p, i) => <article key={homeProductLinks[i].key} id={`product-${homeProductLinks[i].key}`} className={`quiet-product ${i === 0 ? 'quiet-product-lead' : ''}`}>
-          <div className="quiet-product-copy"><HomeProductMark index={i} /><p className="quiet-status">{t(`homeDraft.statuses.${homeProductLinks[i].status}`)}</p><h3>{p.name}</h3><p className="quiet-description">{p.desc}</p><a className="quiet-text-link" href={homeProductLinks[i].href} aria-label={`${t('homeDraft.learnMore')} · ${p.name}`}>{t('homeDraft.learnMore')}<span aria-hidden="true">↗</span></a></div>
-          {i === 0 && <figure className="quiet-preview"><div className="quiet-preview-crop"><Image src="https://curenium.plannorium.com/curenium-og-v2.jpg" alt={t('homeDraft.previewAlt')} width={1200} height={630} unoptimized loading="lazy" /></div><figcaption>{t('homeDraft.previewCaption')}</figcaption></figure>}
-        </article>)}</div>
-      </section>
-
-      <section id="how-it-works" className="quiet-connects quiet-band" aria-labelledby="connects-title">
-        <div className="quiet-section-heading"><h2 id="connects-title">{t('homeDraft.connectsTitle')}</h2><p>{t('homeDraft.connectsLine1')}<br />{t('homeDraft.connectsLine2')}</p></div>
-        <div className="quiet-connection" role="img" aria-label={t('homeDraft.connectsDiagram')}><div className="quiet-identity"><HomeProductMark index={2} /><span>{products[2].name}</span></div><div className="quiet-branches">{[0, 1, 3, 4].map(i => <div key={i}><HomeProductMark index={i} /><span>{products[i].name}</span></div>)}</div></div>
-      </section>
-      <section className="quiet-why quiet-band" aria-labelledby="why-title"><h2 id="why-title">{t('homeDraft.whyTitle')}</h2><p>{t('homeDraft.whyCopy')}</p><Link className="quiet-text-link" href="/vision">{t('homeDraft.visionAction')}<span aria-hidden="true">→</span></Link></section>
-      <section className="quiet-closing quiet-band" aria-labelledby="closing-title"><h2 id="closing-title">{t('homeDraft.closingTitle')}</h2><p>{t('homeDraft.closingCopy')}</p><div className="quiet-actions"><BrandLink href={homeProductLinks[0].href} compact>{t('hero.launchCta')}</BrandLink><a className="quiet-text-link" href="mailto:info@plannorium.com">{t('homeDraft.contact')}<span aria-hidden="true">↗</span></a></div></section>
-    </main>
-    <PremiumFooter quiet />
-  </div>;
+export type LatestPost = { slug: string; date: string; title: string };
+const flowIcons = [HeartPulse, MessagesSquare, Files, FileSignature, Fingerprint, BookOpen, CalendarDays, ShoppingBag];
+export default function Home({ posts }: { posts: LatestPost[] }) {
+  const { t, language } = useLanguage();
+  const products = t('about.ecosystem.products');
+  const titles = t('refresh.blogTitles');
+  return <SiteShell>
+    <section className="quiet-hero" aria-labelledby="home-title">
+      <a className="quiet-launch" href={homeProductLinks[0].href}>{t('hero.launch')}<span aria-hidden="true">↗</span></a>
+      <h1 id="home-title">{t('homeDraft.hero')}</h1>
+      <p className="quiet-support">{t('homeDraft.support')}</p>
+      <div className="quiet-actions"><BrandLink href="#products" compact>{t('homeDraft.productsAction')}</BrandLink><a className="quiet-text-link" href={homeProductLinks[0].href}>{t('hero.launchCta')}<span aria-hidden="true">↗</span></a></div>
+      <ul className="quiet-family family-names" aria-label={t('homeDraft.family')}>{products.map((p, i) => <li key={homeProductLinks[i].key}><a href={`#product-${homeProductLinks[i].key}`}>{p.name}</a></li>)}</ul>
+    </section>
+    <section id="products" className="quiet-products" aria-labelledby="products-title">
+      <div className="quiet-section-heading"><h2 id="products-title">{t('homeDraft.productsTitle')}</h2><p>{t('homeDraft.productsIntro')}</p></div>
+      <div className="product-catalog">{products.map((p, i) => <article key={homeProductLinks[i].key} id={`product-${homeProductLinks[i].key}`} className="catalog-item">
+        <HomeProductMark index={i} /><div><p className="quiet-status">{t(`homeDraft.statuses.${homeProductLinks[i].status}`)}</p><h3>{p.name}</h3><p className="quiet-description">{p.desc}</p><a className="quiet-text-link" href={homeProductLinks[i].href} aria-label={`${t('homeDraft.learnMore')} · ${p.name}`}>{t('homeDraft.learnMore')}<ArrowUpRight size={16} aria-hidden="true" /></a></div>
+      </article>)}</div>
+    </section>
+    <section id="how-it-works" className="workflow-section" aria-labelledby="flow-title">
+      <ul className="workflow-flow">{flowIcons.map((Icon, i) => <li key={i}><span className="workflow-orb"><Icon size={28} strokeWidth={1.4} aria-hidden="true" /></span><span>{t('refresh.flowLabels')[i]}</span></li>)}</ul>
+      <div className="workflow-copy"><h2 id="flow-title">{t('refresh.flowTitle')}</h2><p>{t('refresh.flowBody')}</p></div>
+      <div className="account-note"><Fingerprint size={30} strokeWidth={1.4} aria-hidden="true" /><div><h3>{t('homeDraft.connectsTitle')}</h3><p>{t('homeDraft.connectsLine1')} {t('homeDraft.connectsLine2')}</p></div></div>
+    </section>
+    <MeshBand className="home-vision"><h2>{t('homeDraft.whyTitle')}</h2><p>{t('homeDraft.whyCopy')}</p><Link className="quiet-text-link" href="/vision">{t('homeDraft.visionAction')}<span aria-hidden="true">→</span></Link></MeshBand>
+    <section className="home-explore"><div><h2>{t('refresh.journey')}</h2><p>{t('refresh.journeyBody')}</p></div><div className="explore-links">{(['roadmap','team','industries','brand'] as const).map(route => <Link href={`/${route}`} key={route}><span>{t(`refresh.${route}`)}</span><ArrowUpRight size={20} aria-hidden="true" /></Link>)}</div></section>
+    <section className="latest-section" aria-labelledby="latest-title"><div className="latest-heading"><h2 id="latest-title">{t('refresh.latest')}</h2><Link href="/blog" className="quiet-text-link">{t('refresh.viewBlog')}<span aria-hidden="true">→</span></Link></div><p className="article-language">{t('refresh.articleLanguage')}</p><div className="latest-grid">{posts.map((post, i) => <article key={post.slug}><Link href={`/blog/${post.slug}`} className="article-art" tabIndex={-1} aria-hidden="true">{i === 2 ? <HeartPulse size={64} strokeWidth={1} /> : i === 1 ? <Files size={64} strokeWidth={1} /> : <FileSignature size={64} strokeWidth={1} />}</Link><time dateTime={new Date(post.date).toISOString().slice(0,10)}>{new Intl.DateTimeFormat(language, {dateStyle:'medium',timeZone:'Africa/Lagos'}).format(new Date(post.date))}</time><h3><Link href={`/blog/${post.slug}`}>{(titles[post.slug as keyof typeof titles] ?? post.title)}</Link></h3><Link href={`/blog/${post.slug}`} className="quiet-text-link" aria-label={`${t('refresh.readBlog')}: ${(titles[post.slug as keyof typeof titles] ?? post.title)}`}>{t('refresh.readBlog')}<span aria-hidden="true">→</span></Link></article>)}</div></section>
+    <InquiryContact />
+  </SiteShell>;
 }

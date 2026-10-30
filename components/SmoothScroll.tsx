@@ -6,7 +6,7 @@ import { ReactNode } from 'react';
 
 export default function SmoothScroll({ children }: { children: ReactNode }) {
   const pathname = usePathname();
-  if (pathname === '/') return <>{children}</>;
+  if (['/', '/roadmap', '/team', '/industries', '/vision', '/brand'].includes(pathname)) return <>{children}</>;
   return (
     <ReactLenis
       root

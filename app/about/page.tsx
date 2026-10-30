@@ -54,6 +54,7 @@ export default function AboutPage() {
     <div className="relative min-h-screen bg-obsidian text-mercury selection:bg-brand selection:text-obsidian overflow-x-hidden">
       <div className="noise-overlay" />
       <PremiumNavbar />
+      <div className="container mx-auto px-6 pt-28"><Link href="/team" className="brand-link brand-link-secondary brand-link-compact">{t("refresh.teamLink")}</Link></div>
 
       <main className="relative pt-32 pb-24">
         {/* Background glow effects */}
