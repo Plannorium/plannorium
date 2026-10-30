@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  images: {
+    remotePatterns: [{ protocol: "https", hostname: "images.unsplash.com", pathname: "/photo-*" }],
+  },
   /*
     Curenium's mark changed (Oct 2026) and now lives under new file names, so
     no browser or CDN cache can keep serving the old cross. Anything still
