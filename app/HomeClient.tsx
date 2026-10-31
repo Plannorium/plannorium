@@ -19,16 +19,67 @@ export default function Home({ posts }: { posts: LatestPost[] }) {
   const showcase = products.map((product, index) => ({ product, index, meta: homeProductLinks[index] })).filter(({ meta }) => meta.key !== 'id');
   return <SiteShell>
     <section className="quiet-hero" aria-labelledby="home-title">
-      <a className="quiet-launch" href={homeProductLinks[0].href}>{t('hero.launch')}<span aria-hidden="true">↗</span></a>
+      <a className="quiet-launch" href={homeProductLinks[0].href}>
+        <span className="launch-dot" aria-hidden="true" />
+        {t('hero.launch')}
+        <span aria-hidden="true">↗</span>
+      </a>
       <h1 id="home-title">{t('homeDraft.hero')}</h1>
       <p className="quiet-support">{t('homeDraft.support')}</p>
-      <div className="quiet-actions"><BrandLink href="#products" compact>{t('homeDraft.productsAction')}</BrandLink><a className="quiet-text-link" href={homeProductLinks[0].href}>{t('hero.launchCta')}<span aria-hidden="true">↗</span></a></div>
-      <ul className="quiet-family family-names" aria-label={t('homeDraft.family')}>{products.map((p, i) => <li key={homeProductLinks[i].key}><a href={homeProductLinks[i].key === 'id' ? '/ecosystem#id' : `#product-${homeProductLinks[i].key}`}>{p.name}</a></li>)}</ul>
+      <div className="quiet-actions">
+        <BrandLink href="#products" compact>{t('homeDraft.productsAction')}</BrandLink>
+        <a className="quiet-text-link" href={homeProductLinks[0].href}>
+          {t('hero.launchCta')}
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <div className="hero-product-showcase" aria-label={t('homeDraft.family')}>
+        <div className="hero-product-deck">
+          {products.map((p, i) => {
+            const meta = homeProductLinks[i];
+            const isId = meta.key === 'id';
+            const tag = (t(`homeDraft.productTags.${meta.key}`) as string) || p.name;
+            const targetHref = isId ? '/ecosystem#id' : `#product-${meta.key}`;
+            return (
+              <a
+                key={meta.key}
+                href={targetHref}
+                className={`product-deck-card product-deck-${meta.key}`}
+              >
+                <div className="deck-card-mark">
+                  <HomeProductMark index={i} />
+                </div>
+                <div className="deck-card-content">
+                  <span className="deck-card-name">{p.name}</span>
+                  <span className="deck-card-tag">{tag}</span>
+                </div>
+                <ArrowUpRight size={13} className="deck-card-arrow" aria-hidden="true" />
+              </a>
+            );
+          })}
+        </div>
+      </div>
     </section>
     <section id="products" className="quiet-products" aria-labelledby="products-title">
-      <div className="quiet-section-heading"><h2 id="products-title">{t('homeDraft.productsTitle')}</h2><p>{t('homeDraft.productsIntro')}</p></div>
+      <div className="quiet-section-heading">
+        <span className="section-eyebrow">PORTFOLIO</span>
+        <h2 id="products-title">{t('homeDraft.productsTitle')}</h2>
+        <p>{t('homeDraft.productsIntro')}</p>
+      </div>
       <div className="product-catalog">{showcase.map(({ product: p, index: i }) => <article key={homeProductLinks[i].key} id={`product-${homeProductLinks[i].key}`} className="catalog-item">
-        <HomeProductMark index={i} /><div><p className="quiet-status">{t(`homeDraft.statuses.${homeProductLinks[i].status}`)}</p><h3>{p.name}</h3><p className="quiet-description">{p.desc}</p><a className="quiet-text-link" href={homeProductLinks[i].href} aria-label={`${t('homeDraft.learnMore')} · ${p.name}`}>{t('homeDraft.learnMore')}<ArrowUpRight size={16} aria-hidden="true" /></a></div>
+        <div className="catalog-item-header">
+          <HomeProductMark index={i} />
+          <div className="catalog-item-status-pill">
+            <span className="status-indicator-dot" aria-hidden="true" />
+            <span className="quiet-status">{t(`homeDraft.statuses.${homeProductLinks[i].status}`)}</span>
+          </div>
+        </div>
+        <div className="catalog-item-body">
+          <h3>{p.name}</h3>
+          <p className="quiet-description">{p.desc}</p>
+          <a className="quiet-text-link" href={homeProductLinks[i].href} aria-label={`${t('homeDraft.learnMore')} · ${p.name}`}>{t('homeDraft.learnMore')}<ArrowUpRight size={16} aria-hidden="true" /></a>
+        </div>
       </article>)}</div>
     </section>
     <section id="how-it-works" className="workflow-section" aria-labelledby="flow-title">

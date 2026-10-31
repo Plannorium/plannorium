@@ -98,13 +98,20 @@ export const translations = {
       "teamLink": "Meet the team"
 },
     homeDraft: {
-      hero: "We make software that makes complex work simple.",
-      support: "Connected tools for healthcare, agreements, identity, team knowledge and commerce.",
+      hero: "We build startups and teams for industries that engage in complex work.",
+      support: "Purpose-built ventures engineered to solve high-stakes operational challenges where standard tools fall short.",
       productsAction: "See our products",
       productsTitle: "A family of focused tools.",
       productsIntro: "Each built for a different kind of work. Designed to connect.",
       learnMore: "Learn more",
       statuses: { november: "Launching November 2026", q4: "Q4 2026", development: "In development" },
+      productTags: {
+        curenium: "Clinical Systems",
+        sign: "Agreements & Consent",
+        id: "Unified Identity",
+        aenex: "Team Knowledge",
+        fabrin: "Commerce Infrastructure"
+      },
       connectsTitle: "One account. Across the family.",
       connectsLine1: "Plannorium Identity is the shared account across our products.",
       connectsLine2: "One place to manage your sign-in and access as the family grows.",
@@ -279,6 +286,7 @@ export const translations = {
       sections: {
         products: "Products",
         company: "Company",
+        explore: "Explore",
         legal: "Legal"
       },
       companyLinks: {
@@ -1178,13 +1186,20 @@ export const translations = {
       "teamLink": "تعرّف على الفريق"
 },
     homeDraft: {
-      hero: "نصنع برمجيات تجعل العمل المعقّد بسيطاً.",
-      support: "أدوات مترابطة للرعاية الصحية والاتفاقيات والهوية ومعرفة الفريق والتجارة.",
+      hero: "نبني شركات ناشئة وفرق عمل للصناعات التي تواجه أعمالاً معقدة.",
+      support: "مشاريع متخصصة مصممة لحل التحديات التشغيلية الدقيقة حيث تقصر الأدوات التقليدية.",
       productsAction: "اكتشف منتجاتنا",
       productsTitle: "عائلة من الأدوات المتخصصة.",
       productsIntro: "لكل نوع من العمل أداته. وجميعها مصممة لتترابط.",
       learnMore: "اعرف المزيد",
       statuses: { november: "الإطلاق في نوفمبر 2026", q4: "الربع الرابع من 2026", development: "قيد التطوير" },
+      productTags: {
+        curenium: "أنظمة سريرية",
+        sign: "الاتفاقيات والموافقات",
+        id: "الهوية الموحدة",
+        aenex: "معرفة الفريق",
+        fabrin: "بنية التجارة"
+      },
       connectsTitle: "حساب واحد. لكل العائلة.",
       connectsLine1: "بلانوريوم آيدنتيتي هو الحساب المشترك عبر منتجاتنا.",
       connectsLine2: "مكان واحد لإدارة تسجيل الدخول والوصول مع نمو عائلة المنتجات.",
@@ -1358,6 +1373,7 @@ export const translations = {
       sections: {
         products: "منتجاتنا",
         company: "الشركة",
+        explore: "استكشف",
         legal: "قانوني"
       },
       companyLinks: {
