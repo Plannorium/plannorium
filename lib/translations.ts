@@ -85,8 +85,11 @@ export const translations = {
             }
       ],
       "name": "Your name",
+      "firstName": "First name",
+      "lastName": "Last name",
       "email": "Your email",
-      "organization": "Organization (optional)",
+      "organization": "Organization",
+      "organizationOptional": "Organization (optional)",
       "message": "How can we help?",
       "prepare": "Prepare email",
       "openEmail": "Open email draft",
@@ -98,13 +101,20 @@ export const translations = {
       "teamLink": "Meet the team"
 },
     homeDraft: {
-      hero: "We make software that makes complex work simple.",
-      support: "Connected tools for healthcare, agreements, identity, team knowledge and commerce.",
+      hero: "We build Products for industries that engage in complex & Boring work",
+      support: "Specialized tools built for the critical, unglamorous workflows where standard software breaks down.",
       productsAction: "See our products",
       productsTitle: "A family of focused tools.",
       productsIntro: "Each built for a different kind of work. Designed to connect.",
       learnMore: "Learn more",
       statuses: { november: "Launching November 2026", q4: "Q4 2026", development: "In development" },
+      productTags: {
+        curenium: "Clinical Systems",
+        sign: "Agreements & Consent",
+        id: "Unified Identity",
+        aenex: "Team Knowledge",
+        fabrin: "Commerce Infrastructure"
+      },
       connectsTitle: "One account. Across the family.",
       connectsLine1: "Plannorium Identity is the shared account across our products.",
       connectsLine2: "One place to manage your sign-in and access as the family grows.",
@@ -279,6 +289,7 @@ export const translations = {
       sections: {
         products: "Products",
         company: "Company",
+        explore: "Explore",
         legal: "Legal"
       },
       companyLinks: {
@@ -1165,8 +1176,11 @@ export const translations = {
             }
       ],
       "name": "اسمك",
+      "firstName": "الاسم الأول",
+      "lastName": "اسم العائلة",
       "email": "بريدك الإلكتروني",
-      "organization": "المؤسسة (اختياري)",
+      "organization": "المؤسسة",
+      "organizationOptional": "المؤسسة (اختياري)",
       "message": "كيف يمكننا مساعدتك؟",
       "prepare": "تجهيز البريد",
       "openEmail": "فتح مسودة البريد",
@@ -1178,13 +1192,20 @@ export const translations = {
       "teamLink": "تعرّف على الفريق"
 },
     homeDraft: {
-      hero: "نصنع برمجيات تجعل العمل المعقّد بسيطاً.",
-      support: "أدوات مترابطة للرعاية الصحية والاتفاقيات والهوية ومعرفة الفريق والتجارة.",
+      hero: "نبني منتجات للصناعات التي تواجه أعمالاً معقدة ومملة.",
+      support: "أدوات متخصصة مصممة لسير العمل الدقيق والروتيني حيث تقصر البرمجيات التقليدية.",
       productsAction: "اكتشف منتجاتنا",
       productsTitle: "عائلة من الأدوات المتخصصة.",
       productsIntro: "لكل نوع من العمل أداته. وجميعها مصممة لتترابط.",
       learnMore: "اعرف المزيد",
       statuses: { november: "الإطلاق في نوفمبر 2026", q4: "الربع الرابع من 2026", development: "قيد التطوير" },
+      productTags: {
+        curenium: "أنظمة سريرية",
+        sign: "الاتفاقيات والموافقات",
+        id: "الهوية الموحدة",
+        aenex: "معرفة الفريق",
+        fabrin: "بنية التجارة"
+      },
       connectsTitle: "حساب واحد. لكل العائلة.",
       connectsLine1: "بلانوريوم آيدنتيتي هو الحساب المشترك عبر منتجاتنا.",
       connectsLine2: "مكان واحد لإدارة تسجيل الدخول والوصول مع نمو عائلة المنتجات.",
@@ -1358,6 +1379,7 @@ export const translations = {
       sections: {
         products: "منتجاتنا",
         company: "الشركة",
+        explore: "استكشف",
         legal: "قانوني"
       },
       companyLinks: {

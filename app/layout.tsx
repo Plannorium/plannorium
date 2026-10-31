@@ -13,6 +13,7 @@ import '@fontsource/ibm-plex-sans-arabic/600.css';
 import '@fontsource/ibm-plex-sans-arabic/700.css';
 import './globals.css';
 import { LanguageProvider } from '@/contexts/LanguageContext';
+import { ThemeProvider } from '@/contexts/ThemeContext';
 import { PHProvider, PostHogPageview } from './providers';
 import SmoothScroll from '@/components/SmoothScroll';
 
@@ -77,7 +78,7 @@ export default function RootLayout({
         />
         <script
           dangerouslySetInnerHTML={{
-            __html: `document.documentElement.classList.add('dark');`,
+            __html: `(function(){try{var t=localStorage.getItem('plannorium-theme');if(t==='light'){document.documentElement.classList.remove('dark');document.documentElement.classList.add('light');document.documentElement.setAttribute('data-theme','light');}else{document.documentElement.classList.add('dark');document.documentElement.setAttribute('data-theme','dark');}}catch(e){document.documentElement.classList.add('dark');}})();`,
           }}
         />
         <Script strategy="afterInteractive" src={`https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID`} />
@@ -96,9 +97,11 @@ export default function RootLayout({
             <PostHogPageview />
           </Suspense>
           <LanguageProvider>
-            <SmoothScroll>
-              {children}
-            </SmoothScroll>
+            <ThemeProvider>
+              <SmoothScroll>
+                {children}
+              </SmoothScroll>
+            </ThemeProvider>
           </LanguageProvider>
         </PHProvider>
         <Script src="https://cdn.botpress.cloud/webchat/v3.5/inject.js" defer />

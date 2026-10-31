@@ -1,12 +1,17 @@
 'use client';
-import { useState, type ReactNode } from 'react';
+import { type ReactNode } from 'react';
+import { useTheme } from '@/contexts/ThemeContext';
 import PremiumNavbar from './PremiumNavbar';
 import PremiumFooter from './PremiumFooter';
 import '@/app/home.css';
+
 export default function SiteShell({ children }: { children: ReactNode }) {
-  const [light, setLight] = useState(false);
-  return <div className="quiet-home" data-theme={light ? 'light' : 'dark'}>
-    <PremiumNavbar quiet light={light} toggleTheme={() => setLight(!light)} />
-    <main id="main">{children}</main><PremiumFooter quiet />
-  </div>;
+  const { isLight, toggleTheme } = useTheme();
+  return (
+    <div className="quiet-home" data-theme={isLight ? 'light' : 'dark'}>
+      <PremiumNavbar quiet light={isLight} toggleTheme={toggleTheme} />
+      <main id="main">{children}</main>
+      <PremiumFooter quiet />
+    </div>
+  );
 }
