@@ -1,12 +1,11 @@
 "use client";
 
-import React, { useState } from "react";
+import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import {
   ArrowUpRight,
   Check,
-  Copy,
   Layers,
   MousePointer,
   ShieldCheck,
@@ -32,7 +31,6 @@ interface BrandPrinciple {
 export default function BrandClient() {
   const { t, language } = useLanguage();
   const isRtl = language === "ar";
-  const [copiedColor, setCopiedColor] = useState<string | null>(null);
 
   const brandPrinciples =
     (t("refresh.brandPrinciples") as BrandPrinciple[]) || [];
@@ -42,62 +40,6 @@ export default function BrandClient() {
       desc: string;
       tag: string;
     }>) || [];
-
-  const copyToClipboard = (text: string) => {
-    navigator.clipboard?.writeText(text);
-    setCopiedColor(text);
-    setTimeout(() => setCopiedColor(null), 2000);
-  };
-
-  const palette = [
-    {
-      name: isRtl ? "أوبسيديان (السبج)" : "Obsidian",
-      hex: "#0B0B0C",
-      role: isRtl ? "القماش الداكن الأساسي" : "Canvas & Dark Surface",
-      desc: isRtl
-        ? "عمق بصري هادئ يمنح النصوص والبيانات راحة فائقة في القراءة."
-        : "Deep, quiet ground providing stable optical contrast without harsh pure black.",
-      lightBorder: false,
-    },
-    {
-      name: isRtl ? "حجر الكلس (الرمادي الدافئ)" : "Limestone",
-      hex: "#E9E5DC",
-      role: isRtl ? "حبر النصوص الرئيسي" : "Primary Typography Ink",
-      desc: isRtl
-        ? "دفء طبيعي بدون وهج أبيض حاد، يمنح العين راحة أثناء ساعات العمل الطويلة."
-        : "Warm neutral ink for headlines and important content, avoiding glare.",
-      lightBorder: true,
-    },
-    {
-      name: isRtl ? "الأخضر الزمردي" : "Emerald",
-      hex: "#10B981",
-      role: isRtl ? "نقطة التركيز والإجراء" : "Single Focal Action",
-      desc: isRtl
-        ? "اللون المميز الوحيد للعلامة؛ يوجّه الانتباه بدقة نحو الإجراء المفيد التالي."
-        : "The signature brand accent. Draws attention only to the next useful step.",
-      lightBorder: false,
-    },
-    {
-      name: isRtl ? "حبر التركيز الداعم" : "Accent Ink",
-      hex: "#047857",
-      hexDark: "#34D399",
-      role: isRtl ? "النصوص الصغيرة والمؤشرات" : "High-Contrast Accent",
-      desc: isRtl
-        ? "أخضر داكن متوافق مع معايير إمكانية الوصول على الأسطح الفاتحة والداكنة."
-        : "High-contrast emerald ink for accessible small text, indicators, and metadata.",
-      lightBorder: false,
-    },
-    {
-      name: isRtl ? "خط الفاصل الدقيق" : "Quiet Divider",
-      hex: "#E7E5DF",
-      hexDark: "#ffffff16",
-      role: isRtl ? "فصل السياق بهدوء" : "Hairline Separation",
-      desc: isRtl
-        ? "فواصل رقيقة تمنح المحتوى هيكله الواضح دون إضافة أي ضجيج بصري."
-        : "Hairline borders and rules separating context without competing with content.",
-      lightBorder: true,
-    },
-  ];
 
   return (
     <SiteShell>
@@ -121,10 +63,7 @@ export default function BrandClient() {
             <a href="#mark" className="brand-nav-pill">
               {isRtl ? "العلامة والرمز" : "The Mark"}
             </a>
-            <a href="#palette" className="brand-nav-pill">
-              {isRtl ? "لوحة الألوان" : "Palette"}
-            </a>
-            <a href="#action-shape" className="brand-nav-pill">
+<a href="#action-shape" className="brand-nav-pill">
               {isRtl ? "شكل الزر والإجراء" : "Action Shape"}
             </a>
             <a href="#ecosystem" className="brand-nav-pill">
@@ -227,66 +166,6 @@ export default function BrandClient() {
           </div>
         </section>
 
-        {/* Section 2: Colour & Surface Palette */}
-        <section
-          id="palette"
-          className="brand-section-band"
-          aria-labelledby="palette-heading"
-        >
-          <div className="brand-section-heading">
-            <span className="section-eyebrow">
-              {isRtl ? "لوحة الألوان والأسطح" : "COLOUR & SURFACE TOKENS"}
-            </span>
-            <h2 id="palette-heading">
-              {isRtl
-                ? "أسطح محايدة دافئة مع نقطة تركيز زمردية واحدة."
-                : "Warm neutrals with one deliberate focal point."}
-            </h2>
-            <p>
-              {isRtl
-                ? "تتجنب لغتنا البصرية التدرجات اللونية العشوائية والهالات المتوهجة في كل بطاقة. نعتمد على أسطح مستقرة وهادئة تخدم القراءة والتركيز."
-                : "A restrained palette composed of obsidian, limestone, and emerald. Gradients belong in broad landing-page atmosphere; dense tools use calm, stable surfaces."}
-            </p>
-          </div>
-
-          <div className="brand-palette-grid">
-            {palette.map((swatch, idx) => (
-              <div key={idx} className="brand-swatch-card">
-                <div
-                  className="brand-swatch-sample"
-                  style={{
-                    backgroundColor: swatch.hex,
-                    border: swatch.lightBorder
-                      ? "1px solid var(--line)"
-                      : "none",
-                  }}
-                >
-                  <span className="swatch-sample-code">{swatch.hex}</span>
-                </div>
-                <div className="brand-swatch-info">
-                  <div className="swatch-header">
-                    <h3>{swatch.name}</h3>
-                    <button
-                      type="button"
-                      className="swatch-copy-btn"
-                      onClick={() => copyToClipboard(swatch.hex)}
-                      title={`Copy ${swatch.hex}`}
-                      aria-label={`Copy ${swatch.hex}`}
-                    >
-                      {copiedColor === swatch.hex ? (
-                        <Check size={14} />
-                      ) : (
-                        <Copy size={14} />
-                      )}
-                    </button>
-                  </div>
-                  <span className="swatch-role">{swatch.role}</span>
-                  <p className="swatch-desc">{swatch.desc}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
 
         {/* Section 3: The Signature Action Shape */}
         <section
