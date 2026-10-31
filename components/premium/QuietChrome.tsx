@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { Menu, X, Sun, Moon } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import PlannoriumWordmark from '@/components/brand/PlannoriumWordmark';
+import BrandLink from '@/components/brand/BrandLink';
 
 export function QuietNavbar({ light, toggleTheme }: { light: boolean; toggleTheme: () => void }) {
   const { t, language, setLanguage } = useLanguage();
@@ -27,12 +28,22 @@ export function QuietNavbar({ light, toggleTheme }: { light: boolean; toggleThem
       <Link href="/" className="quiet-wordmark"><PlannoriumWordmark /></Link>
       <div className="quiet-desktop-links">{links.map(l => <Link key={l.href} href={l.href}>{l.label}</Link>)}<details className="company-dropdown"><summary>{t('refresh.company')}</summary><div>{companyLinks.map(l => <Link key={l.href} href={l.href}>{l.label}</Link>)}</div></details></div>
       <div className="quiet-controls">
+        <BrandLink href="/#contact" compact className="quiet-header-cta">
+          {language === 'ar' ? 'تواصل معنا' : 'Contact us'}
+        </BrandLink>
         <button onClick={toggleTheme} aria-label={t(light ? 'homeDraft.dark' : 'homeDraft.light')}>{light ? <Moon size={18} /> : <Sun size={18} />}</button>
         <button lang={language === 'en' ? 'ar' : 'en'} onClick={() => setLanguage(language === 'en' ? 'ar' : 'en')}>{t('homeDraft.language')}</button>
         <button className="quiet-menu-button" onClick={() => setOpen(!open)} aria-expanded={open} aria-controls="quiet-menu" aria-label={t(open ? 'homeDraft.closeMenu' : 'homeDraft.openMenu')}>{open ? <X size={22} /> : <Menu size={22} />}</button>
       </div>
     </nav>
-    {open && <nav id="quiet-menu" className="quiet-menu" aria-label={t('homeDraft.navigation')} onKeyDown={e => { if (e.key === 'Escape') { setOpen(false); e.currentTarget.querySelector('details')?.removeAttribute('open'); } }}>{[...links,...companyLinks].map(l => <Link onClick={() => setOpen(false)} key={l.href} href={l.href}>{l.label}</Link>)}</nav>}
+    {open && <nav id="quiet-menu" className="quiet-menu" aria-label={t('homeDraft.navigation')} onKeyDown={e => { if (e.key === 'Escape') { setOpen(false); e.currentTarget.querySelector('details')?.removeAttribute('open'); } }}>
+      {[...links,...companyLinks].map(l => <Link onClick={() => setOpen(false)} key={l.href} href={l.href}>{l.label}</Link>)}
+      <div style={{ marginTop: '16px', paddingTop: '16px', borderTop: '1px solid var(--line)' }}>
+        <BrandLink href="/#contact" compact onClick={() => setOpen(false)}>
+          {language === 'ar' ? 'تواصل معنا' : 'Contact us'}
+        </BrandLink>
+      </div>
+    </nav>}
   </header>;
 }
 

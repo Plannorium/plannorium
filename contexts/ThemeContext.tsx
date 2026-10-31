@@ -1,8 +1,14 @@
-'use client';
+"use client";
 
-import React, { createContext, useContext, useSyncExternalStore, useEffect, ReactNode } from 'react';
+import React, {
+  createContext,
+  useContext,
+  useSyncExternalStore,
+  useEffect,
+  ReactNode,
+} from "react";
 
-type Theme = 'dark' | 'light';
+type Theme = "dark" | "light";
 
 interface ThemeContextType {
   theme: Theme;
@@ -15,30 +21,30 @@ const ThemeContext = createContext<ThemeContextType | undefined>(undefined);
 
 export const useTheme = () => {
   const context = useContext(ThemeContext);
-  if (!context) throw new Error('useTheme must be used within a ThemeProvider');
+  if (!context) throw new Error("useTheme must be used within a ThemeProvider");
   return context;
 };
 
-const storageKey = 'plannorium-theme';
-const themeEvent = 'plannorium-theme-change';
+const storageKey = "plannorium-theme";
+const themeEvent = "plannorium-theme-change";
 
 function getThemeSnapshot(): Theme {
-  if (typeof window === 'undefined') return 'dark';
+  if (typeof window === "undefined") return "dark";
   try {
     const saved = localStorage.getItem(storageKey);
-    if (saved === 'light' || saved === 'dark') return saved;
+    if (saved === "light" || saved === "dark") return saved;
   } catch {
     // ignore
   }
-  return 'dark';
+  return "dark";
 }
 
 function subscribe(onChange: () => void) {
-  if (typeof window === 'undefined') return () => {};
-  window.addEventListener('storage', onChange);
+  if (typeof window === "undefined") return () => {};
+  window.addEventListener("storage", onChange);
   window.addEventListener(themeEvent, onChange);
   return () => {
-    window.removeEventListener('storage', onChange);
+    window.removeEventListener("storage", onChange);
     window.removeEventListener(themeEvent, onChange);
   };
 }
@@ -49,29 +55,33 @@ function setTheme(theme: Theme) {
   } catch {
     // ignore
   }
-  if (typeof window !== 'undefined') {
+  if (typeof window !== "undefined") {
     window.dispatchEvent(new Event(themeEvent));
   }
 }
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
-  const theme = useSyncExternalStore(subscribe, getThemeSnapshot, () => 'dark' as Theme);
-  const isLight = theme === 'light';
+  const theme = useSyncExternalStore(
+    subscribe,
+    getThemeSnapshot,
+    () => "dark" as Theme,
+  );
+  const isLight = theme === "light";
 
   useEffect(() => {
     const root = document.documentElement;
-    root.setAttribute('data-theme', theme);
+    root.setAttribute("data-theme", theme);
     if (isLight) {
-      root.classList.remove('dark');
-      root.classList.add('light');
+      root.classList.remove("dark");
+      root.classList.add("light");
     } else {
-      root.classList.remove('light');
-      root.classList.add('dark');
+      root.classList.remove("light");
+      root.classList.add("dark");
     }
   }, [theme, isLight]);
 
   const toggleTheme = () => {
-    setTheme(isLight ? 'dark' : 'light');
+    setTheme(isLight ? "dark" : "light");
   };
 
   return (
