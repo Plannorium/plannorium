@@ -2,7 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
-import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import SiteShell from "@/components/premium/SiteShell";
 import BrandLink from "@/components/brand/BrandLink";
@@ -39,22 +39,14 @@ export default function AboutPage() {
       <div className="about-shell" dir={isRtl ? "rtl" : "ltr"}>
         {/* Hero Band */}
         <header className="about-hero-band">
-          <div className="about-back-nav">
-            <Link href="/" className="quiet-text-link">
-              <ArrowLeft
-                size={15}
-                className={`transition-transform ${isRtl ? "rotate-180" : ""}`}
-                aria-hidden="true"
-              />
-              <span>{t("about.backToHome") || (isRtl ? "العودة للرئيسية" : "Return Home")}</span>
-            </Link>
-          </div>
+          <Link href="/" className="quiet-text-link">
+            {t("refresh.back") || (isRtl ? "العودة للرئيسية" : "Back to home")}
+            <span aria-hidden="true">↗</span>
+          </Link>
 
-          <div>
-            <span className="section-eyebrow">
-              {isRtl ? "عن بلانوريوم" : "ABOUT PLANNORIUM"}
-            </span>
-          </div>
+          <p className="company-eyebrow">
+            {isRtl ? "عن بلانوريوم" : "ABOUT PLANNORIUM"}
+          </p>
 
           <h1>
             {t("about.hero.title")}{" "}
