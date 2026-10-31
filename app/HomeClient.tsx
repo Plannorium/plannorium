@@ -23,17 +23,6 @@ export default function Home({ posts }: { posts: LatestPost[] }) {
       <section className="hero-split-section" aria-labelledby="home-title">
         {/* Left Column: Positioning & Mission */}
         <div className="hero-split-copy">
-          <a
-            className="quiet-launch"
-            href={homeProductLinks[0].href}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span className="launch-dot" aria-hidden="true" />
-            {t('hero.launch')}
-            <span aria-hidden="true">↗</span>
-          </a>
-
           <h1 id="home-title">{t('homeDraft.hero')}</h1>
           <p className="quiet-support">{t('homeDraft.support')}</p>
 
