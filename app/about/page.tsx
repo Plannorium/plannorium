@@ -39,10 +39,12 @@ export default function AboutPage() {
       <div className="about-shell" dir={isRtl ? "rtl" : "ltr"}>
         {/* Hero Band */}
         <header className="about-hero-band">
-          <Link href="/" className="quiet-text-link">
-            {t("refresh.back") || (isRtl ? "العودة للرئيسية" : "Back to home")}
-            <span aria-hidden="true">↗</span>
-          </Link>
+          <div className="about-back-nav">
+            <Link href="/" className="quiet-text-link">
+              {t("refresh.back") || (isRtl ? "العودة للرئيسية" : "Back to home")}
+              <span aria-hidden="true">↗</span>
+            </Link>
+          </div>
 
           <p className="company-eyebrow">
             {isRtl ? "عن بلانوريوم" : "ABOUT PLANNORIUM"}
