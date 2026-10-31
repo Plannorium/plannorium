@@ -39,18 +39,22 @@ export default function AboutPage() {
       <div className="about-shell" dir={isRtl ? "rtl" : "ltr"}>
         {/* Hero Band */}
         <header className="about-hero-band">
-          <Link href="/" className="quiet-text-link" style={{ marginBottom: "28px" }}>
-            <ArrowLeft
-              size={15}
-              className={`transition-transform ${isRtl ? "rotate-180" : ""}`}
-              aria-hidden="true"
-            />
-            {t("about.backToHome") || (isRtl ? "العودة للرئيسية" : "Return Home")}
-          </Link>
+          <div className="about-back-nav">
+            <Link href="/" className="quiet-text-link">
+              <ArrowLeft
+                size={15}
+                className={`transition-transform ${isRtl ? "rotate-180" : ""}`}
+                aria-hidden="true"
+              />
+              <span>{t("about.backToHome") || (isRtl ? "العودة للرئيسية" : "Return Home")}</span>
+            </Link>
+          </div>
 
-          <span className="section-eyebrow">
-            {isRtl ? "عن بلانوريوم" : "ABOUT PLANNORIUM"}
-          </span>
+          <div>
+            <span className="section-eyebrow">
+              {isRtl ? "عن بلانوريوم" : "ABOUT PLANNORIUM"}
+            </span>
+          </div>
 
           <h1>
             {t("about.hero.title")}{" "}
@@ -61,16 +65,16 @@ export default function AboutPage() {
             {t("about.hero.subtext")}
           </p>
 
-          <div style={{ marginTop: "32px", display: "flex", gap: "20px", alignItems: "center", flexWrap: "wrap" }}>
+          <div className="about-hero-actions">
             <BrandLink href="/vision" compact>
               {t("homeDraft.visionAction") || (isRtl ? "اقرأ رؤيتنا" : "Read our vision")}
             </BrandLink>
             <Link href="/team" className="quiet-text-link">
-              {t("refresh.teamLink") || (isRtl ? "تعرّف على الفريق" : "Meet the team")}
+              <span>{t("refresh.teamLink") || (isRtl ? "تعرّف على الفريق" : "Meet the team")}</span>
               <ArrowUpRight size={15} aria-hidden="true" />
             </Link>
             <Link href="/roadmap" className="quiet-text-link">
-              {t("refresh.roadmap") || (isRtl ? "خارطة الطريق" : "Roadmap")}
+              <span>{t("refresh.roadmap") || (isRtl ? "خارطة الطريق" : "Roadmap")}</span>
               <ArrowUpRight size={15} aria-hidden="true" />
             </Link>
           </div>

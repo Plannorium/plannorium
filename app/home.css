@@ -386,9 +386,13 @@ html[dir="rtl"] .blog-search-box input { padding:0 42px 0 16px; }
 
 /* About Quiet Page (Unslopped / Apple & Plannorium Restraint) */
 .about-shell { max-width:1200px; margin:auto; padding:54px 40px 120px; }
-.about-hero-band { position:relative; padding:40px 0 64px; }
-.about-hero-band h1 { font-size:clamp(38px, 5.2vw, 68px); line-height:1.06; letter-spacing:-0.045em; margin:20px 0 24px; color:var(--ink); text-wrap:balance; }
-.about-hero-subtext { font-size:20px; color:var(--muted); line-height:1.7; max-width:760px; text-wrap:pretty; }
+.about-hero-band { position:relative; padding:24px 0 64px; }
+.about-back-nav { margin-bottom:28px; }
+.about-back-nav .quiet-text-link { min-height:36px; color:var(--muted); transition:color 160ms ease; }
+.about-back-nav .quiet-text-link:hover { color:var(--ink); }
+.about-hero-band h1 { font-size:clamp(38px, 5.2vw, 68px); line-height:1.06; letter-spacing:-0.045em; margin:16px 0 24px; color:var(--ink); text-wrap:balance; }
+.about-hero-subtext { font-size:20px; color:var(--muted); line-height:1.7; max-width:760px; text-wrap:pretty; margin:0 0 32px; }
+.about-hero-actions { display:flex; align-items:center; gap:20px; flex-wrap:wrap; }
 
 .about-section-band { padding:80px 0; border-top:1px solid var(--line); }
 .about-section-heading { margin-bottom:48px; }
