@@ -33,33 +33,6 @@ export default function Home({ posts }: { posts: LatestPost[] }) {
           <span aria-hidden="true">↗</span>
         </a>
       </div>
-
-      <div className="hero-product-showcase" aria-label={t('homeDraft.family')}>
-        <div className="hero-product-deck">
-          {products.map((p, i) => {
-            const meta = homeProductLinks[i];
-            const isId = meta.key === 'id';
-            const tag = (t(`homeDraft.productTags.${meta.key}`) as string) || p.name;
-            const targetHref = isId ? '/ecosystem#id' : `#product-${meta.key}`;
-            return (
-              <a
-                key={meta.key}
-                href={targetHref}
-                className={`product-deck-card product-deck-${meta.key}`}
-              >
-                <div className="deck-card-mark">
-                  <HomeProductMark index={i} />
-                </div>
-                <div className="deck-card-content">
-                  <span className="deck-card-name">{p.name}</span>
-                  <span className="deck-card-tag">{tag}</span>
-                </div>
-                <ArrowUpRight size={13} className="deck-card-arrow" aria-hidden="true" />
-              </a>
-            );
-          })}
-        </div>
-      </div>
     </section>
     <section id="products" className="quiet-products" aria-labelledby="products-title">
       <div className="quiet-section-heading">

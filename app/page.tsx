@@ -3,8 +3,8 @@ import Home from "./HomeClient";
 import { pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   path: "/",
-  title: "We build startups and teams for industries that engage in complex work",
-  description: "Plannorium builds startups, teams, and connected software for industries that engage in complex, high-stakes work.",
+  title: "We build Products for industries that engage in complex & Boring work",
+  description: "Plannorium builds specialized tools for the critical, unglamorous workflows where standard software breaks down.",
 });
 export default function HomePage() {
   const posts = getAllPosts().slice(0, 3).map(({ slug, date, title, image }) => ({ slug, date, title, image }));

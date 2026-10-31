@@ -2,15 +2,10 @@
 
 import React from "react";
 import Link from "next/link";
-import { ArrowLeft, ArrowUpRight, CheckCircle2 } from "lucide-react";
+import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 import SiteShell from "@/components/premium/SiteShell";
-import HomeProductMark, { homeProductLinks } from "@/components/premium/HomeProductMark";
-
-interface Stat {
-  value: string;
-  label: string;
-}
+import BrandLink from "@/components/brand/BrandLink";
 
 interface Point {
   title: string;
@@ -34,7 +29,6 @@ export default function AboutPage() {
   const { t, language } = useLanguage();
   const isRtl = language === "ar";
 
-  const stats = (t("about.stats") as Stat[]) || [];
   const problemPoints = (t("about.problem.points") as Point[]) || [];
   const commitments = (t("about.commitments.items") as Commitment[]) || [];
   const threeActs = (t("about.threeActs.acts") as Act[]) || [];
@@ -43,171 +37,195 @@ export default function AboutPage() {
   return (
     <SiteShell>
       <div className="about-shell" dir={isRtl ? "rtl" : "ltr"}>
-        {/* Header Intro */}
-        <header className="about-intro">
-          <Link href="/" className="quiet-text-link" style={{ marginBottom: "24px" }}>
+        {/* Hero Band */}
+        <header className="about-hero-band">
+          <Link href="/" className="quiet-text-link" style={{ marginBottom: "28px" }}>
             <ArrowLeft
               size={15}
               className={`transition-transform ${isRtl ? "rotate-180" : ""}`}
+              aria-hidden="true"
             />
-            {t("about.backToHome") || (isRtl ? "العودة للرئيسية" : "Back to Home")}
+            {t("about.backToHome") || (isRtl ? "العودة للرئيسية" : "Return Home")}
           </Link>
 
           <span className="section-eyebrow">
             {isRtl ? "عن بلانوريوم" : "ABOUT PLANNORIUM"}
           </span>
 
-          <h1 style={{ fontSize: "clamp(38px, 5.2vw, 68px)", lineHeight: 1.08, letterSpacing: "-0.04em", margin: "16px 0 24px", color: "var(--ink)" }}>
+          <h1>
             {t("about.hero.title")}{" "}
             <span style={{ color: "#10B981" }}>{t("about.hero.titleAccent")}</span>
           </h1>
 
-          <p style={{ fontSize: "20px", color: "var(--muted)", lineHeight: 1.65, maxWidth: "780px" }}>
+          <p className="about-hero-subtext">
             {t("about.hero.subtext")}
           </p>
 
-          <div style={{ marginTop: "28px", display: "flex", gap: "16px", flexWrap: "wrap" }}>
+          <div style={{ marginTop: "32px", display: "flex", gap: "20px", alignItems: "center", flexWrap: "wrap" }}>
+            <BrandLink href="/vision" compact>
+              {t("homeDraft.visionAction") || (isRtl ? "اقرأ رؤيتنا" : "Read our vision")}
+            </BrandLink>
             <Link href="/team" className="quiet-text-link">
               {t("refresh.teamLink") || (isRtl ? "تعرّف على الفريق" : "Meet the team")}
               <ArrowUpRight size={15} aria-hidden="true" />
             </Link>
-            <Link href="/vision" className="quiet-text-link">
-              {t("homeDraft.visionAction") || (isRtl ? "اقرأ رؤيتنا" : "Read our vision")}
+            <Link href="/roadmap" className="quiet-text-link">
+              {t("refresh.roadmap") || (isRtl ? "خارطة الطريق" : "Roadmap")}
               <ArrowUpRight size={15} aria-hidden="true" />
             </Link>
           </div>
         </header>
 
-        {/* Guiding Metrics */}
-        {stats.length > 0 && (
-          <div className="about-metrics">
-            {stats.map((stat, i) => (
-              <div key={i} className="about-metric-tile">
-                <div className="about-metric-value">{stat.value}</div>
-                <div className="about-metric-label">{stat.label}</div>
-              </div>
-            ))}
-          </div>
-        )}
-
-        {/* 01 — The Problem */}
-        <section className="about-section-band" aria-labelledby="problem-heading">
+        {/* Section: The Observation */}
+        <section className="about-section-band" aria-labelledby="observation-heading">
           <div className="about-section-heading">
-            <span className="section-eyebrow">01 · THE PROBLEM</span>
-            <h2 id="problem-heading">{t("about.problem.title")}</h2>
-            <p>{t("about.problem.desc1")}</p>
+            <span className="section-eyebrow">
+              {isRtl ? "الملاحظة" : "THE OBSERVATION"}
+            </span>
+            <h2 id="observation-heading">
+              {t("about.problem.headline") || t("about.problem.title")}
+            </h2>
           </div>
 
-          <div className="about-card-grid">
-            {problemPoints.map((point, i) => (
-              <article key={i} className="about-card">
-                <div>
-                  <span className="act-num">0{i + 1}</span>
-                  <h3>{point.title}</h3>
+          <div className="about-split-editorial">
+            <div className="about-editorial-lead">
+              <p>{t("about.problem.desc1")}</p>
+              <p>{t("about.problem.desc2")}</p>
+            </div>
+
+            <div className="about-observation-list">
+              {problemPoints.map((point, i) => (
+                <div key={i} className="about-observation-item">
+                  <h4>{point.title}</h4>
+                  <p>{point.desc}</p>
                 </div>
-                <p>{point.desc}</p>
-              </article>
-            ))}
+              ))}
+            </div>
           </div>
         </section>
 
-        {/* 02 — The Evolution (Three Acts) */}
-        <section className="about-section-band" aria-labelledby="evolution-heading">
+        {/* Section: Where It Begins (Healthcare & Curenium) */}
+        <section className="about-section-band" aria-labelledby="healthcare-heading">
           <div className="about-section-heading">
             <span className="section-eyebrow">
-              {t("about.threeActs.number") || "02"} · {t("about.threeActs.title") || "THE EVOLUTION"}
+              {isRtl ? "من أين نبدأ" : "WHERE IT BEGINS"}
             </span>
-            <h2 id="evolution-heading">
-              {isRtl ? "قصة التطور في ثلاثة فصول" : "The Story in Three Acts"}
+            <h2 id="healthcare-heading">
+              {t("about.healthcare.headline")}
             </h2>
+            <p>{t("about.healthcare.desc1")}</p>
+            <p style={{ marginTop: "12px" }}>{t("about.healthcare.desc2")}</p>
+          </div>
+
+          <div className="about-narrative-card">
+            <blockquote>
+              &ldquo;{t("about.curenium.callout") || (isRtl ? "الهدف ليس إجبار ممارسي الرعاية الصحية على تعلم نظام معقد آخر، بل جعل العمل نفسه يبدو أبسط وأوضح." : "The goal isn't to make healthcare workers learn another complicated system. The goal is to make the work itself feel simpler.")}&rdquo;
+            </blockquote>
+            <p>
+              {t("about.curenium.subtext")}
+            </p>
+            <div style={{ marginTop: "24px" }}>
+              <a href="https://curenium.com" target="_blank" rel="noopener noreferrer" className="quiet-text-link">
+                {isRtl ? "زيارة كورينيوم" : "Visit Curenium"}
+                <ArrowUpRight size={15} aria-hidden="true" />
+              </a>
+            </div>
+          </div>
+        </section>
+
+        {/* Section: Operating Principles (The Plannorium Way) */}
+        <section className="about-section-band" aria-labelledby="principles-heading">
+          <div className="about-section-heading">
+            <span className="section-eyebrow">
+              {isRtl ? "المبادئ التشغيلية" : "OPERATING PRINCIPLES"}
+            </span>
+            <h2 id="principles-heading">{t("about.commitments.title")}</h2>
             <p>
               {isRtl
-                ? "كيف نتنقل من التحديات السريرية والتشغيلية المحددة إلى منظومة مترابطة وموثوقة."
-                : "How we move from solving targeted high-stakes operational friction to establishing a cohesive, connected software family."}
+                ? "المعايير التي توجه كل سطر برمجي وكل قرار نتخذه في تصميم منتجاتنا."
+                : "The standards that guide every line of code, interaction, and product decision we make."}
             </p>
           </div>
 
-          <div className="about-card-grid">
-            {threeActs.map((act, i) => (
-              <article key={i} className="about-card">
-                <div>
-                  <div className="act-num">{act.act}</div>
-                  <h3>
-                    {act.titleLine1 || act.title}
-                    {act.titleLine2 && <div>{act.titleLine2}</div>}
-                  </h3>
-                </div>
-                <p>{act.desc}</p>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        {/* 03 — Operating Commitments */}
-        <section className="about-section-band" aria-labelledby="commitments-heading">
-          <div className="about-section-heading">
-            <span className="section-eyebrow">03 · PRINCIPLES</span>
-            <h2 id="commitments-heading">{t("about.commitments.title")}</h2>
-            <p>{t("about.commitments.desc")}</p>
-          </div>
-
-          <div className="about-card-grid-2">
+          <div className="about-principles-grid">
             {commitments.map((c, i) => (
-              <article key={i} className="about-card">
-                <div style={{ display: "flex", alignItems: "center", gap: "10px", marginBottom: "12px" }}>
-                  <CheckCircle2 size={18} style={{ color: "#10B981", flexShrink: 0 }} aria-hidden="true" />
-                  <h3 style={{ margin: 0 }}>{c.rule}</h3>
-                </div>
+              <article key={i} className="about-principle-item">
+                <span className="about-principle-num">0{i + 1}</span>
+                <h3>{c.rule}</h3>
                 <p>{c.desc}</p>
               </article>
             ))}
           </div>
         </section>
 
-        {/* Closing & Call to Action */}
-        <section className="about-section-band" style={{ textAlign: "center" }}>
-          <span className="section-eyebrow">{t("about.closing.tagline")}</span>
-          <h2 style={{ fontSize: "clamp(32px, 4vw, 54px)", letterSpacing: "-0.04em", margin: "16px auto", maxWidth: "800px" }}>
-            {t("about.closing.headline")}
-          </h2>
-          <p style={{ color: "var(--muted)", fontSize: "19px", maxWidth: "640px", margin: "0 auto 36px", lineHeight: 1.7 }}>
-            {t("about.closing.subtext")}
-          </p>
+        {/* Section: The Story in Three Acts */}
+        <section className="about-section-band" aria-labelledby="acts-heading">
+          <div className="about-section-heading">
+            <span className="section-eyebrow">
+              {t("about.threeActs.title") || (isRtl ? "القصة في ثلاثة فصول" : "THE STORY IN THREE ACTS")}
+            </span>
+            <h2 id="acts-heading">
+              {isRtl ? "قصة التطور في ثلاثة فصول" : "The Story in Three Acts"}
+            </h2>
+            <p>
+              {isRtl
+                ? "كيف نتنقل من التحديات التشغيلية المعقدة إلى منظومة برمجية مترابطة وهادئة."
+                : "How we move from solving targeted high-stakes operational friction to establishing a cohesive, connected software family."}
+            </p>
+          </div>
 
-          {closingPillars.length > 0 && (
-            <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "10px", marginBottom: "40px" }}>
-              {closingPillars.map((pillar, i) => (
-                <span
-                  key={i}
-                  style={{
-                    padding: "6px 16px",
-                    borderRadius: "9999px",
-                    background: "var(--panel)",
-                    border: "1px solid var(--line)",
-                    fontSize: "13px",
-                    fontWeight: 600,
-                    color: "var(--ink)",
-                  }}
-                >
-                  {pillar}
+          <div className="about-acts-grid">
+            {threeActs.map((act, i) => (
+              <article key={i} className="about-act-item">
+                <span className="about-act-eyebrow">
+                  {isRtl ? `الفصل 0${i + 1}` : `ACT 0${i + 1}`}
                 </span>
-              ))}
-            </div>
-          )}
+                <h3>
+                  {act.titleLine1 || act.title}
+                  {act.titleLine2 && <div>{act.titleLine2}</div>}
+                </h3>
+                <p>{act.desc}</p>
+              </article>
+            ))}
+          </div>
+        </section>
 
-          <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: "24px" }}>
-            <Link href="/ecosystem" className="quiet-text-link" style={{ fontSize: "16px" }}>
-              {t("about.closing.ctaEcosystem") || (isRtl ? "استكشف المنظومة" : "Explore the ecosystem")}
-              <ArrowUpRight size={16} aria-hidden="true" />
-            </Link>
-            <Link href="/roadmap" className="quiet-text-link" style={{ fontSize: "16px" }}>
-              {t("refresh.roadmap") || (isRtl ? "خارطة الطريق" : "Roadmap")}
-              <ArrowUpRight size={16} aria-hidden="true" />
-            </Link>
-            <Link href="/manifesto" className="quiet-text-link" style={{ fontSize: "16px" }}>
-              {t("about.closing.ctaManifesto") || (isRtl ? "البيان" : "Manifesto")}
-              <ArrowUpRight size={16} aria-hidden="true" />
-            </Link>
+        {/* Closing Ambient Band */}
+        <section className="about-section-band">
+          <div className="about-closing-band">
+            <span className="section-eyebrow">
+              {t("about.closing.tagline") || (isRtl ? "الطموح" : "THE AMBITION")}
+            </span>
+            <h2>
+              {t("about.closing.headline")}
+            </h2>
+            <p>
+              {t("about.closing.subtext")}
+            </p>
+
+            {closingPillars.length > 0 && (
+              <div className="about-triad-pills">
+                {closingPillars.map((pillar, i) => (
+                  <span key={i} className="about-triad-pill">
+                    {pillar}
+                  </span>
+                ))}
+              </div>
+            )}
+
+            <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", alignItems: "center", gap: "20px" }}>
+              <BrandLink href="/ecosystem" compact>
+                {t("about.closing.ctaEcosystem") || (isRtl ? "استكشف المنظومة" : "Explore Ecosystem")}
+              </BrandLink>
+              <Link href="/roadmap" className="quiet-text-link">
+                {t("refresh.roadmap") || (isRtl ? "خارطة الطريق" : "Roadmap")}
+                <ArrowUpRight size={15} aria-hidden="true" />
+              </Link>
+              <Link href="/manifesto" className="quiet-text-link">
+                {t("about.closing.ctaManifesto") || (isRtl ? "البيان" : "Manifesto")}
+                <ArrowUpRight size={15} aria-hidden="true" />
+              </Link>
+            </div>
           </div>
         </section>
       </div>

@@ -98,8 +98,8 @@ export const translations = {
       "teamLink": "Meet the team"
 },
     homeDraft: {
-      hero: "We build startups and teams for industries that engage in complex work.",
-      support: "Purpose-built ventures engineered to solve high-stakes operational challenges where standard tools fall short.",
+      hero: "We build Products for industries that engage in complex & Boring work",
+      support: "Specialized tools built for the critical, unglamorous workflows where standard software breaks down.",
       productsAction: "See our products",
       productsTitle: "A family of focused tools.",
       productsIntro: "Each built for a different kind of work. Designed to connect.",
@@ -1186,8 +1186,8 @@ export const translations = {
       "teamLink": "تعرّف على الفريق"
 },
     homeDraft: {
-      hero: "نبني شركات ناشئة وفرق عمل للصناعات التي تواجه أعمالاً معقدة.",
-      support: "مشاريع متخصصة مصممة لحل التحديات التشغيلية الدقيقة حيث تقصر الأدوات التقليدية.",
+      hero: "نبني منتجات للصناعات التي تواجه أعمالاً معقدة ومملة.",
+      support: "أدوات متخصصة مصممة لسير العمل الدقيق والروتيني حيث تقصر البرمجيات التقليدية.",
       productsAction: "اكتشف منتجاتنا",
       productsTitle: "عائلة من الأدوات المتخصصة.",
       productsIntro: "لكل نوع من العمل أداته. وجميعها مصممة لتترابط.",
