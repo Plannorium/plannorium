@@ -13,6 +13,7 @@ gsap.registerPlugin(ScrollTrigger);
 type TeamMember = {
   name: string;
   role: string;
+  image?: string;
   social?: {
     linkedin?: string;
     twitter?: string;
@@ -25,8 +26,8 @@ const leadershipImages = [
   "/team-gavin.png",
 ];
 
-const qaImages = ["/Ahmed-guettaf-upscaled.png", "/lesedi.jpg"];
-const supportImages = ["/bigyan-portrait.png"];
+const qaImages = ["/Ahmed-guettaf-upscaled.png", "/gavin-duffy.png"];
+const supportImages = ["/gavin-duffy.png"];
 
 export default function Team() {
   const { t } = useLanguage();
