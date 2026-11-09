@@ -223,16 +223,15 @@ export const translations = {
       headline: "The people making",
       tagline: "Team",
       leadershipHeading: "Leadership",
-      qaHeading: "Quality Assurance",
+      productHeading: "Product & Content",
+      qaHeading: "Quality & Support",
       supportHeading: "Support Engineering",
       crewHeading: "Quality & Support",
-      support: [
-        { name: "Bigyan Subedi", role: "Support Engineer" },
-      ],
       leadership: [
         { 
           name: "Mustapha Shuaibu", 
           role: "Chief Executive Officer",
+          image: "/team-mustapha.png",
           social: {
             linkedin: "https://www.linkedin.com/in/mustapha-shuaibu-91037a1b7/",
             // twitter: "https://x.com/_mussan_planner?s=21",
@@ -242,26 +241,45 @@ export const translations = {
         {
           name: "Gavin Hendriks",
           role: "Chief Operating Officer",
+          image: "/team-gavin.png",
           social: {
             linkedin: "https://www.linkedin.com/in/gavin-hendriks/"
           }
+        },
+      ],
+      product: [
+        {
+          name: "Martyna Kostrowicka",
+          role: "Product Manager",
+          image: "/martyna-kostrowicka.png",
+        },
+        {
+          name: "Wisdom Odeh",
+          role: "Content Manager",
+          image: "/wisdom-odeh.png",
         },
       ],
       qa: [
         {
           name: "Ahmed Guettaf",
           role: "QA Tester",
+          image: "/Ahmed-guettaf-upscaled.png",
           social: {
             linkedin: "https://www.linkedin.com/in/ahmed-guettaf-919135248/"
           }
         },
         {
-          name: "Lesedi Nthate",
-          role: "QA Tester",
-          social: {
-            linkedin: "https://www.linkedin.com/in/lesedi-n-5189ba16a/"
-          }
-        }
+          name: "Gavin Duffy",
+          role: "QA Tester & Support Engineer",
+          image: "/gavin-duffy.png",
+        },
+      ],
+      support: [
+        {
+          name: "Gavin Duffy",
+          role: "QA Tester & Support Engineer",
+          image: "/gavin-duffy.png",
+        },
       ],
       supporting:
         "Leadership and specialists shaping Plannorium's product vision, engineering, and quality.",
@@ -1313,16 +1331,15 @@ export const translations = {
       headline: "الفريق الذي يجعل",
       tagline: "الفريق",
       leadershipHeading: "القيادة",
-      qaHeading: "ضمان الجودة والاختبار",
+      productHeading: "المنتج والمحتوى",
+      qaHeading: "الجودة والدعم",
       supportHeading: "هندسة الدعم",
       crewHeading: "الجودة والدعم",
-      support: [
-        { name: "بيجيان سوبيدي", role: "مهندس دعم" },
-      ],
       leadership: [
         { 
           name: "مصطفى شعيبو", 
           role: "الرئيس التنفيذي",
+          image: "/team-mustapha.png",
           social: {
             linkedin: "https://www.linkedin.com/in/mustapha-shuaibu-91037a1b7/",
             // twitter: "https://x.com/_mussan_planner?s=21",
@@ -1332,26 +1349,45 @@ export const translations = {
         {
           name: "غافن هندريكس",
           role: "الرئيس التنفيذي للعمليات",
+          image: "/team-gavin.png",
           social: {
             linkedin: "https://www.linkedin.com/in/gavin-hendriks/"
           }
+        },
+      ],
+      product: [
+        {
+          name: "مارتينا كوستروفيكا",
+          role: "مديرة منتج",
+          image: "/martyna-kostrowicka.png",
+        },
+        {
+          name: "ويزدوم أوده",
+          role: "مدير محتوى",
+          image: "/wisdom-odeh.png",
         },
       ],
       qa: [
         {
           name: "أحمد قيطاف",
           role: "مختبر جودة البرمجيات",
+          image: "/Ahmed-guettaf-upscaled.png",
           social: {
             linkedin: "https://www.linkedin.com/in/ahmed-guettaf-919135248/"
           }
         },
         {
-          name: "ليسيدي نثاتي",
-          role: "مختبرة جودة البرمجيات",
-          social: {
-            linkedin: "https://www.linkedin.com/in/lesedi-n-5189ba16a/"
-          }
-        }
+          name: "غافن دافي",
+          role: "مختبر جودة ومهندس دعم",
+          image: "/gavin-duffy.png",
+        },
+      ],
+      support: [
+        {
+          name: "غافن دافي",
+          role: "مختبر جودة ومهندس دعم",
+          image: "/gavin-duffy.png",
+        },
       ],
       supporting:
         "القيادة والمتخصصون الذين يشكلون رؤية منتجات بلانوريوم وهندستها وجودتها.",
