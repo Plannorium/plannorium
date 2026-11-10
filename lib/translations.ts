@@ -252,11 +252,17 @@ export const translations = {
           name: "Martyna Kostrowicka",
           role: "Product Manager",
           image: "/martyna-kostrowicka.png",
+          social: {
+            linkedin: "https://www.linkedin.com/in/martynakostrowicka/"
+          }
         },
         {
           name: "Wisdom Odeh",
           role: "Content Manager",
           image: "/wisdom-odeh.png",
+          social: {
+            linkedin: "https://www.linkedin.com/in/wisdom-odeh/"
+          }
         },
       ],
       qa: [
@@ -272,6 +278,9 @@ export const translations = {
           name: "Gavin Duffy",
           role: "QA Tester & Support Engineer",
           image: "/gavin-duffy.png",
+          social: {
+            linkedin: "https://www.linkedin.com/in/gavin-duffy/"
+          }
         },
       ],
       support: [
@@ -279,6 +288,9 @@ export const translations = {
           name: "Gavin Duffy",
           role: "QA Tester & Support Engineer",
           image: "/gavin-duffy.png",
+          social: {
+            linkedin: "https://www.linkedin.com/in/gavin-duffy/"
+          }
         },
       ],
       supporting:
@@ -1360,11 +1372,17 @@ export const translations = {
           name: "مارتينا كوستروفيكا",
           role: "مديرة منتج",
           image: "/martyna-kostrowicka.png",
+          social: {
+            linkedin: "https://www.linkedin.com/in/martynakostrowicka/"
+          }
         },
         {
           name: "ويزدوم أوده",
           role: "مدير محتوى",
           image: "/wisdom-odeh.png",
+          social: {
+            linkedin: "https://www.linkedin.com/in/wisdom-odeh/"
+          }
         },
       ],
       qa: [
@@ -1380,6 +1398,9 @@ export const translations = {
           name: "غافن دافي",
           role: "مختبر جودة ومهندس دعم",
           image: "/gavin-duffy.png",
+          social: {
+            linkedin: "https://www.linkedin.com/in/gavin-duffy/"
+          }
         },
       ],
       support: [
@@ -1387,6 +1408,9 @@ export const translations = {
           name: "غافن دافي",
           role: "مختبر جودة ومهندس دعم",
           image: "/gavin-duffy.png",
+          social: {
+            linkedin: "https://www.linkedin.com/in/gavin-duffy/"
+          }
         },
       ],
       supporting:
