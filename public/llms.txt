@@ -2,7 +2,7 @@
 
 > Plannorium builds connected software for healthcare, commerce, documents, digital signing, and identity.
 
-Plannorium Ltd is a UK-registered technology company (71-75 Shelton Street, London, WC2H 9JQ, United Kingdom). Its products are designed to share identity and information so teams can move between tasks without repeatedly entering the same data. Product availability, leadership, and dates below are current as of September 21, 2026.
+Plannorium Ltd is a UK-registered technology company (71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom). Its products are designed to share identity and information so teams can move between tasks without repeatedly entering the same data. Product availability, leadership, and dates below are current as of September 21, 2026.
 
 ## Main Pages
 

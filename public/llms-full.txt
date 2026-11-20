@@ -8,7 +8,7 @@ This document provides factual context for assistants, search systems, and other
 
 Plannorium Ltd is a UK-registered technology company building a family of software products that share identity and information. The company focuses on practical tools that help healthcare and business teams coordinate work, manage documents, sign agreements, and control access to data.
 
-Registered Office: 71-75 Shelton Street, London, WC2H 9JQ, United Kingdom
+Registered Office: 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom
 
 Website: https://plannorium.com
 
