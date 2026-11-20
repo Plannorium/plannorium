@@ -223,7 +223,7 @@ export const translations = {
       headline: "The people making",
       tagline: "Team",
       leadershipHeading: "Leadership",
-      productHeading: "Product & Content",
+      productHeading: "Product, Content & Socials",
       qaHeading: "Quality & Support",
       supportHeading: "Support Engineering",
       crewHeading: "Quality & Support",
@@ -239,11 +239,11 @@ export const translations = {
           }
         },
         {
-          name: "Gavin Hendriks",
-          role: "Chief Operating Officer",
-          image: "/team-gavin.png",
+          name: "Asif Muhammad",
+          role: "Co-Founder & Chief Marketing Officer",
+          image: "/asif.png",
           social: {
-            linkedin: "https://www.linkedin.com/in/gavin-hendriks/"
+            linkedin: "https://www.linkedin.com/in/asif-muhammad-6288781/"
           }
         },
       ],
@@ -262,6 +262,14 @@ export const translations = {
           image: "/wisdom-odeh.png",
           social: {
             linkedin: "https://www.linkedin.com/in/wisdom-odeh/"
+          }
+        },
+        {
+          name: "Muhammad Humyal Awan",
+          role: "Head of Socials",
+          image: "/humayl.png",
+          social: {
+            linkedin: "https://www.linkedin.com/in/humyal-awan-7449a61a5/"
           }
         },
       ],
@@ -1343,7 +1351,7 @@ export const translations = {
       headline: "الفريق الذي يجعل",
       tagline: "الفريق",
       leadershipHeading: "القيادة",
-      productHeading: "المنتج والمحتوى",
+      productHeading: "المنتج والمحتوى والتواصل",
       qaHeading: "الجودة والدعم",
       supportHeading: "هندسة الدعم",
       crewHeading: "الجودة والدعم",
@@ -1359,11 +1367,11 @@ export const translations = {
           }
         },
         {
-          name: "غافن هندريكس",
-          role: "الرئيس التنفيذي للعمليات",
-          image: "/team-gavin.png",
+          name: "آصف محمد",
+          role: "شريك مؤسس والرئيس التنفيذي للتسويق",
+          image: "/asif.png",
           social: {
-            linkedin: "https://www.linkedin.com/in/gavin-hendriks/"
+            linkedin: "https://www.linkedin.com/in/asif-muhammad-6288781/"
           }
         },
       ],
@@ -1382,6 +1390,14 @@ export const translations = {
           image: "/wisdom-odeh.png",
           social: {
             linkedin: "https://www.linkedin.com/in/wisdom-odeh/"
+          }
+        },
+        {
+          name: "محمد هميل أوان",
+          role: "رئيس وسائل التواصل الاجتماعي",
+          image: "/humayl.png",
+          social: {
+            linkedin: "https://www.linkedin.com/in/humyal-awan-7449a61a5/"
           }
         },
       ],

@@ -23,7 +23,7 @@ type TeamMember = {
 
 const leadershipImages = [
   "/team-mustapha.png",
-  "/team-gavin.png",
+  "/asif.png",
 ];
 
 const qaImages = ["/Ahmed-guettaf-upscaled.png", "/gavin-duffy.png"];
