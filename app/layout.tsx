@@ -45,7 +45,7 @@ export default function RootLayout({
               logo: "https://plannorium.com/plannorium-icon.png",
               address: {
                 "@type": "PostalAddress",
-                streetAddress: "71-75 Shelton Street",
+                streetAddress: "71-75 Shelton Street, Covent Garden",
                 addressLocality: "London",
                 postalCode: "WC2H 9JQ",
                 addressCountry: "GB",
