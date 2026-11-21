@@ -239,6 +239,14 @@ export const translations = {
           }
         },
         {
+          name: "Usman Abbasi",
+          role: "Co-Founder & Chief Operating Officer",
+          image: "/usman.png",
+          social: {
+            linkedin: "https://www.linkedin.com/in/muhammad-usman-abbasi/"
+          }
+        },
+        {
           name: "Asif Muhammad",
           role: "Co-Founder & Chief Marketing Officer",
           image: "/asif.png",
@@ -1364,6 +1372,14 @@ export const translations = {
             linkedin: "https://www.linkedin.com/in/mustapha-shuaibu-91037a1b7/",
             // twitter: "https://x.com/_mussan_planner?s=21",
             instagram: "https://www.instagram.com/m_planner_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+          }
+        },
+        {
+          name: "عثمان عباسي",
+          role: "شريك مؤسس والرئيس التنفيذي للعمليات",
+          image: "/usman.png",
+          social: {
+            linkedin: "https://www.linkedin.com/in/muhammad-usman-abbasi/"
           }
         },
         {
