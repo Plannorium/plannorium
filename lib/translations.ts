@@ -230,7 +230,7 @@ export const translations = {
       leadership: [
         { 
           name: "Mustapha Shuaibu", 
-          role: "Chief Executive Officer",
+          role: "Founder & Chief Executive Officer",
           image: "/team-mustapha.png",
           social: {
             linkedin: "https://www.linkedin.com/in/mustapha-shuaibu-91037a1b7/",
@@ -1366,7 +1366,7 @@ export const translations = {
       leadership: [
         { 
           name: "مصطفى شعيبو", 
-          role: "الرئيس التنفيذي",
+          role: "المؤسس والرئيس التنفيذي",
           image: "/team-mustapha.png",
           social: {
             linkedin: "https://www.linkedin.com/in/mustapha-shuaibu-91037a1b7/",
