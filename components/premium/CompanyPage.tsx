@@ -11,7 +11,7 @@ import { homeProductLinks } from './HomeProductMark';
 type Route = 'roadmap' | 'team' | 'industries' | 'vision' | 'brand';
 type Member = { name: string; role: string; image?: string; social?: {linkedin?:string; instagram?:string} };
 const portraits = [
-  ['/team-mustapha.png', '/usman.png', '/asif.png'],
+  ['/team-mustapha.png', '/asif.png', '/usman.png'],
   ['/martyna-kostrowicka.png', '/wisdom-odeh.png', '/humayl.png'],
   ['/Ahmed-guettaf-upscaled.png', '/gavin-duffy.png']
 ];
