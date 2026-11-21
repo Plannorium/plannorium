@@ -104,6 +104,7 @@ export default function Roadmap() {
                           ) : (
                             [
                               { name: "Mustapha Shuaibu", image: "/team-mustapha.png" },
+                              { name: "Usman Abbasi", image: "/usman.png" },
                               { name: "Asif Muhammad", image: "/asif.png" },
                             ].map((member, mIdx) => (
                               <img 
