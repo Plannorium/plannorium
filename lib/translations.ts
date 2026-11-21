@@ -239,19 +239,19 @@ export const translations = {
           }
         },
         {
-          name: "Usman Abbasi",
-          role: "Co-Founder & Chief Operating Officer",
-          image: "/usman.png",
-          social: {
-            linkedin: "https://www.linkedin.com/in/muhammad-usman-abbasi/"
-          }
-        },
-        {
           name: "Asif Muhammad",
           role: "Co-Founder & Chief Marketing Officer",
           image: "/asif.png",
           social: {
             linkedin: "https://www.linkedin.com/in/asif-muhammad-6288781/"
+          }
+        },
+        {
+          name: "Usman Abbasi",
+          role: "Co-Founder & Chief Operating Officer",
+          image: "/usman.png",
+          social: {
+            linkedin: "https://www.linkedin.com/in/muhammad-usman-abbasi/"
           }
         },
       ],
@@ -1375,19 +1375,19 @@ export const translations = {
           }
         },
         {
-          name: "عثمان عباسي",
-          role: "شريك مؤسس والرئيس التنفيذي للعمليات",
-          image: "/usman.png",
-          social: {
-            linkedin: "https://www.linkedin.com/in/muhammad-usman-abbasi/"
-          }
-        },
-        {
           name: "آصف محمد",
           role: "شريك مؤسس والرئيس التنفيذي للتسويق",
           image: "/asif.png",
           social: {
             linkedin: "https://www.linkedin.com/in/asif-muhammad-6288781/"
+          }
+        },
+        {
+          name: "عثمان عباسي",
+          role: "شريك مؤسس والرئيس التنفيذي للعمليات",
+          image: "/usman.png",
+          social: {
+            linkedin: "https://www.linkedin.com/in/muhammad-usman-abbasi/"
           }
         },
       ],
