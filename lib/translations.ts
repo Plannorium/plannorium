@@ -223,6 +223,7 @@ export const translations = {
       headline: "The people making",
       tagline: "Team",
       leadershipHeading: "Leadership",
+      engineeringHeading: "Engineering",
       productHeading: "Product, Content & Socials",
       qaHeading: "Quality & Support",
       supportHeading: "Support Engineering",
@@ -253,6 +254,13 @@ export const translations = {
           social: {
             linkedin: "https://www.linkedin.com/in/muhammad-usman-abbasi/"
           }
+        },
+      ],
+      engineering: [
+        {
+          name: "Bello Abdulsamad",
+          role: "Head of Engineering",
+          image: "/bello.png",
         },
       ],
       product: [
@@ -1359,6 +1367,7 @@ export const translations = {
       headline: "الفريق الذي يجعل",
       tagline: "الفريق",
       leadershipHeading: "القيادة",
+      engineeringHeading: "الهندسة",
       productHeading: "المنتج والمحتوى والتواصل",
       qaHeading: "الجودة والدعم",
       supportHeading: "هندسة الدعم",
@@ -1389,6 +1398,13 @@ export const translations = {
           social: {
             linkedin: "https://www.linkedin.com/in/muhammad-usman-abbasi/"
           }
+        },
+      ],
+      engineering: [
+        {
+          name: "بيلو عبد الصمد",
+          role: "رئيس قسم الهندسة",
+          image: "/bello.png",
         },
       ],
       product: [
