@@ -12,6 +12,7 @@ type Route = 'roadmap' | 'team' | 'industries' | 'vision' | 'brand';
 type Member = { name: string; role: string; image?: string; social?: {linkedin?:string; instagram?:string} };
 const portraits = [
   ['/team-mustapha.png', '/asif.png', '/usman.png'],
+  ['/bello.png'],
   ['/martyna-kostrowicka.png', '/wisdom-odeh.png', '/humayl.png'],
   ['/Ahmed-guettaf-upscaled.png', '/gavin-duffy.png']
 ];
@@ -19,8 +20,8 @@ export default function CompanyPage({ page }: { page: Route }) {
   const { t } = useLanguage();
   const headings = { roadmap:t('refresh.roadmapTitle'), team:t('refresh.teamTitle'), industries:t('refresh.industriesTitle'), vision:t('refresh.visionTitle'), brand:t('refresh.brandTitle') };
   const descriptions = { roadmap:t('refresh.roadmapBody'), team:t('team.supporting'), industries:t('refresh.industriesBody'), vision:t('about.belief.desc'), brand:t('refresh.brandBody') };
-  const groupNames = [t('team.leadershipHeading'),t('team.productHeading'),t('team.qaHeading')];
-  const members: Member[][] = [t('team.leadership'),t('team.product'),t('team.qa')];
+  const groupNames = [t('team.leadershipHeading'),t('team.engineeringHeading'),t('team.productHeading'),t('team.qaHeading')];
+  const members: Member[][] = [t('team.leadership'),t('team.engineering'),t('team.product'),t('team.qa')];
   const roadmap = t('roadmap.items');
   const industryKeys = ['curenium','sign','aenex','fabrin'] as const;
   const icons = [HeartPulse,FileSignature,BookOpen,ShoppingBag];
