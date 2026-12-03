@@ -103,12 +103,11 @@ export function QuietFooter() {
             <li><a href="tel:+447463244507" dir="ltr" aria-label={`${t('footer.phone')}: +44 7463 244507`}>+44 7463 244507</a></li>
           </ul>
         </div>
-        <nav className="quiet-footer-products" aria-labelledby="footer-products">
+        <nav aria-labelledby="footer-products">
           <h2 id="footer-products">{t('footer.sections.products')}</h2>
-          <ul>{showcaseKeys.map(key => {
-            const product = productByKey(key);
-            return <li key={key}><a href={product.link} target="_blank" rel="noopener noreferrer"><span>{t(`homeDraft.stage.${key}.name`)}</span> <small>{t(`productStatus.${product.status}`)}</small></a></li>;
-          })}</ul>
+          <ul>{showcaseKeys.map(key => (
+            <li key={key}><a href={productByKey(key).link} target="_blank" rel="noopener noreferrer">{t(`homeDraft.stage.${key}.name`)}</a></li>
+          ))}</ul>
         </nav>
         {groups.map(group => (
           <nav key={group.title} aria-label={group.title}>
