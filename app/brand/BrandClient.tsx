@@ -19,9 +19,8 @@ import PlannoriumWordmark, {
 } from "@/components/brand/PlannoriumWordmark";
 import { SignMark } from "@/components/brand/SignMark";
 import BrandLink, { BrandDirection } from "@/components/brand/BrandLink";
-import HomeProductMark, {
-  homeProductLinks,
-} from "@/components/premium/HomeProductMark";
+import HomeProductMark from "@/components/premium/HomeProductMark";
+import { productByKey } from "@/components/premium/infographics/products";
 
 interface BrandPrinciple {
   title: string;
@@ -36,6 +35,7 @@ export default function BrandClient() {
     (t("refresh.brandPrinciples") as BrandPrinciple[]) || [];
   const products =
     (t("about.ecosystem.products") as Array<{
+      key: string;
       name: string;
       desc: string;
       tag: string;
@@ -52,7 +52,7 @@ export default function BrandClient() {
           </Link>
 
           <p className="company-eyebrow">
-            {isRtl ? "التصميم وقصة العلامة" : "DESIGN & BRAND STORY"}
+            {isRtl ? "التصميم وقصة العلامة" : "DESIGN AND BRAND STORY"}
           </p>
 
           <h1>{t("refresh.brandTitle")}</h1>
@@ -281,12 +281,12 @@ export default function BrandClient() {
           </div>
 
           <div className="brand-family-grid">
-            {products.map((p, idx) => {
-              const meta = homeProductLinks[idx];
+            {products.map((p) => {
+              const meta = productByKey(p.key);
               return (
                 <div key={meta.key} className="brand-family-card">
                   <div className="family-card-mark-wrap">
-                    <HomeProductMark index={idx} />
+                    <HomeProductMark product={meta.key} />
                   </div>
                   <div className="family-card-body">
                     <div className="family-card-header">
@@ -300,7 +300,7 @@ export default function BrandClient() {
                         aria-hidden="true"
                       />
                       <span className="quiet-status">
-                        {t(`homeDraft.statuses.${meta.status}`)}
+                        {t(`productStatus.${meta.status}`)}
                       </span>
                     </div>
                   </div>
