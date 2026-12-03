@@ -8,7 +8,7 @@ import { motion } from 'framer-motion';
 import { ArrowLeft, ArrowRight, Layers } from 'lucide-react';
 import { useLanguage } from "@/contexts/LanguageContext";
 import PremiumNavbar from '@/components/premium/PremiumNavbar';
-import PremiumFooter from '@/components/premium/PremiumFooter';
+import { DarkPageFooter } from '@/components/premium/QuietChrome';
 import { productMeta, productInfographics, type ProductStatus } from '@/components/premium/infographics';
 
 interface ProductCopy {
@@ -22,11 +22,11 @@ interface ProductCopy {
 
 const StatusPill = ({ status, label }: { status: ProductStatus; label: string }) => (
   <span className={`inline-flex items-center gap-2 text-[10px] uppercase tracking-widest font-bold px-3 py-1 rounded-full border ${
-    status === 'active'
+    status === 'available'
       ? 'border-brand/40 text-brand-light'
       : 'border-brand/20 bg-brand/10 text-brand'
   }`}>
-    {status === 'active' && <span className="w-1.5 h-1.5 rounded-full bg-brand animate-pulse" />}
+    {status === 'available' && <span className="w-1.5 h-1.5 rounded-full bg-brand animate-pulse" />}
     {label}
   </span>
 );
@@ -78,7 +78,7 @@ export default function EcosystemPage() {
                 </span>
                 <span className="min-w-0">
                   <span className="block text-sm font-bold text-white truncate">{t(`story.products.${meta.key}.product`)}</span>
-                  <span className="block text-[11px] text-mercury/50 truncate">{t(`story.industries.status.${meta.status}`)}</span>
+                  <span className="block text-[11px] text-mercury/50 truncate">{t(`productStatus.${meta.status}`)}</span>
                 </span>
               </a>
             ))}
@@ -101,7 +101,7 @@ export default function EcosystemPage() {
                 className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-end mb-12"
               >
                 <div className="min-w-0">
-                  <StatusPill status={meta.status} label={t(`story.industries.status.${meta.status}`)} />
+                  <StatusPill status={meta.status} label={t(`productStatus.${meta.status}`)} />
                   <div className="flex items-center gap-4 mt-6 mb-3">
                     <span className={meta.key === "id" || meta.key === "sign" ? "hidden" : "w-12 h-12 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center shrink-0"}>
                       <img src={meta.logo} alt={copy.product} className={meta.logoClass ?? "w-6 h-6 object-contain"} />
@@ -112,7 +112,7 @@ export default function EcosystemPage() {
                   <h3 className="text-2xl md:text-4xl font-display font-bold text-white leading-tight">
                     {copy.headline}
                   </h3>
-                  {meta.status === 'active' && (
+                  {meta.status === 'available' && (
                     <a
                       href={meta.link}
                       target="_blank"
@@ -162,7 +162,7 @@ export default function EcosystemPage() {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
-              href="/#journey"
+              href="/roadmap"
               className="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-brand text-obsidian font-bold hover:bg-brand-light transition-all shadow-brand"
             >
               {t("ecosystem.ctaRoadmap")}
@@ -178,7 +178,7 @@ export default function EcosystemPage() {
         </div>
       </section>
 
-      <PremiumFooter />
+      <DarkPageFooter />
     </main>
   );
 }

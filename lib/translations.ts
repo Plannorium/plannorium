@@ -1,5 +1,7 @@
 export const translations = {
   en: {
+    // Labels for ProductStatus in components/premium/infographics/products.ts.
+    productStatus: { available: "Available now", december: "December 2026", q1_2027: "Q1 2027", development: "In development" },
     refresh: {
       "flowTitle": "The work, connected.",
       "flowBody": "Messages, documents, agreements and shared knowledge. A clearer path from information to action.",
@@ -19,7 +21,7 @@ export const translations = {
       "roadmap": "Roadmap",
       "team": "Team",
       "industries": "Industries",
-      "brand": "Design & brand story",
+      "brand": "Design and brand story",
       "company": "Company",
       "roadmapTitle": "What we have built. What comes next.",
       "roadmapBody": "Our full timeline, from the foundation to the products taking shape.",
@@ -60,8 +62,8 @@ export const translations = {
       "topics": [
             {
                   "id": "product",
-                  "title": "Products & pilots",
-                  "desc": "Discuss a product or a healthcare pilot."
+                  "title": "Products",
+                  "desc": "Ask about a product or see it working."
             },
             {
                   "id": "partnership",
@@ -101,19 +103,44 @@ export const translations = {
       "teamLink": "Meet the team"
 },
     homeDraft: {
-      hero: "We build Products for industries that engage in complex & Boring work",
-      support: "Specialized tools built for the critical, unglamorous workflows where standard software breaks down.",
-      productsAction: "See our products",
-      productsTitle: "A family of focused tools.",
-      productsIntro: "Each built for a different kind of work. Designed to connect.",
+      hero: "Software for the complex, unglamorous work that keeps industries running.",
+      support: "We build one focused product for each kind of work, starting with Curenium for healthcare.",
+      productsAction: "See all products",
       learnMore: "Learn more",
-      statuses: { november: "Launching November 2026", q4: "Q4 2026", development: "In development" },
-      productTags: {
-        curenium: "Clinical Systems",
-        sign: "Agreements & Consent",
-        id: "Unified Identity",
-        aenex: "Team Knowledge",
-        fabrin: "Commerce Infrastructure"
+      stage: {
+        title: "Our products",
+        choose: "Choose a product",
+        screens: "Curenium screens",
+        play: "Play film",
+        pause: "Pause film",
+        curenium: {
+          name: "Curenium",
+          line: "Patient records, team chat and the pharmacy till in one workspace for the whole care team.",
+          action: "Visit Curenium",
+        },
+        sign: {
+          name: "Plannorium Sign",
+          line: "Send an agreement, see who has signed, and keep the full record in one place.",
+          action: "Read about Sign",
+          alt: "Plannorium Sign overview with three sample agreements: one sent, one completed and one draft.",
+        },
+        aenex: {
+          name: "Aenex",
+          line: "One organised workspace for a team's documents, tables and shared knowledge.",
+          action: "Read about Aenex",
+        },
+        fabrin: {
+          name: "Fabrin",
+          line: "Producers, wholesalers, tailors and retailers working from the same order, from first request to delivery.",
+          action: "Read about Fabrin",
+        },
+        views: {
+          film: { label: "Film", alt: "Curenium in use: a nurse opens the day's tasks, checks a patient record and records a medicine as given." },
+          till: { label: "Till", alt: "The Curenium pharmacy till on a computer and a phone, with three medicines in the sale." },
+          record: { label: "Patients", alt: "A sample patient record in Curenium, with contact details and vital signs." },
+          chat: { label: "Chat", alt: "Two colleagues agree in Curenium team chat who will take a blood pressure reading." },
+          phones: { label: "Phone", alt: "The Curenium app on an iPhone and an Android phone, showing shift tasks and patient details." },
+        },
       },
       connectsTitle: "One account. Across the family.",
       connectsLine1: "Plannorium Identity is the shared account across our products.",
@@ -122,8 +149,6 @@ export const translations = {
       whyTitle: "Less to manage. More room to work.",
       whyCopy: "Scattered tools make important work harder than it needs to be. We build connected software that reduces complexity, so teams can focus on the work that matters.",
       visionAction: "Read our vision",
-      closingTitle: "Find the tool for your work.",
-      closingCopy: "Start with Curenium, launching in November 2026.",
       contact: "Talk to us",
       navigation: "Main navigation",
       openMenu: "Open menu",
@@ -145,19 +170,9 @@ export const translations = {
         howItWorks: "How It Works",
         roadmap: "Roadmap",
         team: "Team",
-        blog: "Blogs"
+        blog: "Blog"
       },
       cta: "View Products",
-    },
-
-    hero: {
-      headline: "COMPLEX WORK,",
-      headlineAccent: "MADE SIMPLE.",
-      subtext: "Industries built on complex work are held together by scattered tools and expert know-how. Plannorium is bringing it all into one connected system anyone on your team can use from day one.",
-      ctaExplore: "Explore Products",
-      ctaShowcase: "See How It Works",
-      launch: "Curenium launches in November 2026",
-      launchCta: "Visit Curenium"
     },
 
 
@@ -179,7 +194,7 @@ export const translations = {
         {
           title: "Curenium",
           subtitle:
-            "Clinical software shaped to each care provider: care and operations in one platform for hospitals, clinics, pharmacies and specialty facilities. Launching November 2026.",
+            "Clinical software shaped to each care provider: care and operations in one platform for hospitals, clinics, pharmacies and specialty facilities.",
           cta: "Explore Curenium",
         },
       ],
@@ -203,11 +218,11 @@ export const translations = {
       titleAccent: "Next.",
       description: "What we have built, what is in progress, and what comes next, engineering infrastructure that makes complex work feel simple.",
       items: [
-        "2025: Plannorium established, building the foundation for simpler, connected infrastructure.",
-        "November 2026: Curenium launches, clinical software shaped to each care provider: hospitals, clinics, pharmacies and specialty facilities.",
-        "Q4 2026: Plannorium Sign launches publicly, trusted agreement and consent infrastructure.",
-        "Q4 2026: Aenex launches publicly, an organised workspace for team knowledge.",
-        "Beyond: Connected tools for more industries that run on complex work, with less noise and more of what matters.",
+        { when: "2025", text: "Plannorium established, building the foundation for simpler, connected infrastructure." },
+        { product: "curenium", text: "Curenium, clinical software shaped to each care provider: hospitals, clinics, pharmacies and specialty facilities." },
+        { product: "sign", text: "Plannorium Sign, for agreements and consent." },
+        { product: "aenex", text: "Aenex, an organised workspace for team knowledge." },
+        { when: "Beyond", text: "Connected tools for more industries that run on complex work, with less noise and more of what matters." },
       ],
       phase: "Phase",
       completed: "Completed",
@@ -324,7 +339,6 @@ export const translations = {
       brand: "Plannorium",
       legalName: "Plannorium Ltd",
       tagline: "Making complex work simple, for every team that does it.",
-      addressLines: ["71-75 Shelton Street", "Covent Garden", "London, WC2H 9JQ", "United Kingdom"],
       linksTitle: "Links",
       contactTitle: "Connect",
       email: "support@plannorium.com",
@@ -337,13 +351,15 @@ export const translations = {
         { city: "Riyadh", country: "Saudi Arabia", address: "" },
         { city: "Abuja", country: "Nigeria", address: "Central Business District" }
       ],
-      copyright: "© 2026 Plannorium Ltd. All rights reserved.",
+      phone: "Phone",
+      newTab: "opens in a new tab",
+      copyright: "© 2026 Plannorium Ltd",
       status: "System Operational",
       globalReach: "Global Reach",
       sections: {
         products: "Products",
         company: "Company",
-        explore: "Explore",
+        more: "More",
         legal: "Legal"
       },
       companyLinks: {
@@ -352,7 +368,7 @@ export const translations = {
         manifesto: "Manifesto",
         ecosystem: "Ecosystem",
         careers: "Careers",
-        blog: "Blogs"
+        blog: "Blog"
       },
       legalLinks: {
         privacy: "Privacy",
@@ -404,7 +420,6 @@ export const translations = {
       curenium: {
         number: "04",
         title: "Meet Curenium",
-        badge: "Launching November 2026",
         headline: "Reduce the noise. Don't add to it.",
         subtext: "Curenium is our first major step towards a simpler clinical infrastructure: one platform that brings communication, collaboration and care workflows together, configured for each care provider. AI assists the work; people stay in control.",
         callout: "The goal isn't to make healthcare workers learn another complicated system. The goal is to make the work itself feel simpler.",
@@ -434,11 +449,11 @@ export const translations = {
         headline: "Curenium is the beginning, not the whole story.",
         subtext: "Healthcare is where we're proving the philosophy. The same thinking extends into other complex workflows:",
         products: [
-          { name: "Curenium", desc: "Clinical and healthcare infrastructure", tag: "Healthcare" },
-          { name: "Plannorium Sign", desc: "Agreements, signatures, and verified consent", tag: "Agreements" },
-          { name: "Plannorium Identity", desc: "Trusted, sovereign identity infrastructure", tag: "Identity" },
-          { name: "Aenex", desc: "Intelligent infrastructure for organisations and teams", tag: "Operations" },
-          { name: "Fabrin", desc: "Connected end-to-end commerce, supply, and production flow", tag: "Commerce" }
+          { key: "curenium", name: "Curenium", desc: "Clinical and healthcare infrastructure", tag: "Healthcare" },
+          { key: "sign", name: "Plannorium Sign", desc: "Agreements, signatures, and verified consent", tag: "Agreements" },
+          { key: "id", name: "Plannorium Identity", desc: "Trusted, sovereign identity infrastructure", tag: "Identity" },
+          { key: "aenex", name: "Aenex", desc: "Intelligent infrastructure for organisations and teams", tag: "Operations" },
+          { key: "fabrin", name: "Fabrin", desc: "Connected end-to-end commerce, supply, and production flow", tag: "Commerce" }
         ],
         filterTitle: "The Plannorium Filter",
         filterDesc: "Plannorium isn't a collection of unrelated software products. We're building an ecosystem around a common idea: Make complex work feel simple. Every product must answer four questions:",
@@ -507,7 +522,7 @@ export const translations = {
       title: "One philosophy.",
       titleAccent: "Five connected products.",
       tagline: "The Ecosystem",
-      description: "Each Plannorium product makes one kind of complex work simple, and all of them share a single account. Curenium leads the way in healthcare, with the rest following through Q4 2026.",
+      description: "Each Plannorium product makes one kind of complex work simple, and all of them share a single account. Curenium comes first, in healthcare, and the others follow.",
       jumpTo: "Jump to a product",
       today: "Today",
       withPlannorium: "With Plannorium",
@@ -852,11 +867,6 @@ export const translations = {
         today: "Today",
         withPlannorium: "With Plannorium",
         visit: "Visit",
-        status: {
-          october: "Launching in October",
-          q4: "Coming in Q4",
-          active: "Live"
-        },
       },
       products: {
         curenium: {
@@ -1145,6 +1155,7 @@ export const translations = {
     }
   },
   ar: {
+    productStatus: { available: "متاح الآن", december: "ديسمبر 2026", q1_2027: "الربع الأول من 2027", development: "قيد التطوير" },
     refresh: {
       "flowTitle": "العمل، مترابطاً.",
       "flowBody": "رسائل ومستندات واتفاقيات ومعرفة مشتركة. مسار أوضح من المعلومة إلى الإجراء.",
@@ -1205,8 +1216,8 @@ export const translations = {
       "topics": [
             {
                   "id": "product",
-                  "title": "المنتجات والتجارب",
-                  "desc": "ناقش منتجاً أو تجربة في الرعاية الصحية."
+                  "title": "المنتجات",
+                  "desc": "اسأل عن منتج أو شاهده أثناء العمل."
             },
             {
                   "id": "partnership",
@@ -1246,19 +1257,44 @@ export const translations = {
       "teamLink": "تعرّف على الفريق"
 },
     homeDraft: {
-      hero: "نبني منتجات للصناعات التي تواجه أعمالاً معقدة ومملة.",
-      support: "أدوات متخصصة مصممة لسير العمل الدقيق والروتيني حيث تقصر البرمجيات التقليدية.",
-      productsAction: "اكتشف منتجاتنا",
-      productsTitle: "عائلة من الأدوات المتخصصة.",
-      productsIntro: "لكل نوع من العمل أداته. وجميعها مصممة لتترابط.",
+      hero: "برمجيات للعمل المعقّد البعيد عن الأضواء الذي يُبقي القطاعات مستمرة.",
+      support: "نبني منتجاً متخصصاً لكل نوع من العمل، ونبدأ بكورينيوم للرعاية الصحية.",
+      productsAction: "كل المنتجات",
       learnMore: "اعرف المزيد",
-      statuses: { november: "الإطلاق في نوفمبر 2026", q4: "الربع الرابع من 2026", development: "قيد التطوير" },
-      productTags: {
-        curenium: "أنظمة سريرية",
-        sign: "الاتفاقيات والموافقات",
-        id: "الهوية الموحدة",
-        aenex: "معرفة الفريق",
-        fabrin: "بنية التجارة"
+      stage: {
+        title: "منتجاتنا",
+        choose: "اختر منتجاً",
+        screens: "شاشات كورينيوم",
+        play: "تشغيل الفيلم",
+        pause: "إيقاف الفيلم",
+        curenium: {
+          name: "كورينيوم",
+          line: "سجلات المرضى ومحادثات الفريق ونقطة بيع الصيدلية في مساحة عمل واحدة لفريق الرعاية كله.",
+          action: "زيارة كورينيوم",
+        },
+        sign: {
+          name: "بلانوريوم ساين",
+          line: "أرسل الاتفاقية، واعرف من وقّعها، واحتفظ بسجلها الكامل في مكان واحد.",
+          action: "اقرأ عن ساين",
+          alt: "نظرة عامة في بلانوريوم ساين تعرض ثلاث اتفاقيات تجريبية: مرسلة ومكتملة ومسودة.",
+        },
+        aenex: {
+          name: "أينكس",
+          line: "مساحة عمل واحدة منظمة لمستندات الفريق وجداوله ومعرفته المشتركة.",
+          action: "اقرأ عن أينكس",
+        },
+        fabrin: {
+          name: "فابرين",
+          line: "المنتجون وتجار الجملة والخياطون وتجار التجزئة يعملون على الطلب نفسه، من أول طلب حتى التسليم.",
+          action: "اقرأ عن فابرين",
+        },
+        views: {
+          film: { label: "الفيلم", alt: "كورينيوم أثناء الاستخدام: ممرض يفتح مهام اليوم ويراجع سجل مريض ويسجّل إعطاء دواء." },
+          till: { label: "البيع", alt: "نقطة بيع الصيدلية في كورينيوم على حاسوب وهاتف، وفي عملية البيع ثلاثة أدوية." },
+          record: { label: "المرضى", alt: "قائمة مرضى تجريبية في كورينيوم باللغة العربية." },
+          chat: { label: "المحادثة", alt: "زميلان يتفقان في محادثة فريق كورينيوم على من سيقيس ضغط الدم." },
+          phones: { label: "الهاتف", alt: "تطبيق كورينيوم على آيفون وعلى هاتف أندرويد، يعرض مهام المناوبة وبيانات المريض." },
+        },
       },
       connectsTitle: "حساب واحد. لكل العائلة.",
       connectsLine1: "بلانوريوم آيدنتيتي هو الحساب المشترك عبر منتجاتنا.",
@@ -1267,8 +1303,6 @@ export const translations = {
       whyTitle: "إدارة أقل. ومساحة أكبر للعمل.",
       whyCopy: "تجعل الأدوات المتفرقة العمل المهم أصعب مما ينبغي. نبني برمجيات مترابطة تقلل التعقيد، لتركّز الفرق على العمل الذي يهمها.",
       visionAction: "اقرأ رؤيتنا",
-      closingTitle: "اعثر على أداة تناسب عملك.",
-      closingCopy: "ابدأ بكورينيوم، الذي ينطلق في نوفمبر 2026.",
       contact: "تواصل معنا",
       navigation: "التنقل الرئيسي",
       openMenu: "فتح القائمة",
@@ -1290,19 +1324,9 @@ export const translations = {
         howItWorks: "كيف نعمل",
         roadmap: "خارطة الطريق",
         team: "الفريق",
-        blog: "المدونات"
+        blog: "المدونة"
       },
       cta: "عرض المنتجات",
-    },
-
-    hero: {
-      headline: "العمل المعقّد،",
-      headlineAccent: "أصبح بسيطاً.",
-      subtext: "تعتمد القطاعات ذات العمل المعقّد على أدوات متفرقة وخبرة محصورة لدى قلة. تعمل بلانوريوم على جمع كل ذلك في نظام مترابط واحد يستطيع أي فرد في فريقك استخدامه من اليوم الأول.",
-      ctaExplore: "استكشاف المنتجات",
-      ctaShowcase: "شاهد كيف نعمل",
-      launch: "إطلاق كورينيوم في نوفمبر 2026",
-      launchCta: "زيارة كورينيوم"
     },
 
     products: {
@@ -1323,7 +1347,7 @@ export const translations = {
         {
           title: "كورينيوم",
           subtitle:
-            "برمجيات سريرية مصممة لكل مقدم رعاية: الرعاية والعمليات في منصة واحدة للمستشفيات والعيادات والصيدليات والمرافق المتخصصة. الإطلاق في نوفمبر 2026.",
+            "برمجيات سريرية مصممة لكل مقدم رعاية: الرعاية والعمليات في منصة واحدة للمستشفيات والعيادات والصيدليات والمرافق المتخصصة.",
           cta: "استكشف كورينيوم",
         },
       ],
@@ -1347,11 +1371,11 @@ export const translations = {
       titleAccent: "بعد ذلك.",
       description: "ما أنجزناه، وما نعمل عليه الآن، وما يأتي بعد ذلك، لهندسة بنية تحتية تجعل العمل المعقد يبدو بسيطاً.",
       items: [
-        "2025: تأسيس بلانوريوم، وضع الأساس لبنية تحتية أبسط وأكثر ترابطاً.",
-        "نوفمبر 2026: إطلاق كورينيوم، برمجيات سريرية مصممة لكل مقدم رعاية: المستشفيات والعيادات والصيدليات والمرافق المتخصصة.",
-        "الربع الرابع 2026: إطلاق Plannorium Sign للجمهور، بنية تحتية موثوقة للاتفاقيات والموافقات.",
-        "الربع الرابع 2026: إطلاق أينكس للجمهور، مساحة عمل منظمة لمعرفة الفريق.",
-        "المستقبل: أدوات مترابطة لمزيد من القطاعات التي تقوم على عمل معقّد، بضجيج أقل وتركيز أكبر على ما يهم.",
+        { when: "2025", text: "تأسيس بلانوريوم، ووضع الأساس لبنية تحتية أبسط وأكثر ترابطاً." },
+        { product: "curenium", text: "كورينيوم، برمجيات سريرية مصممة لكل مقدم رعاية: المستشفيات والعيادات والصيدليات والمرافق المتخصصة." },
+        { product: "sign", text: "بلانوريوم ساين، للاتفاقيات والموافقات." },
+        { product: "aenex", text: "أينكس، مساحة عمل منظمة لمعرفة الفريق." },
+        { when: "المستقبل", text: "أدوات مترابطة لمزيد من القطاعات التي تقوم على عمل معقّد، بضجيج أقل وتركيز أكبر على ما يهم." },
       ],
 
       phase: "مرحلة",
@@ -1468,7 +1492,6 @@ export const translations = {
       brand: "بلانوريوم",
       legalName: "شركة بلانوريوم المحدودة (Plannorium Ltd)",
       tagline: "نجعل العمل المعقّد بسيطاً، لكل فريق يقوم به.",
-      addressLines: ["71-75 شارع شيلتون", "كوفنت غاردن", "لندن، WC2H 9JQ", "المملكة المتحدة"],
       linksTitle: "روابط",
       contactTitle: "اتصل بنا",
       email: "support@plannorium.com",
@@ -1481,13 +1504,15 @@ export const translations = {
         { city: "الرياض", country: "المملكة العربية السعودية", address: "" },
         { city: "أبوجا", country: "نيجيريا", address: "منطقة الأعمال المركزية" }
       ],
-      copyright: "© 2026 شركة بلانوريوم المحدودة. جميع الحقوق محفوظة.",
+      phone: "الهاتف",
+      newTab: "يفتح في علامة تبويب جديدة",
+      copyright: "© 2026 شركة بلانوريوم المحدودة",
       status: "النظام يعمل",
       globalReach: "تغطية عالمية",
       sections: {
         products: "منتجاتنا",
         company: "الشركة",
-        explore: "استكشف",
+        more: "المزيد",
         legal: "قانوني"
       },
       companyLinks: {
@@ -1496,7 +1521,7 @@ export const translations = {
         manifesto: "البيان",
         ecosystem: "المنظومة",
         careers: "الوظائف",
-        blog: "المدونات"
+        blog: "المدونة"
       },
       legalLinks: {
         privacy: "الخصوصية",
@@ -1548,7 +1573,6 @@ export const translations = {
       curenium: {
         number: "04",
         title: "تعرف على كورينيوم",
-        badge: "الإطلاق في نوفمبر 2026",
         headline: "تقليل الضجيج. لا الإضافة إليه.",
         subtext: "كورينيوم هي خطوتنا الكبرى الأولى نحو بنية تحتية سريرية أكثر بساطة: منصة واحدة تجمع الاتصال والتعاون ومسارات الرعاية، مهيأة لكل مقدم رعاية. الذكاء الاصطناعي يساعد في العمل، ويبقى القرار للناس.",
         callout: "الهدف ليس إجبار ممارسي الرعاية الصحية على تعلم نظام معقد آخر، بل جعل العمل نفسه يبدو أبسط وأوضح.",
@@ -1578,11 +1602,11 @@ export const translations = {
         headline: "كورينيوم هي البداية، وليست القصة بأكملها.",
         subtext: "الرعاية الصحية هي المكان الذي نثبت فيه فلسفتنا، والتفكير ذاته يمتد إلى بيئات أخرى معقدة عبر منظومتنا:",
         products: [
-          { name: "كورينيوم", desc: "البنية التحتية السريرية والرعاية الصحية", tag: "رعاية صحية" },
-          { name: "بلانوريوم ساين", desc: "الاتفاقيات والتوقيعات والموافقات القانونية الموثوقة", tag: "الموافقات" },
-          { name: "بلانوريوم آيدنتيتي", desc: "بنية تحتية موثوقة للهوية الرقمية والخصوصية السيادية", tag: "الهوية" },
-          { name: "أينكس", desc: "مساحة عمل ذكية ومعرفة المؤسسات والفرق", tag: "العمليات" },
-          { name: "فابرين", desc: "تدفق التجارة والإنتاج وسلسلة التوريد المتكاملة", tag: "التجارة" }
+          { key: "curenium", name: "كورينيوم", desc: "البنية التحتية السريرية والرعاية الصحية", tag: "رعاية صحية" },
+          { key: "sign", name: "بلانوريوم ساين", desc: "الاتفاقيات والتوقيعات والموافقات القانونية الموثوقة", tag: "الموافقات" },
+          { key: "id", name: "بلانوريوم آيدنتيتي", desc: "بنية تحتية موثوقة للهوية الرقمية والخصوصية السيادية", tag: "الهوية" },
+          { key: "aenex", name: "أينكس", desc: "مساحة عمل ذكية ومعرفة المؤسسات والفرق", tag: "العمليات" },
+          { key: "fabrin", name: "فابرين", desc: "تدفق التجارة والإنتاج وسلسلة التوريد المتكاملة", tag: "التجارة" }
         ],
         filterTitle: "معيار بلانوريوم",
         filterDesc: "بلانوريوم ليست مجموعة عشوائية من منتجات البرمجيات غير المترابطة. نحن نبني منظومة متكاملة حول فكرة واحدة: جعل العمل المعقد بسيطاً. يجب على كل منتج نبنيه أن يجيب على أربعة أسئلة:",
@@ -1651,7 +1675,7 @@ export const translations = {
       title: "فلسفة واحدة.",
       titleAccent: "خمسة منتجات مترابطة.",
       tagline: "المنظومة",
-      description: "يبسّط كل منتج من منتجات بلانوريوم نوعاً من العمل المعقّد، وتتشارك جميعها حساباً واحداً. يقود كورينيوم الطريق في الرعاية الصحية، وتتبعه بقية المنتجات خلال الربع الرابع من 2026.",
+      description: "يبسّط كل منتج من منتجات بلانوريوم نوعاً من العمل المعقّد، وتتشارك جميعها حساباً واحداً. يأتي كورينيوم أولاً في الرعاية الصحية، ثم تتبعه بقية المنتجات.",
       jumpTo: "انتقل إلى منتج",
       today: "اليوم",
       withPlannorium: "مع بلانوريوم",
@@ -1996,11 +2020,6 @@ export const translations = {
         today: "اليوم",
         withPlannorium: "مع بلانوريوم",
         visit: "زيارة",
-        status: {
-          october: "الإطلاق في أكتوبر",
-          q4: "قادم في الربع الرابع",
-          active: "متاح الآن"
-        },
       },
       products: {
         curenium: {

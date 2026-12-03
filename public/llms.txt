@@ -2,7 +2,7 @@
 
 > Plannorium builds connected software for healthcare, commerce, documents, digital signing, and identity.
 
-Plannorium Ltd is a UK-registered technology company (71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom). Its products are designed to share identity and information so teams can move between tasks without repeatedly entering the same data. Product availability, leadership, and dates below are current as of September 21, 2026.
+Plannorium Ltd is a UK-registered technology company (71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom). Its products are designed to share identity and information so teams can move between tasks without repeatedly entering the same data. Product availability, leadership, and dates below are current as of December 3, 2026.
 
 ## Main Pages
 
@@ -15,9 +15,9 @@ Plannorium Ltd is a UK-registered technology company (71-75 Shelton Street, Cove
 
 ## Products
 
-- [Curenium](https://curenium.plannorium.com): Healthcare operations software. The pilot starts in October 2026; it is not yet publicly available.
-- [Plannorium Sign](https://sign.plannorium.com): Digital signing with identity verification. Public launch is planned for October 2026.
-- [Aenex](https://aenex.plannorium.com): A structured workspace for documents, tables, and workflows. Public launch is planned for December 2026.
+- [Curenium](https://curenium.com): Healthcare software for hospitals, clinics and pharmacies: patient records, team chat and the pharmacy till in one workspace. It launches to the public on December 8, 2026.
+- [Plannorium Sign](https://sign.plannorium.com): Digital signing with identity verification. Public launch is planned for Q1 2027.
+- [Aenex](https://aenex.plannorium.com): A structured workspace for documents, tables, and workflows. Public launch is planned for Q1 2027.
 - [Plannorium ID](https://id.plannorium.com): Secure identity and access across Plannorium products.
 - [Fabrin](https://fabrin.plannorium.com): End to end market flow tool connecting producers, wholesalers, distributors, tailors, and retailers. It is under development, with no public launch date announced.
 

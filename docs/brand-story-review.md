@@ -20,7 +20,7 @@ This follows the merged brand foundation in PR #16. Branch: `codex/brand-story-m
 - Horizontal clipping no longer creates an ancestor scroll container that prevents the wordmark stage from sticking.
 - Latin company and product wordmarks keep `dir="ltr"` inside the Arabic layout. Arabic text, layout order, directional controls, connection flow and side accents mirror; logos do not reverse.
 - Added no dependencies and changed no authentication, API, payment or data flows.
-- Curenium's public landing page and local implementation informed the use of concrete workflow examples: [Curenium](https://curenium.plannorium.com/).
+- Curenium's public landing page and local implementation informed the use of concrete workflow examples: [Curenium](https://curenium.com).
 
 ## Validation
 

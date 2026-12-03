@@ -6,7 +6,7 @@ import { ArrowLeft, Quote, Feather, ShieldCheck, Zap } from "lucide-react";
 import { motion } from "framer-motion";
 import { useLanguage } from "@/contexts/LanguageContext";
 import PremiumNavbar from "@/components/premium/PremiumNavbar";
-import PremiumFooter from "@/components/premium/PremiumFooter";
+import { DarkPageFooter } from "@/components/premium/QuietChrome";
 
 export default function Manifesto() {
   const { t, language } = useLanguage();
@@ -78,7 +78,7 @@ export default function Manifesto() {
           </section>
         </div>
       </div>
-      <PremiumFooter />
+      <DarkPageFooter />
     </div>
   );
 }

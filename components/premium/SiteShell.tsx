@@ -2,7 +2,7 @@
 import { type ReactNode } from 'react';
 import { useTheme } from '@/contexts/ThemeContext';
 import PremiumNavbar from './PremiumNavbar';
-import PremiumFooter from './PremiumFooter';
+import { QuietFooter } from './QuietChrome';
 import '@/app/home.css';
 
 export default function SiteShell({ children }: { children: ReactNode }) {
@@ -11,7 +11,7 @@ export default function SiteShell({ children }: { children: ReactNode }) {
     <div className="quiet-home" data-theme={isLight ? 'light' : 'dark'}>
       <PremiumNavbar quiet light={isLight} toggleTheme={toggleTheme} />
       <main id="main">{children}</main>
-      <PremiumFooter quiet />
+      <QuietFooter />
     </div>
   );
 }

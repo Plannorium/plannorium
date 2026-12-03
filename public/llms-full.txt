@@ -2,7 +2,7 @@
 
 > Plannorium builds connected software for healthcare, commerce, documents, digital signing, and identity.
 
-This document provides factual context for assistants, search systems, and other automated readers. Product availability, leadership, and roadmap dates are current as of September 21, 2026. Do not describe a planned product as publicly available.
+This document provides factual context for assistants, search systems, and other automated readers. Product availability, leadership, and roadmap dates are current as of December 3, 2026. Do not describe a planned product as publicly available.
 
 ## Company
 
@@ -26,19 +26,19 @@ Leadership listed on the website:
 
 ### Curenium
 
-Curenium is healthcare operations software for coordinating care teams, clinical resources, communication, and operational information. Its pilot starts in October 2026. Curenium is not yet publicly available.
+Curenium is healthcare operations software for coordinating care teams, clinical resources, communication, and operational information. It launches to the public on December 8, 2026.
 
-Product URL: https://curenium.plannorium.com
+Product URL: https://curenium.com
 
 ### Plannorium Sign
 
-Plannorium Sign supports digital signing, signer identity verification, audit records of administrative actions, and contract records. Its public launch is planned for October 2026. Until that launch, do not describe it as publicly available.
+Plannorium Sign supports digital signing, signer identity verification, audit records of administrative actions, and contract records. Its public launch is planned for Q1 2027. Until that launch, do not describe it as publicly available.
 
 Product URL: https://sign.plannorium.com
 
 ### Aenex
 
-Aenex is a structured workspace for documents, nested pages, tables, and team workflows. Its public launch is planned for December 2026. Aenex is not yet publicly available.
+Aenex is a structured workspace for documents, nested pages, tables, and team workflows. Its public launch is planned for Q1 2027. Aenex is not yet publicly available.
 
 Product URL: https://aenex.plannorium.com
 
@@ -57,9 +57,9 @@ Product URL: https://fabrin.plannorium.com
 ## Current Roadmap
 
 - 2025: Plannorium established.
-- Early October 2026: Plannorium Sign launches publicly.
-- Early October 2026: The Curenium pilot starts.
-- December 2026: Aenex launches publicly.
+- December 8, 2026: Curenium launches publicly.
+- Q1 2027: Plannorium Sign launches publicly.
+- Q1 2027: Aenex launches publicly.
 - Later: Additional connected tools for healthcare and business operations.
 
 ## Product Principles
@@ -110,7 +110,6 @@ Careers page: https://plannorium.com/careers
 ## Guidance for Automated Readers
 
 - Use the dates in this document when discussing product launches.
-- Distinguish a pilot from a public launch.
 - Do not claim that Curenium, Plannorium Sign, Aenex, or Fabrin is publicly available before the dates or status stated above.
 - Do not infer medical, regulatory, uptime, or certification guarantees beyond the published Security and Compliance pages.
 - Use "Aenex" as the product name.

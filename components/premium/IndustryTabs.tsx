@@ -106,9 +106,9 @@ export default function IndustryTabs() {
                     </div>
                   </div>
                   <span className={`text-[10px] uppercase tracking-widest font-bold px-3 py-1 rounded-full ${
-                    meta.status === 'active' ? 'text-mercury/40' : 'bg-brand/20 text-brand'
+                    meta.status === 'available' ? 'text-mercury/40' : 'bg-brand/20 text-brand'
                   }`}>
-                    {t(`story.industries.status.${meta.status}`)}
+                    {t(`productStatus.${meta.status}`)}
                   </span>
                 </div>
 
