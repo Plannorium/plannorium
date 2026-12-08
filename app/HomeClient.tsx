@@ -4,9 +4,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { HeartPulse, MessagesSquare, Files, FileSignature, Fingerprint, BookOpen, CalendarDays, ShoppingBag, ArrowUpRight } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
-import BrandLink from '@/components/brand/BrandLink';
-import ProductStage from '@/components/premium/ProductStage';
-import { productByKey } from '@/components/premium/infographics/products';
+import HeroStory from '@/components/premium/hero/HeroStory';
 import { blogPlaceholders } from '@/lib/blogPlaceholders';
 import SiteShell from '@/components/premium/SiteShell';
 import MeshBand from '@/components/premium/MeshBand';
@@ -19,15 +17,7 @@ export default function Home({ posts }: { posts: LatestPost[] }) {
   const titles = t('refresh.blogTitles');
   return (
     <SiteShell>
-      <section className="hero" aria-labelledby="home-title">
-        <h1 id="home-title">{t('homeDraft.hero')}</h1>
-        <p className="quiet-support">{t('homeDraft.support')}</p>
-        <div className="quiet-actions">
-          <BrandLink href={productByKey('curenium').link} target="_blank" rel="noopener noreferrer" compact>{t('homeDraft.stage.curenium.action')}</BrandLink>
-          <BrandLink href="/ecosystem" variant="secondary" compact>{t('homeDraft.productsAction')}</BrandLink>
-        </div>
-      </section>
-      <ProductStage />
+      <HeroStory />
 
       <section id="how-it-works" className="workflow-section" aria-labelledby="flow-title">
       <ul className="workflow-flow">{flowIcons.map((Icon, i) => <li key={i}><span className="workflow-orb"><Icon size={28} strokeWidth={1.4} aria-hidden="true" /></span><span>{t('refresh.flowLabels')[i]}</span></li>)}</ul>
