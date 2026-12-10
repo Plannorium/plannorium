@@ -13,6 +13,7 @@ const nextConfig: NextConfig = {
     return [
       { source: "/curenium-logo.png", destination: "/curenium-mark.png", permanent: true },
       { source: "/curemium-d.svg", destination: "/curenium-mark.svg", permanent: true },
+      { source: "/blog/best-hipaa-compliant-embedded-e-signature-api-healthcare-saas", destination: "/blog/patient-consent-e-signature-healthcare-software", permanent: true },
     ];
   },
 };

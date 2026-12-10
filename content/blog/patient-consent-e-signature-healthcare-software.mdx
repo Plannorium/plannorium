@@ -1,0 +1,95 @@
+---
+title: "Patient Consent in Healthcare Software: What an Embedded e-Signature Flow Needs"
+date: "December 10, 2026"
+category: "Sign"
+description: "What a patient consent flow inside clinical software has to get right: who signs, in what order, in which language, and what proof is kept afterwards."
+author: "Mustapha"
+image: "/blog/patient-consent-esign.jpg"
+readTime: "6 min read"
+---
+
+Consent is one of the few moments in care where the paperwork is the care. A patient agrees to a procedure, to sharing their record, to a video visit or to taking part in a study. If that agreement is unclear, unsigned or lost, the clinical work around it is exposed.
+
+Most clinical software still handles this badly. The patient is sent to a separate signing site, the signed PDF comes back as an attachment, and the link between the consent and the patient's record is a file name. This article sets out what a consent flow built into healthcare software actually needs.
+
+### 1. The patient should never leave your product
+
+When a patient is sent to another website to sign, two things go wrong. Completion drops, because a new page with a new brand looks like a scam to many people. And the signed document lives somewhere else, so the clinician has to go looking for it.
+
+An embedded flow keeps signing inside the app or portal the patient already trusts. The signed document and its audit trail come straight back to the patient's record.
+
+### 2. Consent often needs more than one person
+
+A lot of consent is not one signature:
+
+- a parent or legal guardian signing for a child;
+- a relative signing for an adult who cannot;
+- a witness confirming that the patient signed;
+- the clinician who explained the procedure, signing that they did.
+
+The order matters too. Sometimes everyone signs in sequence, and sometimes in parallel. The software should let you set who signs, in what role and in what order, and it should record the relationship ("Legal guardian", "Relative") with the signature.
+
+### 3. Spoken consent is real consent
+
+Some patients cannot sign on a screen: older patients, people with limited literacy, or someone on a video visit with their hands full. A short recorded statement, kept with the consent record, is often the most honest evidence that the patient understood and agreed.
+
+If you record spoken consent, keep it short, store a fingerprint (hash) of the recording so any later change can be detected, and keep a written transcript next to it so a reviewer does not have to play every file.
+
+### 4. Language is part of informed consent
+
+Consent in a language the patient does not read well is not informed. The signing screens, the instructions and ideally the document itself should be available in the patient's language. Right-to-left languages such as Arabic need proper layout, not just translated words.
+
+### 5. The proof has to outlive the software
+
+Every consent should come with an audit trail:
+
+- when the request was sent and opened;
+- who signed, when, and how they were verified (for example an email link or access code);
+- the IP address and device of each signature;
+- any decline, change of signer or withdrawal.
+
+That trail should be stored in the platform and inside the signed document itself, so the evidence survives an export, a migration or a dispute years later. Tamper-evident means that any later change to the document can be detected.
+
+### 6. Withdrawal and expiry are part of the flow
+
+Patients can withdraw consent, and many consents expire: a research consent at the end of a study, a data sharing consent after a set period. The software should record a withdrawal as an event, not delete the original, and it should remind the team before a consent runs out.
+
+### 7. Security basics, stated honestly
+
+For any platform handling consent, ask the vendor plainly:
+
+- Is data encrypted at rest and in transit?
+- Who on their team can see signed documents?
+- Where is data stored, and can you choose the region?
+- Which e-signature laws is the product designed for, in the countries you work in?
+- If you handle US patient data: do they sign a Business Associate Agreement (BAA)?
+
+Be wary of any vendor that answers with a badge instead of an answer.
+
+### Where Plannorium Sign fits
+
+[Plannorium Sign](https://sign.plannorium.com) was built for this kind of flow, alongside [Curenium](https://curenium.com), our clinical operating system. It supports:
+
+- embedded signing inside your own web or mobile product, with webhooks that tell your system when a document is signed;
+- multi-party consent, including guardians, relatives and witnesses, in sequence or in parallel;
+- spoken consent of up to 30 seconds, stored with a fingerprint of the recording and a transcript;
+- reminders and expiry dates;
+- a full audit trail with email and IP verification, kept in the platform and in the signed document;
+- encryption at rest (AES-256) and in transit (TLS 1.3), role-based access, single sign-on and multi-factor sign-in.
+
+One honest limit: **Plannorium Sign does not offer a BAA today.** If you are a US covered entity that needs one, Sign is not the right choice yet.
+
+Pricing starts with a free plan, then Pro at $12, Premium at $28 and Business at $48 per seat per month. Full API and webhook access come with Business.
+
+:::takeaways
+
+#### Key takeaways
+
+- Keep the patient inside the product they already trust; send the signed document straight back to their record.
+- Plan for guardians, relatives, witnesses and clinicians from the start, with roles and signing order.
+- Accept spoken consent where signing on a screen is not realistic, and keep proof that it was not changed.
+- Offer consent in the patient's language.
+- Keep a full audit trail inside the signed document, and record withdrawals rather than deleting.
+- Ask vendors direct questions about encryption, storage and agreements, and expect direct answers.
+
+:::
