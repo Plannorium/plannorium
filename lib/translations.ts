@@ -267,22 +267,6 @@ export const translations = {
             instagram: "https://www.instagram.com/m_planner_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
           }
         },
-        {
-          name: "Asif Muhammad",
-          role: "Co-Founder & Chief Marketing Officer",
-          image: "/asif.png",
-          social: {
-            linkedin: "https://www.linkedin.com/in/asif-muhammad-6288781/"
-          }
-        },
-        {
-          name: "Usman Abbasi",
-          role: "Co-Founder & Chief Operating Officer",
-          image: "/usman.png",
-          social: {
-            linkedin: "https://www.linkedin.com/in/muhammad-usman-abbasi/"
-          }
-        },
       ],
       engineering: [
         {
@@ -293,27 +277,11 @@ export const translations = {
       ],
       product: [
         {
-          name: "Martyna Kostrowicka",
-          role: "Product Manager",
-          image: "/martyna-kostrowicka.png",
-          social: {
-            linkedin: "https://www.linkedin.com/in/martynakostrowicka/"
-          }
-        },
-        {
           name: "Wisdom Odeh",
           role: "Content Manager",
           image: "/wisdom-odeh.png",
           social: {
             linkedin: "https://www.linkedin.com/in/wisdom-odeh/"
-          }
-        },
-        {
-          name: "Muhammad Humyal Awan",
-          role: "Head of Socials",
-          image: "/humayl.png",
-          social: {
-            linkedin: "https://www.linkedin.com/in/humyal-awan-7449a61a5/"
           }
         },
       ],
@@ -1433,22 +1401,6 @@ export const translations = {
             instagram: "https://www.instagram.com/m_planner_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
           }
         },
-        {
-          name: "آصف محمد",
-          role: "شريك مؤسس والرئيس التنفيذي للتسويق",
-          image: "/asif.png",
-          social: {
-            linkedin: "https://www.linkedin.com/in/asif-muhammad-6288781/"
-          }
-        },
-        {
-          name: "عثمان عباسي",
-          role: "شريك مؤسس والرئيس التنفيذي للعمليات",
-          image: "/usman.png",
-          social: {
-            linkedin: "https://www.linkedin.com/in/muhammad-usman-abbasi/"
-          }
-        },
       ],
       engineering: [
         {
@@ -1459,27 +1411,11 @@ export const translations = {
       ],
       product: [
         {
-          name: "مارتينا كوستروفيكا",
-          role: "مديرة منتج",
-          image: "/martyna-kostrowicka.png",
-          social: {
-            linkedin: "https://www.linkedin.com/in/martynakostrowicka/"
-          }
-        },
-        {
           name: "ويزدوم أوده",
           role: "مدير محتوى",
           image: "/wisdom-odeh.png",
           social: {
             linkedin: "https://www.linkedin.com/in/wisdom-odeh/"
-          }
-        },
-        {
-          name: "محمد هميل أوان",
-          role: "رئيس وسائل التواصل الاجتماعي",
-          image: "/humayl.png",
-          social: {
-            linkedin: "https://www.linkedin.com/in/humyal-awan-7449a61a5/"
           }
         },
       ],

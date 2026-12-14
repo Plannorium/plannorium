@@ -11,9 +11,9 @@ import { productByKey } from './infographics/products';
 type Route = 'roadmap' | 'team' | 'industries' | 'vision' | 'brand';
 type Member = { name: string; role: string; image?: string; social?: {linkedin?:string; instagram?:string} };
 const portraits = [
-  ['/team-mustapha.png', '/asif.png', '/usman.png'],
+  ['/team-mustapha.png'],
   ['/bello.png'],
-  ['/martyna-kostrowicka.png', '/wisdom-odeh.png', '/humayl.png'],
+  ['/wisdom-odeh.png'],
   ['/Ahmed-guettaf-upscaled.png', '/gavin-duffy.png']
 ];
 export default function CompanyPage({ page }: { page: Route }) {
