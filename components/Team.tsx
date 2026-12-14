@@ -21,11 +21,7 @@ type TeamMember = {
   };
 };
 
-const leadershipImages = [
-  "/team-mustapha.png",
-  "/asif.png",
-  "/usman.png",
-];
+const leadershipImages = ["/team-mustapha.png"];
 
 const qaImages = ["/Ahmed-guettaf-upscaled.png", "/gavin-duffy.png"];
 const supportImages = ["/gavin-duffy.png"];
